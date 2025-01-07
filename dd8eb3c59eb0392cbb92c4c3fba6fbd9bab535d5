@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "74c83ffb_41893bc4",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1125918
+      },
+      "writtenOn": "2025-01-07T22:32:56Z",
+      "side": 1,
+      "message": "Looks like we must make sure that we can work completely independent using $ANDROID_SDK_ROOT, and have $ANDROID_SDK_ROOT available on our build bots.",
+      "revId": "dd8eb3c59eb0392cbb92c4c3fba6fbd9bab535d5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
