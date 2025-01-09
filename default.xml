@@ -13,6 +13,7 @@
   </project>
   <project path="tools/buildSrc" name="platform/tools/buildSrc" revision="ba706350a47cdc4c503c9501e407dec0887b17dc" upstream="emu-35-4-release" />
 
+<<<<<<< HEAD   (fc78dd Pin manifest of emu-35-4-release(None))
   <project path="external/libslirp" name="trusty/external/qemu-libslirp" revision="029180560561de4b8938724abfdd1aaa5ee11217" upstream="emu-35-4-release" />
   <project path="device/generic/goldfish-opengl" name="device/generic/goldfish-opengl" revision="6d751211a020aa6aca7d9523756008ba5d04abc5" upstream="emu-35-4-release" />
   <project path="device/generic/vulkan-cereal" name="device/generic/vulkan-cereal" revision="6c322e407dfdf34a73949ad36883caf7c8be61ac" upstream="emu-35-4-release" />
@@ -40,6 +41,62 @@
   <project path="external/perfetto" name="platform/external/perfetto" revision="37518c39e3db120322359090db3d54f6ac100078" upstream="emu-35-4-release" />
   <project path="external/qemu" name="platform/external/qemu" revision="8c13e7c2c580dccba74a219a450ff0bb90ab5c34" upstream="emu-35-4-release">
     <copyfile src="android/vscode/emu.code-workspace" dest="emu.code-workspace" />
+||||||| BASE
+  <project path="external/libslirp" name="trusty/external/qemu-libslirp"/>
+  <project path="device/generic/goldfish-opengl" name="device/generic/goldfish-opengl" revision="main"/>
+  <project path="device/generic/vulkan-cereal" name="device/generic/vulkan-cereal" revision="main"/>
+  <project path="external/abseil-cpp" name="platform/external/abseil-cpp" />
+  <project path="external/adt-infra" name="platform/external/adt-infra" />
+  <project path="external/mobly-bundled-snippets" name="platform/external/mobly-bundled-snippets" revision="main" />
+  <project path="external/angle" name="platform/external/angle" />
+  <project path="external/astc-codec" name="platform/external/astc-codec" revision="main" />
+  <project path="external/boringssl" name="platform/external/boringssl" revision="main" clone-depth="1"/>
+  <project path="external/cares" name="platform/external/c-ares" />
+  <project path="external/curl" name="platform/external/curl" />
+  <project path="external/dtc" name="platform/external/dtc" revision="main" />
+  <project path="external/deqp" name="platform/external/deqp" revision="main" />
+  <project path="external/fmtlib" name="platform/external/fmtlib" revision="main" />
+  <project path="external/gfxstream-protocols" name="platform/external/gfxstream-protocols" revision="main" />
+  <project path="external/googletest" name="platform/external/googletest" revision="main" />
+  <project path="external/google-benchmark" name="platform/external/google-benchmark" revision="main" />
+  <project path="external/google-breakpad" name="platform/external/google-breakpad" />
+  <project path="external/grpc" name="platform/external/grpc-grpc" />
+  <project path="external/libusb" name="platform/external/libusb" />
+  <project path="external/libpng" name="platform/external/libpng" revision="main" />
+  <project path="external/libxml2" name="platform/external/libxml2" />
+  <project path="external/lz4" name="platform/external/lz4" revision="main"/>
+  <project path="external/protobuf" name="platform/external/protobuf" />
+  <project path="external/perfetto" name="platform/external/perfetto" revision="37518c39e3db120322359090db3d54f6ac100078"/>
+  <project path="external/qemu" name="platform/external/qemu">
+    <copyfile src="android/vscode/emu.code-workspace" dest="emu.code-workspace"/>
+=======
+  <project path="external/libslirp" name="trusty/external/qemu-libslirp"/>
+  <project path="device/generic/goldfish-opengl" name="device/generic/goldfish-opengl" revision="main"/>
+  <project path="device/generic/vulkan-cereal" name="device/generic/vulkan-cereal" revision="main"/>
+  <project path="external/abseil-cpp" name="platform/external/abseil-cpp" />
+  <project path="external/adt-infra" name="platform/external/adt-infra" />
+  <project path="external/mobly-bundled-snippets" name="platform/external/mobly-bundled-snippets" revision="main" />
+  <project path="external/angle" name="platform/external/angle" />
+  <project path="external/astc-codec" name="platform/external/astc-codec" revision="main" />
+  <project path="external/boringssl" name="platform/external/boringssl" revision="main" clone-depth="1"/>
+  <project path="external/cares" name="platform/external/c-ares" />
+  <project path="external/curl" name="platform/external/curl" />
+  <project path="external/dtc" name="platform/external/dtc" revision="main" />
+  <project path="external/deqp" name="platform/external/deqp" revision="main" />
+  <project path="external/fmtlib" name="platform/external/fmtlib" revision="main" />
+  <project path="external/gfxstream-protocols" name="platform/external/gfxstream-protocols" revision="main" />
+  <project path="external/googletest" name="platform/external/googletest" revision="main" />
+  <project path="external/google-benchmark" name="platform/external/google-benchmark" revision="main" />
+  <project path="external/grpc" name="platform/external/grpc-grpc" />
+  <project path="external/libusb" name="platform/external/libusb" />
+  <project path="external/libpng" name="platform/external/libpng" revision="main" />
+  <project path="external/libxml2" name="platform/external/libxml2" />
+  <project path="external/lz4" name="platform/external/lz4" revision="main"/>
+  <project path="external/protobuf" name="platform/external/protobuf" />
+  <project path="external/perfetto" name="platform/external/perfetto" revision="37518c39e3db120322359090db3d54f6ac100078"/>
+  <project path="external/qemu" name="platform/external/qemu">
+    <copyfile src="android/vscode/emu.code-workspace" dest="emu.code-workspace"/>
+>>>>>>> BRANCH (20a125 Make crashpad available)
   </project>
   <project path="external/regex-re2" name="platform/external/regex-re2" revision="ccdc9c3e24c519bfa4832a66aa2e83a52c19f295" upstream="emu-35-4-release" />
   <project path="external/glib" name="platform/external/bluetooth/glib" revision="344d1ffcd0f7a69d4c09318443904e3cb3cba873" upstream="emu-35-4-release" />
@@ -61,6 +118,7 @@
   <project name="device/google/cuttlefish" path="device/google/cuttlefish" revision="5d6e4d499ab5ad3377dd9657e5e8d765ce70ec74" upstream="emu-35-4-release" />
   <project path="tools/netsim" name="platform/tools/netsim" revision="89a3d8d97cbe15d54b45e1f8700169c886b2707b" upstream="emu-35-4-release" />
 
+<<<<<<< HEAD   (fc78dd Pin manifest of emu-35-4-release(None))
   
   <project path="prebuilts/bazel/linux-x86_64" name="platform/prebuilts/bazel/linux-x86_64" clone-depth="1" groups="notdefault,platform-linux" revision="acd99925b5880e97d2dee249d39a93a6e5794f9d" upstream="emu-35-4-release" />
   <project path="prebuilts/clang/host/linux-x86" name="platform/prebuilts/clang/host/linux-x86" clone-depth="1" revision="5dedfe5cc164ec79ae4f7ac23336727c723f9f38" groups="notdefault,platform-linux" upstream="emu-35-4-release" />
@@ -68,6 +126,30 @@
   <project path="prebuilts/gcc/linux-x86/host/x86_64-linux-glibc2.17-4.8" name="platform/prebuilts/gcc/linux-x86/host/x86_64-linux-glibc2.17-4.8" clone-depth="1" revision="f828bbfb6c61482024e1da6e6ba73fcbce4d77fa" groups="notdefault,platform-linux" upstream="emu-35-4-release" />
   <project path="prebuilts/ninja/linux-x86" name="platform/prebuilts/ninja/linux-x86" clone-depth="1" groups="notdefault,platform-linux" revision="7ef4cb95e1ed4305e99f03a8e8ad28d26134a45b" upstream="emu-35-4-release" />
   <project path="prebuilts/python/linux-x86" name="platform/prebuilts/python/linux-x86" clone-depth="1" revision="3665e3a3bd0cd0d93f6247eb596938cea48268be" groups="notdefault,platform-linux" upstream="emu-35-4-release" />
+||||||| BASE
+  <!-- Linux only toolchain dependencies -->
+  <project path="prebuilts/bazel/linux-x86_64" name="platform/prebuilts/bazel/linux-x86_64" clone-depth="1" groups="notdefault,platform-linux" />
+  <project path="prebuilts/clang/host/linux-x86" name="platform/prebuilts/clang/host/linux-x86" clone-depth="1" revision="5dedfe5cc164ec79ae4f7ac23336727c723f9f38" groups="notdefault,platform-linux" />
+  <project path="prebuilts/cmake/linux-x86" name="platform/prebuilts/cmake/linux-x86" clone-depth="1" groups="notdefault,platform-linux" />
+  <project path="prebuilts/gcc/linux-x86/host/x86_64-linux-glibc2.17-4.8" name="platform/prebuilts/gcc/linux-x86/host/x86_64-linux-glibc2.17-4.8" clone-depth="1" revision="main" groups="notdefault,platform-linux" />
+  <project path="prebuilts/ninja/linux-x86" name="platform/prebuilts/ninja/linux-x86" clone-depth="1" groups="notdefault,platform-linux" />
+  <project path="prebuilts/python/linux-x86" name="platform/prebuilts/python/linux-x86" clone-depth="1" revision="3665e3a3bd0cd0d93f6247eb596938cea48268be" groups="notdefault,platform-linux" />
+=======
+  <!-- Crash reporting
+
+  Note: the emu-dev branch is the emulator team maintained version of crashpad
+  -->
+  <project path="external/google-breakpad" name="platform/external/google-breakpad" clone-depth="1" />
+  <project path="external/crashpad" name="platform/external/crashpad" clone-depth="1" revision="emu-dev" />
+
+  <!-- Linux only toolchain dependencies -->
+  <project path="prebuilts/bazel/linux-x86_64" name="platform/prebuilts/bazel/linux-x86_64" clone-depth="1" groups="notdefault,platform-linux" />
+  <project path="prebuilts/clang/host/linux-x86" name="platform/prebuilts/clang/host/linux-x86" clone-depth="1" revision="5dedfe5cc164ec79ae4f7ac23336727c723f9f38" groups="notdefault,platform-linux" />
+  <project path="prebuilts/cmake/linux-x86" name="platform/prebuilts/cmake/linux-x86" clone-depth="1" groups="notdefault,platform-linux" />
+  <project path="prebuilts/gcc/linux-x86/host/x86_64-linux-glibc2.17-4.8" name="platform/prebuilts/gcc/linux-x86/host/x86_64-linux-glibc2.17-4.8" clone-depth="1" revision="main" groups="notdefault,platform-linux" />
+  <project path="prebuilts/ninja/linux-x86" name="platform/prebuilts/ninja/linux-x86" clone-depth="1" groups="notdefault,platform-linux" />
+  <project path="prebuilts/python/linux-x86" name="platform/prebuilts/python/linux-x86" clone-depth="1" revision="3665e3a3bd0cd0d93f6247eb596938cea48268be" groups="notdefault,platform-linux" />
+>>>>>>> BRANCH (20a125 Make crashpad available)
 
   
   <project path="prebuilts/bazel/windows-x86_64" name="platform/prebuilts/bazel/windows-x86_64" clone-depth="1" groups="notdefault,platform-windows" revision="440ea8d1ada8d6ad09fb55c51bc1e154abfa324f" upstream="emu-35-4-release" />
