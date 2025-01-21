@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "6747fd0b_678cb57a",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1600736
+      },
+      "writtenOn": "2025-01-21T17:25:48Z",
+      "side": 1,
+      "message": "you need someone from the build team to +2 this.\nlook for the build team on call.\nhttps://g3doc.corp.google.com/company/teams/android-build-team/help.md#releng",
+      "revId": "df78b9d1b76cadba8c9105e6bc8b8f327fe1dcb3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
