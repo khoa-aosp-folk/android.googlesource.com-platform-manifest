@@ -1,5 +1,23 @@
 {
-  "comments": [],
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "753791c4_db32ce9e",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 3845115
+      },
+      "writtenOn": "2025-01-31T13:59:57Z",
+      "side": 1,
+      "message": "https://android-review.googlesource.com/c/platform/frameworks/support/+/2663655/comments/b2330abd_ebad8dd5",
+      "revId": "f6c99c3646aa1211bd7d59585cd6d8c186ab138b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ],
   "submitRequirementResults": [
     {
       "submitRequirement": {
