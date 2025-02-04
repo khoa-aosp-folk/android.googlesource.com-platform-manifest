@@ -19,6 +19,7 @@
   <project path="external/bzip2" name="platform/external/bzip2" />
   <project path="external/cmake" name="platform/external/cmake" revision="cmake-master-dev" />
   <project path="external/libffi" name="platform/external/libffi" />
+  <project path="external/mpdecimal" name="platform/external/mpdecimal" />
   <project path="external/ninja" name="platform/external/ninja" revision="cmake-master-dev" />
   <project path="external/python/cpython3" name="platform/external/python/cpython3" />
   <project path="external/zlib" name="platform/external/zlib" />
