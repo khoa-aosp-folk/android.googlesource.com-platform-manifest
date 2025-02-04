@@ -56,6 +56,7 @@
   <project path="frameworks/native" name="platform/frameworks/native" revision="lollipop-release" clone-depth="1"/>
   <project path="hardware/google/aemu" name="platform/hardware/google/aemu"  groups="pdk" revision="main" />
   <project path="hardware/google/gfxstream" name="platform/hardware/google/gfxstream"  groups="pdk" revision="main" />
+  <project path="prebuilts/meson" name="trusty/external/qemu-meson" revision="emu-dev"/>
   <project path="prebuilts/android-emulator" name="platform/prebuilts/android-emulator" clone-depth="1"/>
   <project path="prebuilts/android-emulator-build/archive" name="platform/prebuilts/android-emulator-build/archive" clone-depth="1" />
   <project path="prebuilts/android-emulator-build/common" name="platform/prebuilts/android-emulator-build/common" clone-depth="1" />
