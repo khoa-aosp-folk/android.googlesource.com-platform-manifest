@@ -43,6 +43,7 @@
   <project path="external/lz4" name="platform/external/lz4" revision="main" clone-depth="1"/>
   <project path="external/protobuf" name="platform/external/protobuf" clone-depth="1"/>
   <project path="external/perfetto" name="platform/external/perfetto" revision="37518c39e3db120322359090db3d54f6ac100078" clone-depth="1"/>
+  <project path="prebuilts/meson" name="trusty/external/qemu-meson" revision="emu-dev"/>
   <project path="external/qemu" name="platform/external/qemu">
     <copyfile src="android/vscode/emu.code-workspace" dest="emu.code-workspace"/>
   </project>
