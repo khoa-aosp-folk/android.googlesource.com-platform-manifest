@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "67f535b6_b65a868c",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1128973
+      },
+      "writtenOn": "2025-02-04T15:31:10Z",
+      "side": 1,
+      "message": "Please update the manifest in the emu-prebuilts branch (not emu-master-dev).",
+      "revId": "e841ce5f98dc1442902742aa75b553a732a5173b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
