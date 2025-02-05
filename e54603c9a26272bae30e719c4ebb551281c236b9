@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "41740552_f0556ba4",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1967833
+      },
+      "writtenOn": "2025-02-05T10:54:52Z",
+      "side": 1,
+      "message": "Can\u0027t +2, probably we didn\u0027t update OWNERS for this branch.",
+      "revId": "e54603c9a26272bae30e719c4ebb551281c236b9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
