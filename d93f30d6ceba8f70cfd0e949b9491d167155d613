@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "51b4ee24_124731f3",
+        "filename": "GLOBAL-PREUPLOAD.cfg",
+        "patchSetId": 1
+      },
+      "lineNbr": 5,
+      "author": {
+        "id": 1872231
+      },
+      "writtenOn": "2025-02-06T06:55:13Z",
+      "side": 1,
+      "message": "Is calling python3 necessary since the script already has a hash-bang line? The point is that on Windows all you have is \"Python.exe\" so calling python3 will not work - but the python installer will create file association for \".py\" and directly calling the script will work.",
+      "range": {
+        "startLine": 5,
+        "startChar": 13,
+        "endLine": 5,
+        "endChar": 21
+      },
+      "revId": "d93f30d6ceba8f70cfd0e949b9491d167155d613",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
