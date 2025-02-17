@@ -41,6 +41,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "cb5c8d0d_1e382753",
+        "filename": "default.xml",
+        "patchSetId": 1
+      },
+      "lineNbr": 290,
+      "author": {
+        "id": 1373864
+      },
+      "writtenOn": "2025-02-17T13:22:01Z",
+      "side": 1,
+      "message": "It\u0027s not very consistent in this file, but ok.",
+      "parentUuid": "4c295da3_edd3ebd8",
+      "range": {
+        "startLine": 290,
+        "startChar": 0,
+        "endLine": 290,
+        "endChar": 95
+      },
+      "revId": "f62edcc6f7600ffb3205cb21e7d2f50212161c27",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "56b257a4_98cc1a62",
@@ -54,6 +78,30 @@
       "writtenOn": "2025-02-17T11:48:52Z",
       "side": 1,
       "message": "Is this actually a pre-built?",
+      "range": {
+        "startLine": 291,
+        "startChar": 0,
+        "endLine": 291,
+        "endChar": 113
+      },
+      "revId": "f62edcc6f7600ffb3205cb21e7d2f50212161c27",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "9cad60d4_229dbc7e",
+        "filename": "default.xml",
+        "patchSetId": 1
+      },
+      "lineNbr": 291,
+      "author": {
+        "id": 1373864
+      },
+      "writtenOn": "2025-02-17T13:22:01Z",
+      "side": 1,
+      "message": "No, you\u0027re right. So we get longer build times then. :\\",
+      "parentUuid": "56b257a4_98cc1a62",
       "range": {
         "startLine": 291,
         "startChar": 0,
