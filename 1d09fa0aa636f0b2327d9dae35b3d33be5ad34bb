@@ -34,6 +34,24 @@
       "parentUuid": "d15b5a5c_c5103827",
       "revId": "1d09fa0aa636f0b2327d9dae35b3d33be5ad34bb",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "163380a7_25c910a0",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1373864
+      },
+      "writtenOn": "2025-02-17T18:42:49Z",
+      "side": 1,
+      "message": "Oh, one of those tedious hidden Gerrit restrictions. @jiakaiz@google.com then, member of [approvers-platform-dalvik](https://android-review.git.corp.google.com/admin/groups/uuid-ace603e2e81de9d7b80e0e6554a7993c2de548d4)",
+      "parentUuid": "2331791f_49d220d4",
+      "revId": "1d09fa0aa636f0b2327d9dae35b3d33be5ad34bb",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
