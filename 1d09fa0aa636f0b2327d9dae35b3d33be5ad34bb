@@ -52,6 +52,23 @@
       "parentUuid": "2331791f_49d220d4",
       "revId": "1d09fa0aa636f0b2327d9dae35b3d33be5ad34bb",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "2aa77821_7f8b16e6",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1884045
+      },
+      "writtenOn": "2025-02-18T10:25:34Z",
+      "side": 1,
+      "message": "Great! It\u0027s the time to use Rust! 😛",
+      "revId": "1d09fa0aa636f0b2327d9dae35b3d33be5ad34bb",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
