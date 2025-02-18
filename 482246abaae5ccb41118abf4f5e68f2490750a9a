@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "71d137bb_96d60d9c",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1979146
+      },
+      "writtenOn": "2025-02-18T22:49:54Z",
+      "side": 1,
+      "message": "Did you intend to remove `prebuilts/fullsdk-linux/tools` when adding `toolchain/prebuilts/ndk/r26`?",
+      "revId": "482246abaae5ccb41118abf4f5e68f2490750a9a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
