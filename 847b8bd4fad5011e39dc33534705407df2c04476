@@ -16,6 +16,24 @@
       "message": "I don\u0027t have CR+2 on this.",
       "revId": "847b8bd4fad5011e39dc33534705407df2c04476",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "5e540604_3b9c1876",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1831560
+      },
+      "writtenOn": "2025-02-20T21:25:33Z",
+      "side": 1,
+      "message": "same",
+      "parentUuid": "aa17d801_e789f91a",
+      "revId": "847b8bd4fad5011e39dc33534705407df2c04476",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
