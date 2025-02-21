@@ -16,6 +16,23 @@
       "message": "I am trying to add platform/external/chromiumos-config to aosp manifest. Thanks.",
       "revId": "b96d3753b8361088a8aa13c6833784233f05e8ac",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "cb32dfec_a7cc7d80",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 3285260
+      },
+      "writtenOn": "2025-02-21T20:21:34Z",
+      "side": 1,
+      "message": "Trying presubmit again now that license in Android.bp is pointing to correct file.",
+      "revId": "b96d3753b8361088a8aa13c6833784233f05e8ac",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
