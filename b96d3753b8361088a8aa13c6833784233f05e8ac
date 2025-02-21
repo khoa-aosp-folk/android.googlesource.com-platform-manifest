@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "f51122e2_d4ab7281",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 3484665
+      },
+      "writtenOn": "2025-02-21T17:39:49Z",
+      "side": 1,
+      "message": "I am trying to add platform/external/chromiumos-config to aosp manifest. Thanks.",
+      "revId": "b96d3753b8361088a8aa13c6833784233f05e8ac",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
