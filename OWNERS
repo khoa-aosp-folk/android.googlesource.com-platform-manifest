@@ -8,5 +8,12 @@ ryepishev@google.com
 ipalant@google.com
 amithds@google.com #{LAST_RESORT_SUGGESTION}
 baligh@google.com #{LAST_RESORT_SUGGESTION}
+<<<<<<< TARGET BRANCH (b6ad85 Add system/secure_element to manifest. am: 00cecb2f4c)
 edheyl@google.com #{LAST_RESORT_SUGGESTION}
 samccone@google.com #{LAST_RESORT_SUGGESTION}
+||||||| BASE
+edheyl@google.com #{LAST_RESORT_SUGGESTION}
+samccone@google.com #{LAST_RESORT_SUGGESTION}
+=======
+samccone@google.com #{LAST_RESORT_SUGGESTION}
+>>>>>>> SOURCE BRANCH (07cc3c [owners] Remove edheyl@google.com from OWNERS)
