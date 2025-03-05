@@ -118,6 +118,30 @@
       },
       "revId": "6ad69310ad17d843b8af409ac046b62880c90fe8",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "f3dc710d_8c2b1702",
+        "filename": "default.xml",
+        "patchSetId": 1
+      },
+      "lineNbr": 44,
+      "author": {
+        "id": 1043845
+      },
+      "writtenOn": "2025-03-05T21:50:32Z",
+      "side": 1,
+      "message": "That one\u0027s pretty clear, we\u0027re just not working on it right now. Switch to nasm, and we\u0027d switch it to a prebuilt at the same time.",
+      "parentUuid": "d2aa5b45_0259a331",
+      "range": {
+        "startLine": 43,
+        "startChar": 1,
+        "endLine": 44,
+        "endChar": 159
+      },
+      "revId": "6ad69310ad17d843b8af409ac046b62880c90fe8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ],
   "submitRequirementResults": [
