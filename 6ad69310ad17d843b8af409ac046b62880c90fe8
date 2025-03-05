@@ -22,6 +22,30 @@
       },
       "revId": "6ad69310ad17d843b8af409ac046b62880c90fe8",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "f82de8af_8070c4e0",
+        "filename": "default.xml",
+        "patchSetId": 1
+      },
+      "lineNbr": 44,
+      "author": {
+        "id": 1043845
+      },
+      "writtenOn": "2025-03-05T19:18:34Z",
+      "side": 1,
+      "message": "Yes. Those are the sysroots, not compilers.",
+      "parentUuid": "d7d08bd7_6aa23a27",
+      "range": {
+        "startLine": 43,
+        "startChar": 1,
+        "endLine": 44,
+        "endChar": 159
+      },
+      "revId": "6ad69310ad17d843b8af409ac046b62880c90fe8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
