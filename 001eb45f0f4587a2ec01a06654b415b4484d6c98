@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "ab23b9b8_56f072fb",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1058860
+      },
+      "writtenOn": "2025-03-05T07:03:40Z",
+      "side": 1,
+      "message": "cc: @srhines@google.com @chriswailes@google.com If this project is present in the rust-toolchain manifest, it can be removed after aosp/3520730.",
+      "revId": "001eb45f0f4587a2ec01a06654b415b4484d6c98",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
