@@ -142,6 +142,30 @@
       },
       "revId": "6ad69310ad17d843b8af409ac046b62880c90fe8",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "a879a787_298e0577",
+        "filename": "default.xml",
+        "patchSetId": 1
+      },
+      "lineNbr": 44,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2025-03-05T22:17:06Z",
+      "side": 1,
+      "message": "do we know it\u0027s a drop-in replacement? i thought that was an open question? (and we have some yasm source in the OS tree...)",
+      "parentUuid": "f3dc710d_8c2b1702",
+      "range": {
+        "startLine": 43,
+        "startChar": 1,
+        "endLine": 44,
+        "endChar": 159
+      },
+      "revId": "6ad69310ad17d843b8af409ac046b62880c90fe8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ],
   "submitRequirementResults": [
