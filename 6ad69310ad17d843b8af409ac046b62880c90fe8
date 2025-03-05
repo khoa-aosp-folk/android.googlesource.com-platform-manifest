@@ -46,6 +46,30 @@
       },
       "revId": "6ad69310ad17d843b8af409ac046b62880c90fe8",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "574da519_59657672",
+        "filename": "default.xml",
+        "patchSetId": 1
+      },
+      "lineNbr": 44,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2025-03-05T19:44:17Z",
+      "side": 1,
+      "message": "but what are you building from source? (and, perhaps more intention revealingly: \"should whatever you\u0027re still building as source _also_ become a prebuilt like ninja and cmake etc?\")",
+      "parentUuid": "f82de8af_8070c4e0",
+      "range": {
+        "startLine": 43,
+        "startChar": 1,
+        "endLine": 44,
+        "endChar": 159
+      },
+      "revId": "6ad69310ad17d843b8af409ac046b62880c90fe8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ],
   "submitRequirementResults": [
