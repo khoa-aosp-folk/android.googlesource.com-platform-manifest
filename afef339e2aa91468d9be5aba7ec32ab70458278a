@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "7db20dcb_21208b6b",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1979146
+      },
+      "writtenOn": "2025-03-09T15:13:45Z",
+      "side": 1,
+      "message": "Downstream branches have been created for platform/system/zygote",
+      "revId": "afef339e2aa91468d9be5aba7ec32ab70458278a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
