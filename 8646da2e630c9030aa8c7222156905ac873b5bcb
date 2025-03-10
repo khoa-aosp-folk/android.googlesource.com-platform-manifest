@@ -16,6 +16,24 @@
       "message": "Please verify presubmit test failures.",
       "revId": "8646da2e630c9030aa8c7222156905ac873b5bcb",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "1e5c089d_5d1be54b",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1047255
+      },
+      "writtenOn": "2025-03-10T18:32:23Z",
+      "side": 1,
+      "message": "The failure in aosp_cf_x86_phone-trunk_staging-userdebug was unrelated to this CL but is now fixed in the other CLs in this topic.",
+      "parentUuid": "6675e862_1bad27f9",
+      "revId": "8646da2e630c9030aa8c7222156905ac873b5bcb",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
