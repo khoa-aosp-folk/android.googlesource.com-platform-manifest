@@ -34,6 +34,23 @@
       "parentUuid": "6675e862_1bad27f9",
       "revId": "8646da2e630c9030aa8c7222156905ac873b5bcb",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "f66caa1e_f5648da3",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1047255
+      },
+      "writtenOn": "2025-03-11T22:19:05Z",
+      "side": 1,
+      "message": "Bypass Presubmit Reason: There are currently three issues with our builds:\n\n1. Missing visibility declarations for zstd\n2. Invalid build target (`host-unit-tests`) for devices\n3. Missing artifacts for AVD boot tests in our aosp_x86_64_phone-trunk_staging-userdebug target\n\nTesting has shown that this CL set fixes issues 1 and 2.  I am bypassing presubmit to resolve these issues and make it easier to debug issue 3.",
+      "revId": "8646da2e630c9030aa8c7222156905ac873b5bcb",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
