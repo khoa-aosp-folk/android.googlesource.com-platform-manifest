@@ -145,6 +145,7 @@
   <project path="external/flex" name="platform/external/flex" />
   <project path="external/kotlinc" name="platform/external/kotlinc" />
   <project path="external/kotlinx.metadata" name="platform/external/kotlinx.metadata" />
+  <project path="external/kotlinx.coroutines" name="platform/external/kotlinx.coroutines" />
   <project path="external/ktfmt" name="platform/external/ktfmt" />
   <project path="external/n2" name="platform/external/n2" />
   <project path="external/ninja" name="platform/external/ninja" />
