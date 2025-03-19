@@ -33,6 +33,24 @@
       "message": "Please verify presubmit test failures.",
       "revId": "afef339e2aa91468d9be5aba7ec32ab70458278a",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "f66cf346_0692c3ee",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1979146
+      },
+      "writtenOn": "2025-03-19T17:42:52Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "2232ab2a_e40aac20",
+      "revId": "afef339e2aa91468d9be5aba7ec32ab70458278a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
