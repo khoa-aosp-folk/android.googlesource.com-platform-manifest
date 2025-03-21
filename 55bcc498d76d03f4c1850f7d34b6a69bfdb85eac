@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "f4eda3e6_f4ac44f4",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1125918
+      },
+      "writtenOn": "2025-03-21T19:13:05Z",
+      "side": 1,
+      "message": "We might be able to use the public github version, which has bazel support.",
+      "revId": "55bcc498d76d03f4c1850f7d34b6a69bfdb85eac",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
