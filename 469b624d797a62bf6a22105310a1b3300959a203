@@ -1,5 +1,23 @@
 {
-  "comments": [],
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "3663a3b2_047a0b42",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 3931531
+      },
+      "writtenOn": "2025-03-25T05:41:06Z",
+      "side": 1,
+      "message": "git pull https://android.googlesource.com/platform/manifest refs/changes/87/3558087/1Х",
+      "revId": "469b624d797a62bf6a22105310a1b3300959a203",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ],
   "submitRequirementResults": [
     {
       "submitRequirement": {
