@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "45e3211e_311a630a",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1501025
+      },
+      "writtenOn": "2025-03-26T00:26:06Z",
+      "side": 1,
+      "message": "Waiting for initial import cl to land, but this cl can be reviewed in the meantime.",
+      "revId": "99261a06eb230ef0428b938c7ac031d5082f8f62",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
