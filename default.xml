@@ -1062,6 +1062,7 @@
   <project path="trusty/vendor/google/aosp" name="trusty/vendor/google/aosp" groups="trusty,pdk">
     <copyfile src="lk_inc.mk" dest="lk_inc.mk" />
   </project>
-  <!-- END open-source projects -->
+  <!-- END open-source projects -->https://www.unicode.org/reports/tr15/
+
 
 </manifest>
