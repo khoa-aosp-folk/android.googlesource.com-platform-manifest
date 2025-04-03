@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "2e29e319_4cc6e0bc",
+        "filename": "default.xml",
+        "patchSetId": 1
+      },
+      "lineNbr": 23,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2025-04-03T21:55:06Z",
+      "side": 1,
+      "message": "is this deliberate?",
+      "range": {
+        "startLine": 23,
+        "startChar": 68,
+        "endLine": 23,
+        "endChar": 90
+      },
+      "revId": "3723441d5d9d7dcb50dd3072278ec4709e0ba1a6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
