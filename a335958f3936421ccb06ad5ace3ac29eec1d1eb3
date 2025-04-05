@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "3b68b13a_cef63066",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 3979116
+      },
+      "writtenOn": "2025-04-05T22:27:11Z",
+      "side": 1,
+      "message": "TARGET_2ND_ARCH_VARIANT",
+      "revId": "a335958f3936421ccb06ad5ace3ac29eec1d1eb3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
