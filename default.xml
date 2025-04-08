@@ -4,23 +4,21 @@
   <remote  name="aosp"
            fetch=".."
            review="https://android-review.googlesource.com/" />
-  <default revision="main"
+  <default revision="androidx-main"
            remote="aosp"
            sync-j="8" />
   <project path="tools/dokka-devsite-plugin" name="platform/tools/dokka-devsite-plugin" />
-  <project path="prebuilts/androidx/external" name="platform/prebuilts/androidx/external" revision="androidx-main" clone-depth="1"/>
-  <project path="prebuilts/androidx/internal" name="platform/prebuilts/androidx/internal" revision="androidx-main" clone-depth="1"/>
-  <project path="tools/repohooks" name="platform/tools/repohooks" groups="adt-infra,cts,eclipse,motodev,pdk,tools,tradefed" revision="main" />
+  <project path="prebuilts/androidx/external" name="platform/prebuilts/androidx/external" clone-depth="1"/>
+  <project path="prebuilts/androidx/internal" name="platform/prebuilts/androidx/internal" clone-depth="1"/>
+  <project path="tools/repohooks" name="platform/tools/repohooks" groups="adt-infra,cts,eclipse,motodev,pdk,tools,tradefed" />
   <project path="tools/external/gradle"
     name="platform/tools/external/gradle"
-    revision="dackka-main-dev"
     groups="tools"
     clone-depth="1" />
   <repo-hooks in-project="platform/tools/repohooks" enabled-list="pre-upload" />
   <project
     path="prebuilts/jdk/jdk21"
     name="platform/prebuilts/jdk/jdk21"
-    revision="main"
     groups="pdk"
     clone-depth="1" />
 </manifest>
