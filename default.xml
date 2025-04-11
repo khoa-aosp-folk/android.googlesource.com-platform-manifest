@@ -1,10 +1,22 @@
 <manifest>
 
   <remote name="aosp" fetch=".." review="https://android-review.googlesource.com/" />
+<<<<<<< HEAD   (f5af7f [coastguard skipped] Merge sparse cherrypicks from sparse-13)
   <default revision="android15-tests-release" remote="aosp" sync-j="4" />
+||||||| BASE
+  <default revision="sparse-13331752-L93800030011054773" remote="aosp" sync-j="4" />
+=======
+  <default revision="sparse-13337723-L73600030011136983" remote="aosp" sync-j="4" />
+>>>>>>> BRANCH (a83d2b Pin manifest of sparse-13337723-L73600030011136983(None))
 
   <contactinfo bugurl="go/repo-bug" />
+<<<<<<< HEAD   (f5af7f [coastguard skipped] Merge sparse cherrypicks from sparse-13)
   <project path="build/make" name="platform/build" groups="pdk" revision="d18021b3f6a9696f086fecfbf43d7f3deaaab908" upstream="android15-tests-release">
+||||||| BASE
+  <project path="build/make" name="platform/build" groups="pdk" revision="8623f57378f52969179a0e8a9d2068a2c07d4965" upstream="android15-tests-release">
+=======
+  <project path="build/make" name="platform/build" groups="pdk" revision="4c49ceb6eb84d67f31a0e79eb69e50eb3cfa0cf5" upstream="android15-tests-release">
+>>>>>>> BRANCH (a83d2b Pin manifest of sparse-13337723-L73600030011136983(None))
     <linkfile src="CleanSpec.mk" dest="build/CleanSpec.mk" />
     <linkfile src="buildspec.mk.default" dest="build/buildspec.mk.default" />
     <linkfile src="core" dest="build/core" />
@@ -1048,7 +1060,13 @@
   <project path="hardware/samsung/nfc" name="platform/hardware/samsung/nfc" groups="pdk" revision="d4195a0bdfe35a6201cf1b5e222eb532a92cff2a" upstream="android15-tests-release" />
   <project path="hardware/synaptics/wlan" name="platform/hardware/synaptics/wlan" groups="pdk" revision="1d85202d8e653854c766a8d6f4a9f6590037cb00" upstream="android15-tests-release" />
   <project path="hardware/ti/am57x" name="platform/hardware/ti/am57x" groups="pdk" revision="051ca1565ae8fb7e8e23f0dbcd94460f5a9ad522" upstream="android15-tests-release" />
+<<<<<<< HEAD   (f5af7f [coastguard skipped] Merge sparse cherrypicks from sparse-13)
   <project path="kernel/configs" name="kernel/configs" groups="vts,pdk" revision="e4b39a09f4a34b8f0bc2ad46faaf75725c9862ae" upstream="android15-tests-release" />
+||||||| BASE
+  <project path="kernel/configs" name="kernel/configs" groups="vts,pdk" revision="a8289a9b2d371085780954ed16994cbdd426a752" upstream="android15-tests-release" />
+=======
+  <project path="kernel/configs" name="kernel/configs" groups="vts,pdk" revision="8e86f2287481c5c3bf94b03bdd5d0eff487cdfb0" upstream="android15-tests-release" />
+>>>>>>> BRANCH (a83d2b Pin manifest of sparse-13337723-L73600030011136983(None))
   <project path="kernel/prebuilts/6.1/arm64" name="kernel/prebuilts/6.1/arm64" groups="pdk" clone-depth="1" revision="c5d6772fa475641220afd417ab3ad8fd2c1709fc" upstream="android15-tests-release" />
   <project path="kernel/prebuilts/6.1/x86_64" name="kernel/prebuilts/6.1/x86-64" groups="pdk" clone-depth="1" revision="9b099cdefeeda370742633ff02403d339eed489c" upstream="android15-tests-release" />
   <project path="kernel/prebuilts/6.6/arm64" name="kernel/prebuilts/6.6/arm64" groups="pdk" clone-depth="1" revision="3d04f9561d986267e1e8f944828b3f9f6ea4495d" upstream="android15-tests-release" />
