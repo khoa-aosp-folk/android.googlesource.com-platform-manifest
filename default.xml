@@ -1,11 +1,17 @@
 <manifest>
 
   <remote name="aosp" fetch=".." review="https://android-review.googlesource.com/" />
-  <default revision="android13-tests-release" remote="aosp" sync-j="4" />
+  <default revision="sparse-13363299-L73100030011586123" remote="aosp" sync-j="4" />
 
   <contactinfo bugurl="go/repo-bug" />
   
+<<<<<<< HEAD   (b57efa Pin manifest of android13-tests-release(None))
   <project path="build/make" name="platform/build" revision="0182794d2d2f440c0546c14218c8f25e85db4f85" groups="pdk" upstream="android13-tests-release">
+||||||| BASE
+  <project path="build/make" name="platform/build" revision="62d18841e29c2f01806c4e1ba40899f3e194720c" groups="pdk" upstream="android13-tests-release">
+=======
+  <project path="build/make" name="platform/build" revision="9cc4869cd737609b6018e865aa4a8741da051fd5" groups="pdk" upstream="android13-tests-release">
+>>>>>>> BRANCH (988771 Pin manifest of sparse-13363299-L73100030011586123(None))
     <linkfile src="CleanSpec.mk" dest="build/CleanSpec.mk" />
     <linkfile src="buildspec.mk.default" dest="build/buildspec.mk.default" />
     <linkfile src="core" dest="build/core" />
@@ -29,7 +35,13 @@
   <project path="bionic" name="platform/bionic" revision="22865bf2a33b5a98f5636458566e6cd231e928bb" groups="pdk" upstream="android13-tests-release" />
   <project path="bootable/recovery" name="platform/bootable/recovery" groups="pdk" revision="d0ab6ef7da71a0da47bee0b408dc8c1cf625b283" upstream="android13-tests-release" />
   <project path="bootable/libbootloader" name="platform/bootable/libbootloader" revision="c89ecef9d9c6a8fe370a3b17e0456a156ff9b9c1" groups="vts,pdk" upstream="android13-tests-release" />
+<<<<<<< HEAD   (b57efa Pin manifest of android13-tests-release(None))
   <project path="cts" name="platform/cts" revision="b262c2ac768b4b3d635436f10fc1fbd231735299" groups="cts,pdk-cw-fs,pdk-fs" upstream="android13-tests-release" />
+||||||| BASE
+  <project path="cts" name="platform/cts" revision="73ca157403cf919f2a591ae66783e4cb7ebb5cc0" groups="cts,pdk-cw-fs,pdk-fs" upstream="android13-tests-release" />
+=======
+  <project path="cts" name="platform/cts" revision="70348fb6c200df087d4210edc03aa20b19cf2841" groups="cts,pdk-cw-fs,pdk-fs" upstream="android13-tests-release" />
+>>>>>>> BRANCH (988771 Pin manifest of sparse-13363299-L73100030011586123(None))
   <project path="dalvik" name="platform/dalvik" groups="pdk-cw-fs,pdk-fs" revision="63a409550581d053b55cb4ad2e9caba456ad5030" upstream="android13-tests-release" />
   <project path="developers/build" name="platform/developers/build" groups="developers,pdk" revision="9b775d9249f019055622bfa5549d12de8cac8f5c" upstream="android13-tests-release" />
   <project path="developers/demos" name="platform/developers/demos" groups="developers" revision="03814c35b8ee0a1284c667556260124d97466b28" upstream="android13-tests-release" />
