@@ -1,10 +1,16 @@
 <manifest>
 
   <remote name="aosp" fetch=".." review="https://android-review.googlesource.com/" />
-  <default revision="android15-tests-release" remote="aosp" sync-j="4" />
+  <default revision="sparse-13319160-L79100030011626629" remote="aosp" sync-j="4" />
 
   <contactinfo bugurl="go/repo-bug" />
+<<<<<<< HEAD   (acf3af Pin manifest of android15-tests-release(None))
   <project path="build/make" name="platform/build" groups="pdk" revision="693605eca70adc957210485b2b6c2c4000ec8541" upstream="android15-tests-release">
+||||||| BASE
+  <project path="build/make" name="platform/build" groups="pdk" revision="8b6609a1792a83deae2a42d7faa48e02b0463300" upstream="android15-tests-release">
+=======
+  <project path="build/make" name="platform/build" groups="pdk" revision="8c93593316bbbbd66c1d50d33385f99b7e79941a" upstream="android15-tests-release">
+>>>>>>> BRANCH (ab1601 Pin manifest of sparse-13319160-L79100030011626629(None))
     <linkfile src="CleanSpec.mk" dest="build/CleanSpec.mk" />
     <linkfile src="buildspec.mk.default" dest="build/buildspec.mk.default" />
     <linkfile src="core" dest="build/core" />
@@ -29,7 +35,13 @@
   <project path="bootable/deprecated-ota" name="platform/bootable/deprecated-ota" groups="pdk-cw" revision="951a7b93163bf46c424554a82dfb222b76d2e652" upstream="android15-tests-release" />
   <project path="bootable/recovery" name="platform/bootable/recovery" groups="pdk" revision="4f2b04b79a563e8f0fc7b3c0aec99ffaf9dc0afe" upstream="android15-tests-release" />
   <project path="bootable/libbootloader" name="platform/bootable/libbootloader" groups="vts,pdk" revision="b6a3e20b77261718b70e0b4070c75aa82fef6262" upstream="android15-tests-release" />
+<<<<<<< HEAD   (acf3af Pin manifest of android15-tests-release(None))
   <project path="cts" name="platform/cts" groups="cts,pdk-cw-fs,pdk-fs" revision="648552fd9c44c737071e748691e97ff566d99c2f" upstream="android15-tests-release" />
+||||||| BASE
+  <project path="cts" name="platform/cts" groups="cts,pdk-cw-fs,pdk-fs" revision="00bcdefcb85fb82355b08697728f3612c8b81367" upstream="android15-tests-release" />
+=======
+  <project path="cts" name="platform/cts" groups="cts,pdk-cw-fs,pdk-fs" revision="f16213656572c66ff4ef3d2baaff2459f1925188" upstream="android15-tests-release" />
+>>>>>>> BRANCH (ab1601 Pin manifest of sparse-13319160-L79100030011626629(None))
   <project path="dalvik" name="platform/dalvik" groups="pdk-cw-fs,pdk-fs" revision="055d459012065f78d96b68be8421640240ddf631" upstream="android15-tests-release" />
   <project path="developers/build" name="platform/developers/build" groups="developers,pdk" revision="f67ba0ed7047fa4b1981f652100094642d097724" upstream="android15-tests-release" />
   <project path="developers/demos" name="platform/developers/demos" groups="developers" revision="03814c35b8ee0a1284c667556260124d97466b28" upstream="android15-tests-release" />
@@ -1139,7 +1151,13 @@
   <project path="packages/inputmethods/LatinIME" name="platform/packages/inputmethods/LatinIME" groups="pdk-fs" revision="80062d0b4c5d2f5807c97126ef1afb26a45aa07c" upstream="android15-tests-release" />
   <project path="packages/inputmethods/LeanbackIME" name="platform/packages/inputmethods/LeanbackIME" groups="pdk-fs" revision="5a913b7a758506f63ae7f1193891ee71d5d6555f" upstream="android15-tests-release" />
   <project path="packages/modules/adb" name="platform/packages/modules/adb" groups="pdk" revision="a73b2d8c44809f60372e5654849c65e6653fec6f" upstream="android15-tests-release" />
+<<<<<<< HEAD   (acf3af Pin manifest of android15-tests-release(None))
   <project path="packages/modules/AdServices" name="platform/packages/modules/AdServices" groups="pdk-cw-fs,pdk-fs,sysui-studio" revision="8515c3877d1fa447d6698f17b1ec5db817573053" upstream="android15-tests-release" />
+||||||| BASE
+  <project path="packages/modules/AdServices" name="platform/packages/modules/AdServices" groups="pdk-cw-fs,pdk-fs,sysui-studio" revision="5468e56a3ea25fdf093d9f63e8e724ed6072e626" upstream="android15-tests-release" />
+=======
+  <project path="packages/modules/AdServices" name="platform/packages/modules/AdServices" groups="pdk-cw-fs,pdk-fs,sysui-studio" revision="169c89dfec2e7e555900e7daacb60628bbc2ee99" upstream="android15-tests-release" />
+>>>>>>> BRANCH (ab1601 Pin manifest of sparse-13319160-L79100030011626629(None))
   <project path="packages/modules/AppSearch" name="platform/packages/modules/AppSearch" groups="pdk" revision="2c161e02d58d58736f81ea72c128947f4ff8f390" upstream="android15-tests-release" />
   <project path="packages/modules/ArtPrebuilt" name="platform/packages/modules/ArtPrebuilt" groups="pdk" clone-depth="1" revision="bee62eeff9f366e5887a439b71f17a43d678be81" upstream="android15-tests-release" />
   <project path="packages/modules/Bluetooth" name="platform/packages/modules/Bluetooth" groups="pdk" revision="b9dca9f467f9079d01d3931d38ce1d672b111398" upstream="android15-tests-release" />
@@ -1350,7 +1368,13 @@
   <project path="tools/asuite" name="platform/tools/asuite" groups="pdk" revision="81eb4a2ac4d08c70bef69635ebead7f26158a112" upstream="android15-tests-release" />
   <project path="tools/carrier_settings" name="platform/tools/carrier_settings" groups="tools" revision="4eb4a1dad83637200eb2aada232b536706613665" upstream="android15-tests-release" />
   <project path="tools/currysrc" name="platform/tools/currysrc" groups="pdk" revision="5819393ca04902c8fea8f07062d7e38f76aa36c5" upstream="android15-tests-release" />
+<<<<<<< HEAD   (acf3af Pin manifest of android15-tests-release(None))
   <project path="tools/deviceinfra/prebuilts" name="platform/tools/deviceinfra/prebuilts" groups="pdk,tools" revision="e2295e180457c521bebca527021ca0efcf3dbd42" upstream="android15-tests-release" />
+||||||| BASE
+  <project path="tools/deviceinfra/prebuilts" name="platform/tools/deviceinfra/prebuilts" groups="pdk,tools" revision="4465f29638a07d5cc431dd763acc25b335c97bcf" upstream="android15-tests-release" />
+=======
+  <project path="tools/deviceinfra/prebuilts" name="platform/tools/deviceinfra/prebuilts" groups="pdk,tools" revision="b0d874c3f096560c49d441f0c67cfb7af9828e7c" upstream="android15-tests-release" />
+>>>>>>> BRANCH (ab1601 Pin manifest of sparse-13319160-L79100030011626629(None))
   <project path="tools/dexter" name="platform/tools/dexter" groups="tools,pdk-cw-fs,pdk-fs" revision="27695d3ceda1808b49cdc4aa1d5ed636e56871fa" upstream="android15-tests-release" />
   <project path="tools/doc_generation" name="platform/tools/doc_generation" groups="tools,pdk" revision="a17cc37541597fbb02676bbda5afcc2b1077cbf7" upstream="android15-tests-release" />
   <project path="tools/external_updater" name="platform/tools/external_updater" groups="tools" revision="4cb92fdf950088feb6a4efcc932a2a235557a4b5" upstream="android15-tests-release" />
@@ -1368,7 +1392,13 @@
   <project path="tools/test/mobly_extensions" name="platform/tools/test/mobly_extensions" groups="pdk" revision="050b47820173185eba555d2edf09a17334e375a9" upstream="android15-tests-release" />
   <project path="tools/test/mobly_snippets" name="platform/tools/test/mobly_snippets" groups="pdk" revision="cd87a9cf11be58c4fc17af8d0ab14281c46c14ed" upstream="android15-tests-release" />
   <project path="tools/test/openhst" name="platform/tools/test/openhst" groups="tools" revision="1b5ad3e9ba5b82967bb9bfd2e63efc075ef3df75" upstream="android15-tests-release" />
+<<<<<<< HEAD   (acf3af Pin manifest of android15-tests-release(None))
   <project path="tools/tradefederation/prebuilts" name="platform/tools/tradefederation/prebuilts" groups="pdk,tradefed" clone-depth="1" revision="f7e9c04ceaccb9cfa2f575bd5409e061fad0081e" upstream="android15-tests-release" />
+||||||| BASE
+  <project path="tools/tradefederation/prebuilts" name="platform/tools/tradefederation/prebuilts" groups="pdk,tradefed" clone-depth="1" revision="a697995866a9a874cb2048417ab250f3547760cd" upstream="android15-tests-release" />
+=======
+  <project path="tools/tradefederation/prebuilts" name="platform/tools/tradefederation/prebuilts" groups="pdk,tradefed" clone-depth="1" revision="3d5f6954937b372815a20c52a1b891bfd9ef15dd" upstream="android15-tests-release" />
+>>>>>>> BRANCH (ab1601 Pin manifest of sparse-13319160-L79100030011626629(None))
   <project path="tools/treble" name="platform/tools/treble" groups="tools,pdk" revision="d15b469cdcbd79b625066924477fe9d314f1f349" upstream="android15-tests-release" />
   <project path="tools/trebuchet" name="platform/tools/trebuchet" groups="tools,cts,pdk,pdk-cw-fs,pdk-fs" revision="14e85d58461740d86077d268c623249077d8ae09" upstream="android15-tests-release" />
   <project path="trusty/device/arm/generic-arm64" name="trusty/device/arm/generic-arm64" groups="trusty" revision="f49beacbb089828255d293f34d7a0f64fa7623a5" upstream="android15-tests-release" />
