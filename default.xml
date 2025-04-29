@@ -1,10 +1,16 @@
 <manifest>
 
   <remote name="aosp" fetch=".." review="https://android-review.googlesource.com/" />
-  <default revision="android15-tests-release" remote="aosp" sync-j="4" />
+  <default revision="sparse-13413693-L78500030011636094" remote="aosp" sync-j="4" />
 
   <contactinfo bugurl="go/repo-bug" />
+<<<<<<< HEAD   (aedb69 Pin manifest of android15-tests-release(None))
   <project path="build/make" name="platform/build" groups="pdk" revision="6814f297979cdd1cda22526399852e7abca48dfe" upstream="android15-tests-release">
+||||||| BASE
+  <project path="build/make" name="platform/build" groups="pdk" revision="693605eca70adc957210485b2b6c2c4000ec8541" upstream="android15-tests-release">
+=======
+  <project path="build/make" name="platform/build" groups="pdk" revision="d57b94930bfa15a6e81fc5b5dd9fe0b1be226517" upstream="android15-tests-release">
+>>>>>>> BRANCH (ba1e3a Pin manifest of sparse-13413693-L78500030011636094(None))
     <linkfile src="CleanSpec.mk" dest="build/CleanSpec.mk" />
     <linkfile src="buildspec.mk.default" dest="build/buildspec.mk.default" />
     <linkfile src="core" dest="build/core" />
@@ -1048,7 +1054,13 @@
   <project path="hardware/samsung/nfc" name="platform/hardware/samsung/nfc" groups="pdk" revision="d4195a0bdfe35a6201cf1b5e222eb532a92cff2a" upstream="android15-tests-release" />
   <project path="hardware/synaptics/wlan" name="platform/hardware/synaptics/wlan" groups="pdk" revision="1d85202d8e653854c766a8d6f4a9f6590037cb00" upstream="android15-tests-release" />
   <project path="hardware/ti/am57x" name="platform/hardware/ti/am57x" groups="pdk" revision="051ca1565ae8fb7e8e23f0dbcd94460f5a9ad522" upstream="android15-tests-release" />
+<<<<<<< HEAD   (aedb69 Pin manifest of android15-tests-release(None))
   <project path="kernel/configs" name="kernel/configs" groups="vts,pdk" revision="d3d9d685adad0af723af560e4a7427aecb6a5ab9" upstream="android15-tests-release" />
+||||||| BASE
+  <project path="kernel/configs" name="kernel/configs" groups="vts,pdk" revision="a25e335062c87c0f1b41cca9107801e6108a3816" upstream="android15-tests-release" />
+=======
+  <project path="kernel/configs" name="kernel/configs" groups="vts,pdk" revision="3cb5563db36ee92ce5a4019474d6b0ff48c72cf9" upstream="android15-tests-release" />
+>>>>>>> BRANCH (ba1e3a Pin manifest of sparse-13413693-L78500030011636094(None))
   <project path="kernel/prebuilts/6.1/arm64" name="kernel/prebuilts/6.1/arm64" groups="pdk" clone-depth="1" revision="c5d6772fa475641220afd417ab3ad8fd2c1709fc" upstream="android15-tests-release" />
   <project path="kernel/prebuilts/6.1/x86_64" name="kernel/prebuilts/6.1/x86-64" groups="pdk" clone-depth="1" revision="9b099cdefeeda370742633ff02403d339eed489c" upstream="android15-tests-release" />
   <project path="kernel/prebuilts/6.6/arm64" name="kernel/prebuilts/6.6/arm64" groups="pdk" clone-depth="1" revision="3d04f9561d986267e1e8f944828b3f9f6ea4495d" upstream="android15-tests-release" />
