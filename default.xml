@@ -1,11 +1,23 @@
 <manifest>
 
   <remote name="aosp" fetch=".." review="https://android-review.googlesource.com/" />
+<<<<<<< HEAD   (87144a Pin manifest of android13-tests-release(None))
   <default revision="android13-tests-release" remote="aosp" sync-j="4" />
+||||||| BASE
+  <default revision="sparse-13414456-L65000030011656369" remote="aosp" sync-j="4" />
+=======
+  <default revision="sparse-13430469-L42600030011712592" remote="aosp" sync-j="4" />
+>>>>>>> BRANCH (96d745 Pin manifest of sparse-13430469-L42600030011712592(None))
 
   <contactinfo bugurl="go/repo-bug" />
   
+<<<<<<< HEAD   (87144a Pin manifest of android13-tests-release(None))
   <project path="build/make" name="platform/build" revision="597573b094e69eaba378093beb5b5ff2e4784ed1" groups="pdk" upstream="android13-tests-release">
+||||||| BASE
+  <project path="build/make" name="platform/build" revision="b16229efdea40d1b76dca03608062b9d227f45fa" groups="pdk" upstream="android13-tests-release">
+=======
+  <project path="build/make" name="platform/build" revision="1fbf3543846e909812c384e04f874d09092928bb" groups="pdk" upstream="android13-tests-release">
+>>>>>>> BRANCH (96d745 Pin manifest of sparse-13430469-L42600030011712592(None))
     <linkfile src="CleanSpec.mk" dest="build/CleanSpec.mk" />
     <linkfile src="buildspec.mk.default" dest="build/buildspec.mk.default" />
     <linkfile src="core" dest="build/core" />
@@ -29,7 +41,13 @@
   <project path="bionic" name="platform/bionic" revision="22865bf2a33b5a98f5636458566e6cd231e928bb" groups="pdk" upstream="android13-tests-release" />
   <project path="bootable/recovery" name="platform/bootable/recovery" groups="pdk" revision="d0ab6ef7da71a0da47bee0b408dc8c1cf625b283" upstream="android13-tests-release" />
   <project path="bootable/libbootloader" name="platform/bootable/libbootloader" revision="c89ecef9d9c6a8fe370a3b17e0456a156ff9b9c1" groups="vts,pdk" upstream="android13-tests-release" />
+<<<<<<< HEAD   (87144a Pin manifest of android13-tests-release(None))
   <project path="cts" name="platform/cts" revision="fe4871fba32a1b0953a17386cca1786361b8f239" groups="cts,pdk-cw-fs,pdk-fs" upstream="android13-tests-release" />
+||||||| BASE
+  <project path="cts" name="platform/cts" revision="70348fb6c200df087d4210edc03aa20b19cf2841" groups="cts,pdk-cw-fs,pdk-fs" upstream="android13-tests-release" />
+=======
+  <project path="cts" name="platform/cts" revision="e7089e74da4aba63da42cceac986e02057c055d2" groups="cts,pdk-cw-fs,pdk-fs" upstream="android13-tests-release" />
+>>>>>>> BRANCH (96d745 Pin manifest of sparse-13430469-L42600030011712592(None))
   <project path="dalvik" name="platform/dalvik" groups="pdk-cw-fs,pdk-fs" revision="63a409550581d053b55cb4ad2e9caba456ad5030" upstream="android13-tests-release" />
   <project path="developers/build" name="platform/developers/build" groups="developers,pdk" revision="9b775d9249f019055622bfa5549d12de8cac8f5c" upstream="android13-tests-release" />
   <project path="developers/demos" name="platform/developers/demos" groups="developers" revision="03814c35b8ee0a1284c667556260124d97466b28" upstream="android13-tests-release" />
