@@ -1,11 +1,23 @@
 <manifest>
 
   <remote name="aosp" fetch=".." review="https://android-review.googlesource.com/" />
+<<<<<<< HEAD   (9a21b2 Pin manifest of android12L-tests-release(None))
   <default revision="android12L-tests-release" remote="aosp" sync-j="4" />
+||||||| BASE
+  <default revision="sparse-13315890-L19100030011688690" remote="aosp" sync-j="4" />
+=======
+  <default revision="sparse-13429981-L62700030011767772" remote="aosp" sync-j="4" />
+>>>>>>> BRANCH (aa507c Pin manifest of sparse-13429981-L62700030011767772(None))
 
   <contactinfo bugurl="go/repo-bug" />
 
+<<<<<<< HEAD   (9a21b2 Pin manifest of android12L-tests-release(None))
   <project path="build/make" name="platform/build" revision="994112e38c4b50a811695eda2a257cf07effdde8" groups="pdk" upstream="android12L-tests-release">
+||||||| BASE
+  <project path="build/make" name="platform/build" revision="d1f8a8a7c0f4b321f014c6e0bbcc31b0daafda62" groups="pdk" upstream="android12L-tests-release">
+=======
+  <project path="build/make" name="platform/build" revision="682bc21638a4a9e99a080ade1e65fa6f4f890f4e" groups="pdk" upstream="android12L-tests-release">
+>>>>>>> BRANCH (aa507c Pin manifest of sparse-13429981-L62700030011767772(None))
     <copyfile src="core/root.mk" dest="Makefile" />
     <linkfile src="CleanSpec.mk" dest="build/CleanSpec.mk" />
     <linkfile src="buildspec.mk.default" dest="build/buildspec.mk.default" />
@@ -30,7 +42,13 @@
   <project path="bootable/recovery" name="platform/bootable/recovery" groups="pdk" revision="e8aadb8b03fca3c1e0fd938e8f8486de4bafd965" upstream="android12L-tests-release" />
   <project path="bootable/libbootloader" name="platform/bootable/libbootloader" groups="vts,pdk" revision="adde7e6fdd387032ce321d46842318ef8d7f68a0" upstream="android12L-tests-release" />
   <project path="compatibility/cdd" name="platform/compatibility/cdd" groups="pdk" revision="b894313362dca9782471f090530f5e0896115efa" upstream="android12L-tests-release" />
+<<<<<<< HEAD   (9a21b2 Pin manifest of android12L-tests-release(None))
   <project path="cts" name="platform/cts" revision="b1eba81179127750442bc8a090ebc385ec539c9c" groups="cts,pdk-cw-fs,pdk-fs" upstream="android12L-tests-release" />
+||||||| BASE
+  <project path="cts" name="platform/cts" revision="b29a7821b5b099417fa68526fabedd51dfb704ac" groups="cts,pdk-cw-fs,pdk-fs" upstream="android12L-tests-release" />
+=======
+  <project path="cts" name="platform/cts" revision="fe0fc65f7bed3fc1f2aa2506536dde7a922e5b2e" groups="cts,pdk-cw-fs,pdk-fs" upstream="android12L-tests-release" />
+>>>>>>> BRANCH (aa507c Pin manifest of sparse-13429981-L62700030011767772(None))
   <project path="dalvik" name="platform/dalvik" groups="pdk-cw-fs,pdk-fs" revision="ae1c3ddc6f5863c97e2b98e1213cb284620ee1fd" upstream="android12L-tests-release" />
   <project path="developers/build" name="platform/developers/build" groups="developers,pdk" revision="4e30fdb4cd8f7176f7341fd037ad2235b00c32f7" upstream="android12L-tests-release" />
   <project path="developers/demos" name="platform/developers/demos" groups="developers" revision="03814c35b8ee0a1284c667556260124d97466b28" upstream="android12L-tests-release" />
