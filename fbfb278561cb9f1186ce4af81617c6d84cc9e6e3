@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c65cfd0d_f529554c",
+        "filename": "default.xml",
+        "patchSetId": 2
+      },
+      "lineNbr": 1377,
+      "author": {
+        "id": 1591737
+      },
+      "writtenOn": "2025-05-05T23:44:30Z",
+      "side": 0,
+      "message": "I think this branch has been switched to TF prebuilt. No?",
+      "range": {
+        "startLine": 1377,
+        "startChar": 0,
+        "endLine": 1377,
+        "endChar": 138
+      },
+      "revId": "fbfb278561cb9f1186ce4af81617c6d84cc9e6e3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
