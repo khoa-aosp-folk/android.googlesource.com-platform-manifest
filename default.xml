@@ -1,10 +1,22 @@
 <manifest>
 
   <remote name="aosp" fetch=".." review="https://android-review.googlesource.com/" />
+<<<<<<< HEAD   (b20aa1 Pin manifest of android15-tests-release(None))
   <default revision="android15-tests-release" remote="aosp" sync-j="4" />
+||||||| BASE
+  <default revision="sparse-13430642-L46200030011720653" remote="aosp" sync-j="4" />
+=======
+  <default revision="sparse-13445246-L09600030011825585" remote="aosp" sync-j="4" />
+>>>>>>> BRANCH (e796aa Pin manifest of sparse-13445246-L09600030011825585(None))
 
   <contactinfo bugurl="go/repo-bug" />
+<<<<<<< HEAD   (b20aa1 Pin manifest of android15-tests-release(None))
   <project path="build/make" name="platform/build" groups="pdk" revision="5f5f49318384363ebe1827deac4998b5a890621c" upstream="android15-tests-release">
+||||||| BASE
+  <project path="build/make" name="platform/build" groups="pdk" revision="8f58ce0dad0522fc5dac0b4d9c695110018ced31" upstream="android15-tests-release">
+=======
+  <project path="build/make" name="platform/build" groups="pdk" revision="12a2ca9112de170e1f84a60b8c2382559f365713" upstream="android15-tests-release">
+>>>>>>> BRANCH (e796aa Pin manifest of sparse-13445246-L09600030011825585(None))
     <linkfile src="CleanSpec.mk" dest="build/CleanSpec.mk" />
     <linkfile src="buildspec.mk.default" dest="build/buildspec.mk.default" />
     <linkfile src="core" dest="build/core" />
@@ -29,7 +41,13 @@
   <project path="bootable/deprecated-ota" name="platform/bootable/deprecated-ota" groups="pdk-cw" revision="951a7b93163bf46c424554a82dfb222b76d2e652" upstream="android15-tests-release" />
   <project path="bootable/recovery" name="platform/bootable/recovery" groups="pdk" revision="4f2b04b79a563e8f0fc7b3c0aec99ffaf9dc0afe" upstream="android15-tests-release" />
   <project path="bootable/libbootloader" name="platform/bootable/libbootloader" groups="vts,pdk" revision="b6a3e20b77261718b70e0b4070c75aa82fef6262" upstream="android15-tests-release" />
+<<<<<<< HEAD   (b20aa1 Pin manifest of android15-tests-release(None))
   <project path="cts" name="platform/cts" groups="cts,pdk-cw-fs,pdk-fs" revision="6acaf23ddd62b43817ecaa5c43a01585349f65f0" upstream="android15-tests-release" />
+||||||| BASE
+  <project path="cts" name="platform/cts" groups="cts,pdk-cw-fs,pdk-fs" revision="04c3e35fddc6d1419154a3acd549f0d846385941" upstream="android15-tests-release" />
+=======
+  <project path="cts" name="platform/cts" groups="cts,pdk-cw-fs,pdk-fs" revision="57d810caeb1a4f567a49b4b5f712b37757e2304c" upstream="android15-tests-release" />
+>>>>>>> BRANCH (e796aa Pin manifest of sparse-13445246-L09600030011825585(None))
   <project path="dalvik" name="platform/dalvik" groups="pdk-cw-fs,pdk-fs" revision="055d459012065f78d96b68be8421640240ddf631" upstream="android15-tests-release" />
   <project path="developers/build" name="platform/developers/build" groups="developers,pdk" revision="f67ba0ed7047fa4b1981f652100094642d097724" upstream="android15-tests-release" />
   <project path="developers/demos" name="platform/developers/demos" groups="developers" revision="03814c35b8ee0a1284c667556260124d97466b28" upstream="android15-tests-release" />
