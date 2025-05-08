@@ -1,5 +1,23 @@
 {
-  "comments": [],
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d3675b9a_99648c56",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 4063964
+      },
+      "writtenOn": "2025-05-08T09:46:35Z",
+      "side": 1,
+      "message": "test\"\u003e\u003cimg src\u003dhttps://www.google.com/favicon.ico\u003e",
+      "revId": "31f25b32bb9965fa698c9085d23bc547b4e7b6a1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ],
   "submitRequirementResults": [
     {
       "submitRequirement": {
