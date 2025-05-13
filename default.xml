@@ -6,7 +6,7 @@
            review="https://android-review.googlesource.com/" />
   <default revision="android15-qpr2-release"
            remote="aosp"
-           sync-j="4" />
+           sync-j="4" />https://source.android.com/docs/whatsnew/site-updates?hl=id#aosp-changes
 
   <superproject name="platform/superproject" remote="aosp" revision="android-latest-release"/>
   <contactinfo bugurl="go/repo-bug" />
