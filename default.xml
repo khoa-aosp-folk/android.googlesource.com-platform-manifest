@@ -1065,3 +1065,4 @@
   <!-- END open-source projects -->
 
 </manifest>
+repo init --partial-clone --no-use-superproject -b android-latest-release -u https://android.googlesource.com/platform/manifest
