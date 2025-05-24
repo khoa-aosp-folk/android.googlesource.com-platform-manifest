@@ -1061,7 +1061,6 @@
   <project path="trusty/user/base" name="trusty/lib" groups="trusty,pdk" />
   <project path="trusty/vendor/google/aosp" name="trusty/vendor/google/aosp" groups="trusty,pdk">
     <copyfile src="lk_inc.mk" dest="lk_inc.mk" />
-  </project>
-  <!-- END open-source projects -->
-
-</manifest>
+  </project
+  <!-- END open-source projects --
+</manifest>??
