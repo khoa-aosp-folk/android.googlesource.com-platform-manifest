@@ -1,3 +1,4 @@
+repo init --partial-clone --no-use-superproject -b android-latest-release -u https://android.googlesource.com/platform/manifest
 <?xml version="1.0" encoding="UTF-8"?>
 <manifest>
 
