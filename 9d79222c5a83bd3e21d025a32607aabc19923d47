@@ -1,5 +1,23 @@
 {
-  "comments": [],
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "9f79160f_b18268c6",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 4160592
+      },
+      "writtenOn": "2025-06-20T00:07:11Z",
+      "side": 1,
+      "message": "repo download -b change-3667278 platform/manifest 3667278",
+      "revId": "9d79222c5a83bd3e21d025a32607aabc19923d47",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ],
   "submitRequirementResults": [
     {
       "submitRequirement": {
