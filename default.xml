@@ -18,8 +18,17 @@
   
   <project path="external/compose-hero-benchmarks/poxedex-compose" name="platform/external/compose-hero-benchmarks/poxedex-compose" clone-depth="1" revision="e777ba83c95e103a5be4f2b24511ac84deb74159" upstream="androidx-appsearch-release" />
 
+<<<<<<< HEAD   (c83131 Pin manifest of androidx-appsearch-release(None))
   
   <project path="external/protobuf" name="platform/external/protobuf" clone-depth="1" revision="24a7e90629553667d2c1f5f748e5c5242790f7e5" upstream="androidx-appsearch-release" />
+||||||| BASE
+  <!-- External Compose Hero Benchmark Targets -->
+  <project path="external/compose-hero-benchmarks/poxedex-compose" name="platform/external/compose-hero-benchmarks/poxedex-compose" clone-depth="1"/>
+=======
+  <!-- External Compose Hero Benchmark Targets -->
+  <project path="external/compose-hero-benchmarks/poxedex-compose" name="platform/external/compose-hero-benchmarks/poxedex-compose" clone-depth="1"/>
+  <project path="external/compose-hero-benchmarks/pokedex-views" name="platform/external/compose-hero-benchmarks/pokedex-views" clone-depth="1"/>
+>>>>>>> BRANCH (a0d986 Add external/compose-hero-benchmarks/pokedex-views to manife)
 
   <project path="prebuilts/androidx/chrome-for-testing" name="platform/prebuilts/androidx/chrome-for-testing" clone-depth="1" revision="554ec2c1ece82dcbe358592caf4c86a11ea49e62" upstream="androidx-appsearch-release" />
   <project path="prebuilts/androidx/external" name="platform/prebuilts/androidx/external" clone-depth="1" revision="7e13f9c72815cd74249898a097e56f4c3c3aabdf" upstream="androidx-appsearch-release" />
