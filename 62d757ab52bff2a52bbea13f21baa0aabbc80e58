@@ -16,6 +16,23 @@
       "message": "Aurimas for CR+2",
       "revId": "62d757ab52bff2a52bbea13f21baa0aabbc80e58",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "da57255e_b39b867e",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1086749
+      },
+      "writtenOn": "2025-06-24T18:18:09Z",
+      "side": 1,
+      "message": "You will also need to add this to `goog/androidx-studio-integration` and `goog/androidx-platform-dev` manifests.",
+      "revId": "62d757ab52bff2a52bbea13f21baa0aabbc80e58",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
