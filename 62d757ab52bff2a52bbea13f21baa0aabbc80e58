@@ -33,6 +33,24 @@
       "message": "You will also need to add this to `goog/androidx-studio-integration` and `goog/androidx-platform-dev` manifests.",
       "revId": "62d757ab52bff2a52bbea13f21baa0aabbc80e58",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "c1b727c7_5e707c61",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1568678
+      },
+      "writtenOn": "2025-06-25T11:30:55Z",
+      "side": 1,
+      "message": "Thanks for the direction; I\u0027ve created cls for those as well.",
+      "parentUuid": "da57255e_b39b867e",
+      "revId": "62d757ab52bff2a52bbea13f21baa0aabbc80e58",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
