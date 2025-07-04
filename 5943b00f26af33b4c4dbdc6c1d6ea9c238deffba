@@ -16,6 +16,23 @@
       "message": "Marked as unresolved.",
       "revId": "5943b00f26af33b4c4dbdc6c1d6ea9c238deffba",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "11222b46_0532da26",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 4210457
+      },
+      "writtenOn": "2025-07-04T06:22:54Z",
+      "side": 1,
+      "message": "Marked as unresolved.",
+      "revId": "5943b00f26af33b4c4dbdc6c1d6ea9c238deffba",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ],
   "submitRequirementResults": [
