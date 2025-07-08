@@ -1,5 +1,15 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <manifest>
+<<<<<<< HEAD   (39b67e00ddc22a81325ed389274ea073a45f6777 Merge empty history for sparse-12614902-L72400030013774753)
+||||||| BASE
+  <remote name="aosp" fetch=".." review="https://android-review.googlesource.com/" />
+  <default revision="androidx-androidx-tv-material-release" remote="aosp" />
+  <project path="build/make" name="platform/build" revision="40ad4d25a8698c779a3ebd0692d272e2ab8a3c72" upstream="androidx-androidx-tv-material-release" />
+=======
+  <remote name="aosp" fetch=".." review="https://android-review.googlesource.com/" />
+  <default revision="sparse-12614902-L80400030013812924" remote="aosp" />
+  <project path="build/make" name="platform/build" revision="be3b24b7c41924baa8871405b40909eda9497a97" upstream="androidx-androidx-tv-material-release" />
+>>>>>>> BRANCH (13d2fb4542b2568a07a068b6592ea8d3a2376459 Pin manifest of sparse-12614902-L80400030013812924(None))
 
   <remote fetch=".." name="aosp" review="https://android-review.googlesource.com/" />
   <default remote="aosp" revision="sparse-4986261-L13200000208673522" sync-j="4" />
