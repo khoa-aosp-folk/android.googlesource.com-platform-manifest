@@ -16,6 +16,23 @@
       "message": "3690735: Edit default.xml | https://android-review.googlesource.com/c/platform/manifest/+/3690735",
       "revId": "26c9ecb913acc04acc1b8ae05bc0ed3e8cf7f219",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "5392c084_b10dab30",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 4106734
+      },
+      "writtenOn": "2025-07-09T13:46:56Z",
+      "side": 1,
+      "message": "/COMMIT_MSG",
+      "revId": "26c9ecb913acc04acc1b8ae05bc0ed3e8cf7f219",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
