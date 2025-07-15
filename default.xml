@@ -32,6 +32,7 @@
   <project path="prebuilts/androidx/ink" name="platform/prebuilts/androidx/ink" clone-depth="1" />
   <project path="prebuilts/androidx/traceprocessor" name="platform/prebuilts/androidx/traceprocessor" clone-depth="1" />
   <project path="prebuilts/androidx/konan" name="platform/prebuilts/androidx/konan" clone-depth="1" />
+  <project path="prebuilts/androidx/webgpu" name="platform/prebuilts/androidx/webgpu" clone-depth="1" />
   <project path="prebuilts/androidx/xr" name="platform/prebuilts/androidx/xr" clone-depth="1" />
   <!-- Tools dependencies -->
   <!-- Config: shallow + metalava-main revision -->
@@ -141,6 +142,12 @@
     clone-depth="1" >
     <linkfile src="ninja" dest="prebuilts/fullsdk-linux/native-build-tools/bin/ninja" />
   </project>
+<<<<<<< HEAD   (843290e5f731c1aadc14dcb4efd093c6963f178c DO NOT MERGE ANYWHERE Create manifest for androidx-xr-arcore)
+||||||| BASE
+  
+=======
+
+>>>>>>> BRANCH (62d757ab52bff2a52bbea13f21baa0aabbc80e58 Add webgpu prebuilt repository to androidx-main manifest)
   <!-- JDK dependencies -->
   <!-- Config: shallow -->
   <project
@@ -151,6 +158,12 @@
     path="prebuilts/jdk/jdk21"
     name="platform/prebuilts/jdk/jdk21"
     clone-depth="1" />
+<<<<<<< HEAD   (843290e5f731c1aadc14dcb4efd093c6963f178c DO NOT MERGE ANYWHERE Create manifest for androidx-xr-arcore)
+||||||| BASE
+  
+=======
+
+>>>>>>> BRANCH (62d757ab52bff2a52bbea13f21baa0aabbc80e58 Add webgpu prebuilt repository to androidx-main manifest)
   <!-- Golden images -->
   <project path="golden" name="platform/frameworks/support-golden" clone-depth="1" />
   <!-- END dependencies -->
