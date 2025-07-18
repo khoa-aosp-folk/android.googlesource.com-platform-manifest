@@ -1,5 +1,23 @@
 {
-  "comments": [],
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "aaa82366_4fb8db0e",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 4225029
+      },
+      "writtenOn": "2025-07-18T23:27:40Z",
+      "side": 1,
+      "message": "curl \"https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent\" \\\n  -H \u0027Content-Type: application/json\u0027 \\\n  -H \u0027X-goog-api-key: GEMINI_API_KEY\u0027 \\\n  -X POST \\\n  -d \u0027{\n    \"contents\": [\n      {\n        \"parts\": [\n          {\n            \"text\": \"Explain how AI works in a few words\"\n          }\n        ]\n      }\n    ]\n  }\u0027",
+      "revId": "e92b57f934e10ba6f4a58fdd0e76ee2d3f30540a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ],
   "submitRequirementResults": [
     {
       "submitRequirement": {
