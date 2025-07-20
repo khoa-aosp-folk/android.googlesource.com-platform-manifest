@@ -9,7 +9,7 @@
            sync-j="4" />
 
   <superproject name="platform/superproject" remote="aosp" revision="android-latest-release"/>
-  <contactinfo bugurl="go/repo-bug" />
+  <contactinfo bugurl="go/repo-bug" />repo init --partial-clone --no-use-superproject -b android-latest-release -u https://android.googlesource.com/platform/manifest
 
   <!-- BEGIN open-source projects -->
   <project path="build/make" name="platform/build" groups="pdk,sysui-studio" >
