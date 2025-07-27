@@ -1,5 +1,23 @@
 {
-  "comments": [],
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "9ed5c2b2_37c7aa77",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 4247833
+      },
+      "writtenOn": "2025-07-27T22:55:22Z",
+      "side": 1,
+      "message": "Android Platform Manifest",
+      "revId": "cbb6c19ec490f2011b55c278cdfb59929485dc3d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ],
   "submitRequirementResults": [
     {
       "submitRequirement": {
