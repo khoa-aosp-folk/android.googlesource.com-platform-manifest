@@ -33,6 +33,23 @@
       "message": "Vote",
       "revId": "c92bd758bd1f48456f1232f1f26fd3507fedcb3f",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "f2494136_5bb4e40e",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 4247833
+      },
+      "writtenOn": "2025-07-27T22:52:58Z",
+      "side": 1,
+      "message": "Android Platform Manifest",
+      "revId": "c92bd758bd1f48456f1232f1f26fd3507fedcb3f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ],
   "submitRequirementResults": [
