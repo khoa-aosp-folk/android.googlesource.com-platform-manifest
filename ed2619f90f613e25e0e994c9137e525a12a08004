@@ -16,6 +16,23 @@
       "message": "Ala mrd",
       "revId": "ed2619f90f613e25e0e994c9137e525a12a08004",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "7267c35e_0d122b4b",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 4238814
+      },
+      "writtenOn": "2025-07-27T03:07:16Z",
+      "side": 1,
+      "message": "https://android-review.googlesource.com/c/platform/manifest/+/3709826/comments/5ccb2703_cdfb318b",
+      "revId": "ed2619f90f613e25e0e994c9137e525a12a08004",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ],
   "submitRequirementResults": [
