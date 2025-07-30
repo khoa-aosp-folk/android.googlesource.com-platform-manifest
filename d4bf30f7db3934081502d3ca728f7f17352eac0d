@@ -33,6 +33,23 @@
       "message": "Heu",
       "revId": "d4bf30f7db3934081502d3ca728f7f17352eac0d",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "2bdb9094_34de637f",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 4264655
+      },
+      "writtenOn": "2025-07-30T18:00:32Z",
+      "side": 1,
+      "message": "Thanks",
+      "revId": "d4bf30f7db3934081502d3ca728f7f17352eac0d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ],
   "submitRequirementResults": [
