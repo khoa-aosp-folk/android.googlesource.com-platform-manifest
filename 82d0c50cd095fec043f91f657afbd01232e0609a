@@ -1,5 +1,23 @@
 {
-  "comments": [],
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "59132629_51e365c7",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 4222633
+      },
+      "writtenOn": "2025-08-10T06:59:46Z",
+      "side": 1,
+      "message": "git fetch https://android.googlesource.com/platform/packages/modules/common refs/changes/42/1715642/1 \u0026\u0026 git checkout FETCH_HEAD",
+      "revId": "82d0c50cd095fec043f91f657afbd01232e0609a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ],
   "submitRequirementResults": [
     {
       "submitRequirement": {
