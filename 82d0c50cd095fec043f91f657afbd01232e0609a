@@ -16,6 +16,41 @@
       "message": "git fetch https://android.googlesource.com/platform/packages/modules/common refs/changes/42/1715642/1 \u0026\u0026 git checkout FETCH_HEAD",
       "revId": "82d0c50cd095fec043f91f657afbd01232e0609a",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "7f375199_aa7c6603",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 4222633
+      },
+      "writtenOn": "2025-08-10T07:01:20Z",
+      "side": 1,
+      "message": "https://android-review.googlesource.com/c/platform/manifest/+/3725586/comments/59132629_51e365c7",
+      "revId": "82d0c50cd095fec043f91f657afbd01232e0609a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "3514b677_50ff9c6d",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 4222633
+      },
+      "writtenOn": "2025-08-10T07:01:20Z",
+      "side": 1,
+      "message": "From 82d0c50cd095fec043f91f657afbd01232e0609a Mon Sep 17 00:00:00 2001\nFrom: Android Build Coastguard Worker \u003candroid-build-coastguard-worker@google.com\u003e\nDate: Sat, 09 Aug 2025 16:24:09 -0700\nSubject: [PATCH] Pin manifest of android15-tests-release(None)\n\nChange-Id: Ied5b40e571040537532ec54d6c0d567f97729b22\n---\n\ndiff --git a/default.xml b/default.xml\nindex 179862c..0ccae1b 100644\n--- a/default.xml\n+++ b/default.xml\n@@ -4,7 +4,7 @@\n   \u003cdefault revision\u003d\"android15-tests-release\" remote\u003d\"aosp\" sync-j\u003d\"4\" /\u003e\n \n   \u003ccontactinfo bugurl\u003d\"go/repo-bug\" /\u003e\n-  \u003cproject path\u003d\"build/make\" name\u003d\"platform/build\" groups\u003d\"pdk\" revision\u003d\"c70700b209e9178945600b5c8b1ddb3b834ddf94\" upstream\u003d\"android15-tests-release\"\u003e\n+  \u003cproject path\u003d\"build/make\" name\u003d\"platform/build\" groups\u003d\"pdk\" revision\u003d\"0e551a2553d85b12b437d9e290a0b9a9c3f6228f\" upstream\u003d\"android15-tests-release\"\u003e\n     \u003clinkfile src\u003d\"CleanSpec.mk\" dest\u003d\"build/CleanSpec.mk\" /\u003e\n     \u003clinkfile src\u003d\"buildspec.mk.default\" dest\u003d\"build/buildspec.mk.default\" /\u003e\n     \u003clinkfile src\u003d\"core\" dest\u003d\"build/core\" /\u003e\n@@ -29,7 +29,7 @@\n   \u003cproject path\u003d\"bootable/deprecated-ota\" name\u003d\"platform/bootable/deprecated-ota\" groups\u003d\"pdk-cw\" revision\u003d\"951a7b93163bf46c424554a82dfb222b76d2e652\" upstream\u003d\"android15-tests-release\" /\u003e\n   \u003cproject path\u003d\"bootable/recovery\" name\u003d\"platform/bootable/recovery\" groups\u003d\"pdk\" revision\u003d\"4f2b04b79a563e8f0fc7b3c0aec99ffaf9dc0afe\" upstream\u003d\"android15-tests-release\" /\u003e\n   \u003cproject path\u003d\"bootable/libbootloader\" name\u003d\"platform/bootable/libbootloader\" groups\u003d\"vts,pdk\" revision\u003d\"b6a3e20b77261718b70e0b4070c75aa82fef6262\" upstream\u003d\"android15-tests-release\" /\u003e\n-  \u003cproject path\u003d\"cts\" name\u003d\"platform/cts\" groups\u003d\"cts,pdk-cw-fs,pdk-fs\" revision\u003d\"7b46356479530ede1dc05f8bc3a0436ba7c6d41f\" upstream\u003d\"android15-tests-release\" /\u003e\n+  \u003cproject path\u003d\"cts\" name\u003d\"platform/cts\" groups\u003d\"cts,pdk-cw-fs,pdk-fs\" revision\u003d\"8cd550b23cb3e75a0d0aa32a03f9bc7a1ede3229\" upstream\u003d\"android15-tests-release\" /\u003e\n   \u003cproject path\u003d\"dalvik\" name\u003d\"platform/dalvik\" groups\u003d\"pdk-cw-fs,pdk-fs\" revision\u003d\"055d459012065f78d96b68be8421640240ddf631\" upstream\u003d\"android15-tests-release\" /\u003e\n   \u003cproject path\u003d\"developers/build\" name\u003d\"platform/developers/build\" groups\u003d\"developers,pdk\" revision\u003d\"f67ba0ed7047fa4b1981f652100094642d097724\" upstream\u003d\"android15-tests-release\" /\u003e\n   \u003cproject path\u003d\"developers/demos\" name\u003d\"platform/developers/demos\" groups\u003d\"developers\" revision\u003d\"03814c35b8ee0a1284c667556260124d97466b28\" upstream\u003d\"android15-tests-release\" /\u003e\n@@ -1048,7 +1048,7 @@\n   \u003cproject path\u003d\"hardware/samsung/nfc\" name\u003d\"platform/hardware/samsung/nfc\" groups\u003d\"pdk\" revision\u003d\"d4195a0bdfe35a6201cf1b5e222eb532a92cff2a\" upstream\u003d\"android15-tests-release\" /\u003e\n   \u003cproject path\u003d\"hardware/synaptics/wlan\" name\u003d\"platform/hardware/synaptics/wlan\" groups\u003d\"pdk\" revision\u003d\"1d85202d8e653854c766a8d6f4a9f6590037cb00\" upstream\u003d\"android15-tests-release\" /\u003e\n   \u003cproject path\u003d\"hardware/ti/am57x\" name\u003d\"platform/hardware/ti/am57x\" groups\u003d\"pdk\" revision\u003d\"051ca1565ae8fb7e8e23f0dbcd94460f5a9ad522\" upstream\u003d\"android15-tests-release\" /\u003e\n-  \u003cproject path\u003d\"kernel/configs\" name\u003d\"kernel/configs\" groups\u003d\"vts,pdk\" revision\u003d\"16638924e1a941166a76d8264e736a6d1866a7e2\" upstream\u003d\"android15-tests-release\" /\u003e\n+  \u003cproject path\u003d\"kernel/configs\" name\u003d\"kernel/configs\" groups\u003d\"vts,pdk\" revision\u003d\"819ca308003d2193bcb5d48d72ef29eab128d6da\" upstream\u003d\"android15-tests-release\" /\u003e\n   \u003cproject path\u003d\"kernel/prebuilts/6.1/arm64\" name\u003d\"kernel/prebuilts/6.1/arm64\" groups\u003d\"pdk\" clone-depth\u003d\"1\" revision\u003d\"c5d6772fa475641220afd417ab3ad8fd2c1709fc\" upstream\u003d\"android15-tests-release\" /\u003e\n   \u003cproject path\u003d\"kernel/prebuilts/6.1/x86_64\" name\u003d\"kernel/prebuilts/6.1/x86-64\" groups\u003d\"pdk\" clone-depth\u003d\"1\" revision\u003d\"9b099cdefeeda370742633ff02403d339eed489c\" upstream\u003d\"android15-tests-release\" /\u003e\n   \u003cproject path\u003d\"kernel/prebuilts/6.6/arm64\" name\u003d\"kernel/prebuilts/6.6/arm64\" groups\u003d\"pdk\" clone-depth\u003d\"1\" revision\u003d\"b345030177adac7c2b00c4f0ecf431f8927c6960\" upstream\u003d\"android15-tests-release\" /\u003e",
+      "parentUuid": "59132629_51e365c7",
+      "revId": "82d0c50cd095fec043f91f657afbd01232e0609a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ],
   "submitRequirementResults": [
