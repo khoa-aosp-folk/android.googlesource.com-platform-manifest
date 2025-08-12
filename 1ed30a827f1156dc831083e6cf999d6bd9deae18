@@ -16,6 +16,23 @@
       "message": "No",
       "revId": "1ed30a827f1156dc831083e6cf999d6bd9deae18",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "880ef1ce_ba2e6f62",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 4273323
+      },
+      "writtenOn": "2025-08-12T21:04:03Z",
+      "side": 1,
+      "message": "From 1ed30a827f1156dc831083e6cf999d6bd9deae18 Mon Sep 17 00:00:00 2001\nFrom: The Android Open Source Project \u003cinitial-contribution@android.com\u003e\nDate: Mon, 14 Apr 2025 14:17:14 -0700\nSubject: [PATCH] Add a notice regarding changes to AOSP.\n\nBug: 409980311\nFixed: 409980311\nChange-Id: I38b1ce0823016e392d75aaea3b3341c2f54bdc00\n---\n\ndiff --git a/default.xml b/default.xml\nindex 6ccb81a..6efa58a 100644\n--- a/default.xml\n+++ b/default.xml\n@@ -10,6 +10,19 @@\n \n   \u003cmanifest-server url\u003d\"http://android-smartsync.corp.google.com/android.googlesource.com/manifestserver\" /\u003e\n \n+  \u003cnotice\u003e\u003c![CDATA[\n+\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d [ NOTICE ] \u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\n+Starting March 27, 2025, the latest release branch will always be\n+referenced by the new android-latest-release manifest, which can\n+be used directly with Repo.\n+\n+We recommend platform developers use android-latest-release instead\n+of aosp-main to build and contribute to Android Open Source Project\n+(source.android.com).\n+\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\n+]]\u003e\n+  \u003c/notice\u003e\n+\n   \u003csuperproject name\u003d\"platform/superproject/main\" remote\u003d\"aosp\"/\u003e\n   \u003ccontactinfo bugurl\u003d\"go/repo-bug\" /\u003e\n   \u003c!-- BEGIN open-source projects --\u003e",
+      "revId": "1ed30a827f1156dc831083e6cf999d6bd9deae18",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
