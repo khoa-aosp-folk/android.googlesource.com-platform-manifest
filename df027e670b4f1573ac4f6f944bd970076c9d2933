@@ -16,6 +16,23 @@
       "message": "Approve",
       "revId": "df027e670b4f1573ac4f6f944bd970076c9d2933",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "ff294ba0_875594d5",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 4303090
+      },
+      "writtenOn": "2025-08-24T08:54:32Z",
+      "side": 1,
+      "message": "repo download -b change-528475 platform/manifest 528475",
+      "revId": "df027e670b4f1573ac4f6f944bd970076c9d2933",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
