@@ -1,6 +1,17 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <manifest>
+<<<<<<< HEAD   (92bc6939933db3c202b0228c88eecbd555bbc2e7 Merge empty history for sparse-13356977-L11300030017345389)
+||||||| BASE   (ec306d9b9e0a075ce3bc4c3c12de33fb1fbad5a2 Pin manifest of androidx-hilt-release(None))
+  <remote name="aosp" fetch=".." review="https://android-review.googlesource.com/" />
+  <default revision="androidx-hilt-release" remote="aosp" />
+  <project path="build/make" name="platform/build" revision="55d77b7b511586af7fa52cb6823a0bcd8712959d" upstream="androidx-hilt-release" />
+=======
+  <remote name="aosp" fetch=".." review="https://android-review.googlesource.com/" />
+  <default revision="sparse-13951452-L65200030017368919" remote="aosp" />
+  <project path="build/make" name="platform/build" revision="5d27f8886897d4690fe012481b88c9df71f8bce3" upstream="androidx-hilt-release" />
+>>>>>>> BRANCH (7849178a33d6e10cadeec2635b082a2c8d918e41 Pin manifest of sparse-13951452-L65200030017368919(None))
 
+<<<<<<< HEAD   (92bc6939933db3c202b0228c88eecbd555bbc2e7 Merge empty history for sparse-13356977-L11300030017345389)
   <remote fetch=".." name="aosp" review="https://android-review.googlesource.com/" />
   <default remote="aosp" revision="sparse-4986261-L13200000208673522" sync-j="4" />
 
@@ -12,12 +23,110 @@
     <linkfile dest="build/envsetup.sh" src="envsetup.sh" />
     <linkfile dest="build/target" src="target" />
     <linkfile dest="build/tools" src="tools" />
+||||||| BASE   (ec306d9b9e0a075ce3bc4c3c12de33fb1fbad5a2 Pin manifest of androidx-hilt-release(None))
+  
+  
+  <project path="external/dexter" name="platform/tools/dexter" clone-depth="1" revision="5fa3726cba0b3aa85bd9e98e395f647af0189911" upstream="androidx-hilt-release" />
+  <project path="external/noto-fonts" name="platform/external/noto-fonts" clone-depth="1" revision="e13f27f22cca17b207bed92de10e6c2b9d9002b8" upstream="androidx-hilt-release" />
+  <project path="external/webview_support_interfaces" name="platform/external/webview_support_interfaces" clone-depth="1" revision="21ab665de4b868550429fab13d2569ae8775c628" upstream="androidx-hilt-release" />
+  <project path="external/icing" name="platform/external/icing" clone-depth="1" revision="0b692e45b88021701b1f52b8b8483f87466aa855" upstream="androidx-hilt-release" />
+  <project path="external/icu" name="platform/external/icu" clone-depth="1" revision="5364f56cd2b6bef81d364cef78b9a5434e732d94" upstream="androidx-hilt-release" />
+  <project path="external/sqlite" name="platform/external/sqlite" clone-depth="1" revision="faf50912c8ff37d969db9c9d4b8f1e3139f28a7c" upstream="androidx-hilt-release" />
+  
+  <project path="external/protobuf" name="platform/external/protobuf" clone-depth="1" revision="d08c997cbabbc880582ee7b96bf1e0360da2df63" upstream="androidx-hilt-release" />
+  <project path="prebuilts/androidx/external" name="platform/prebuilts/androidx/external" clone-depth="1" revision="1314795d1f58e0a862bb815edc2de389d056b404" upstream="androidx-hilt-release" />
+  <project path="prebuilts/androidx/internal" name="platform/prebuilts/androidx/internal" clone-depth="1" revision="747d99799a59c9dd8dde5c68e4f6d8889692c4ea" upstream="androidx-hilt-release" />
+  <project path="prebuilts/androidx/exoplayer" name="platform/prebuilts/androidx/exoplayer" clone-depth="1" revision="8759893b15627e09a76140ae550f478c782d3387" upstream="androidx-hilt-release" />
+  <project path="prebuilts/androidx/traceprocessor" name="platform/prebuilts/androidx/traceprocessor" clone-depth="1" revision="95230c7681c24571d4f3570f099aef15c789bce8" upstream="androidx-hilt-release" />
+  <project path="prebuilts/androidx/konan" name="platform/prebuilts/androidx/konan" clone-depth="1" revision="4050b97336e04ecae894604de6dff0046f63b785" upstream="androidx-hilt-release" />
+
+  
+  <project path="external/abseil-cpp" name="platform/external/abseil-cpp" clone-depth="1" revision="73b3c1ac606f1cb2648dfe2bcffaa3935911a0d6" upstream="androidx-hilt-release" />
+  <project path="external/ink-stroke-modeler" name="platform/external/ink-stroke-modeler" clone-depth="1" revision="2a7a122b5c5b145a9e967b69ed8c3b02f8514f73" upstream="androidx-hilt-release" />
+  <project path="external/libyuv" name="platform/external/libyuv" clone-depth="1" revision="79ff0211ad13c8cda190294009dfd96eaad64757" upstream="androidx-hilt-release" />
+
+  
+  
+  <project path="prebuilts/checkstyle" name="platform/prebuilts/checkstyle" clone-depth="1" revision="876cc329d928822a0abf393069d4a89a21ee5214" upstream="androidx-hilt-release" />
+  <project path="tools/repohooks" name="platform/tools/repohooks" clone-depth="1" revision="ef47719851d40b6e50f7be6fabb6e41e6cea17b6" upstream="androidx-hilt-release" />
+  <project path="tools/fetch_artifact" name="tools/fetch_artifact" clone-depth="1" revision="7d5d8c7e36eb15d8a5389ca19e3b0aeb1daa1326" upstream="androidx-hilt-release" />
+  <project path="tools/metalava" name="platform/tools/metalava" clone-depth="1" revision="5afea824b9c5848e96ebdda90e12ecf9c5a8e0d3" upstream="androidx-hilt-release" />
+  
+  
+  <project path="prebuilts/protobuf" name="platform/prebuilts/protobuf" clone-depth="1" revision="18d83aa4437fb6caa5bbb57764579f5bd32f7b6f" upstream="androidx-hilt-release" />
+
+  
+  
+  <project path="tools/external/gradle" name="platform/tools/external/gradle" clone-depth="1" revision="216ae90482f19d7053f2ef8313d2d66cdaecabb1" upstream="androidx-hilt-release" />
+
+  
+  <project path="prebuilts/fullsdk-darwin/platforms" name="platform/prebuilts/fullsdk/platforms" clone-depth="1" revision="bdec5b2912c52879e0834eb4a5c89b721b4d949c" upstream="androidx-hilt-release">
+    <linkfile src="." dest="prebuilts/fullsdk-linux/platforms" />
+=======
+  
+  
+  <project path="external/dexter" name="platform/tools/dexter" clone-depth="1" revision="5fa3726cba0b3aa85bd9e98e395f647af0189911" upstream="androidx-hilt-release" />
+  <project path="external/noto-fonts" name="platform/external/noto-fonts" clone-depth="1" revision="4a2c8a7c894353110ce4f35e4b36497769e6d907" upstream="androidx-hilt-release" />
+  <project path="external/webview_support_interfaces" name="platform/external/webview_support_interfaces" clone-depth="1" revision="6c355a062f817ce89f87825d80dce2a905786645" upstream="androidx-hilt-release" />
+  <project path="external/icing" name="platform/external/icing" clone-depth="1" revision="cdcff68a3c386010b8d34b4c0044a5a5da01ab69" upstream="androidx-hilt-release" />
+  <project path="external/icu" name="platform/external/icu" clone-depth="1" revision="5364f56cd2b6bef81d364cef78b9a5434e732d94" upstream="androidx-hilt-release" />
+  <project path="external/sqlite" name="platform/external/sqlite" clone-depth="1" revision="747ce31eb647f18dd5da49fe7ed7b818f3351fc2" upstream="androidx-hilt-release" />
+  <project path="external/abseil-cpp" name="platform/external/abseil-cpp" clone-depth="1" revision="8ffb2706ae20657296cc7edde3b1d3dc3ed4adcf" upstream="androidx-hilt-release" />
+  <project path="external/ink-stroke-modeler" name="platform/external/ink-stroke-modeler" clone-depth="1" revision="5f5fd2989e5c4a9651d10c3da3f0470983da8e27" upstream="androidx-hilt-release" />
+  <project path="external/libyuv" name="platform/external/libyuv" clone-depth="1" revision="8fa8416163315d686fee1ac284bf0886e00e1b23" upstream="androidx-hilt-release" />
+
+  
+  <project path="external/compose-hero-benchmarks/poxedex-compose" name="platform/external/compose-hero-benchmarks/poxedex-compose" clone-depth="1" revision="2061154a86868d77ac1c3c0f414954af0072c66c" upstream="androidx-hilt-release" />
+  <project path="external/compose-hero-benchmarks/pokedex-views" name="platform/external/compose-hero-benchmarks/pokedex-views" clone-depth="1" revision="5c56d4ccdd3defed538173a0decb670989263ed6" upstream="androidx-hilt-release" />
+
+  
+  <project path="external/protobuf" name="platform/external/protobuf" clone-depth="1" revision="d08c997cbabbc880582ee7b96bf1e0360da2df63" upstream="androidx-hilt-release" />
+
+  <project path="prebuilts/androidx/chrome-for-testing" name="platform/prebuilts/androidx/chrome-for-testing" clone-depth="1" revision="554ec2c1ece82dcbe358592caf4c86a11ea49e62" upstream="androidx-hilt-release" />
+  <project path="prebuilts/androidx/external" name="platform/prebuilts/androidx/external" clone-depth="1" revision="d518a09af808db8c0df5a35bdd470d9f98558b7f" upstream="androidx-hilt-release" />
+  <project path="prebuilts/androidx/internal" name="platform/prebuilts/androidx/internal" clone-depth="1" revision="a0796dbf989de56cd213b18a56f6b5a648b1e7ec" upstream="androidx-hilt-release" />
+  <project path="prebuilts/androidx/javascript-for-kotlin" name="platform/prebuilts/androidx/javascript-for-kotlin" clone-depth="1" revision="e74ce8d29ee72e705692ab8867dc1bdb0fb09d9d" upstream="androidx-hilt-release" />
+  <project path="prebuilts/androidx/exoplayer" name="platform/prebuilts/androidx/exoplayer" clone-depth="1" revision="8759893b15627e09a76140ae550f478c782d3387" upstream="androidx-hilt-release" />
+  <project path="prebuilts/androidx/ink" name="platform/prebuilts/androidx/ink" clone-depth="1" revision="8bfcf95dc6a0ef872dee69623e74742e03c756f7" upstream="androidx-hilt-release" />
+  <project path="prebuilts/androidx/traceprocessor" name="platform/prebuilts/androidx/traceprocessor" clone-depth="1" revision="8972f9146b8ba752964e2c3b72c31c22e116b18c" upstream="androidx-hilt-release" />
+  <project path="prebuilts/androidx/konan" name="platform/prebuilts/androidx/konan" clone-depth="1" revision="ddf534260de5e409c6b9932d1bb50e5211fbe460" upstream="androidx-hilt-release" />
+  <project path="prebuilts/androidx/webgpu" name="platform/prebuilts/androidx/webgpu" clone-depth="1" revision="f88470eb4a308c9cc196818fb18bae2453e7b478" upstream="androidx-hilt-release" />
+  <project path="prebuilts/androidx/xr" name="platform/prebuilts/androidx/xr" clone-depth="1" revision="1706ae66b4b1bbfd19b99c0f2b277eb16ee10f3f" upstream="androidx-hilt-release" />
+
+  
+  
+  <project path="tools/metalava" name="platform/tools/metalava" clone-depth="1" revision="012644ed87ad16529b9a11743ba3c49d04268a4d" upstream="androidx-hilt-release" />
+  
+  <project path="prebuilts/checkstyle" name="platform/prebuilts/checkstyle" clone-depth="1" revision="f70c999549b42253d7294452d3a226843c26b3c7" upstream="androidx-hilt-release" />
+  <project path="tools/repohooks" name="platform/tools/repohooks" clone-depth="1" revision="4815bf1cee25185a9a14cc131498dd470fbbe2e7" upstream="androidx-hilt-release" />
+  <project path="tools/fetch_artifact" name="tools/fetch_artifact" clone-depth="1" revision="c6fae0de2684e463c6180bcb8cbf6fff3556b2dd" upstream="androidx-hilt-release" />
+  
+  <project path="prebuilts/protobuf" name="platform/prebuilts/protobuf" clone-depth="1" revision="18d83aa4437fb6caa5bbb57764579f5bd32f7b6f" upstream="androidx-hilt-release" />
+  <project path="prebuilts/build-tools" name="platform/prebuilts/build-tools" clone-depth="1" revision="d6e44363e6d5a7fc291d20e5ddb1e8dab6fa7d62" upstream="androidx-hilt-release" />
+
+
+  
+  
+  <project path="tools/external/gradle" name="platform/tools/external/gradle" clone-depth="1" revision="eb7a11f6efc7cc737ebc41b0c3eb24606d41cd2b" upstream="androidx-hilt-release" />
+
+  
+  <project path="prebuilts/fullsdk-darwin/platforms" name="platform/prebuilts/fullsdk/platforms" clone-depth="1" revision="98d71e4f374639be2f61582107ace6cafe4b6de4" upstream="androidx-hilt-release">
+    <linkfile src="." dest="prebuilts/fullsdk-linux/platforms" />
+>>>>>>> BRANCH (7849178a33d6e10cadeec2635b082a2c8d918e41 Pin manifest of sparse-13951452-L65200030017368919(None))
   </project>
+<<<<<<< HEAD   (92bc6939933db3c202b0228c88eecbd555bbc2e7 Merge empty history for sparse-13356977-L11300030017345389)
   <project groups="pdk,tradefed" name="platform/build/blueprint" path="build/blueprint" revision="e730f4f2b9d1da39ab1ac3b6375acee2d6cf4069" />
   <project groups="pdk,tradefed" name="platform/build/kati" path="build/kati" revision="17da287661100ee95f6f7b16c86afbdd78243dc5" />
   <project groups="pdk,tradefed" name="platform/build/soong" path="build/soong" revision="a427e814f07d071b4a3c31976a7701b4f80546b5">
     <linkfile dest="Android.bp" src="root.bp" />
     <linkfile dest="bootstrap.bash" src="bootstrap.bash" />
+||||||| BASE   (ec306d9b9e0a075ce3bc4c3c12de33fb1fbad5a2 Pin manifest of androidx-hilt-release(None))
+  <project path="prebuilts/fullsdk-darwin/sources" name="platform/prebuilts/fullsdk/sources" clone-depth="1" revision="26de2b33568170caea15e77e93f0fe9a51cabf9c" upstream="androidx-hilt-release">
+    <linkfile src="." dest="prebuilts/fullsdk-linux/sources" />
+=======
+  <project path="prebuilts/fullsdk-darwin/sources" name="platform/prebuilts/fullsdk/sources" clone-depth="1" revision="b116f9bd8e2f5087ef0287b3630562b2e3aaa8e5" upstream="androidx-hilt-release">
+    <linkfile src="." dest="prebuilts/fullsdk-linux/sources" />
+>>>>>>> BRANCH (7849178a33d6e10cadeec2635b082a2c8d918e41 Pin manifest of sparse-13951452-L65200030017368919(None))
   </project>
   <project groups="pdk" name="platform/art" path="art" revision="f0e3a368c80b7d32e2f85ffa948751525a9f903b" />
   <project groups="pdk" name="platform/bionic" path="bionic" revision="866374163a1164e1113a4d2e9e0453d68a06dfa3" />
@@ -692,6 +801,105 @@
   <project groups="pdk,tradefed" name="platform/tools/tradefederation" path="tools/tradefederation/core" revision="29b565f92e3fdafa2851d6682e0353a0cae08856" />
   <project groups="pdk,tradefed" name="platform/tools/tradefederation/contrib" path="tools/tradefederation/contrib" revision="d5cb37813e7e126241766f004d93765b6473af2a" />
 
+<<<<<<< HEAD   (92bc6939933db3c202b0228c88eecbd555bbc2e7 Merge empty history for sparse-13356977-L11300030017345389)
   <repo-hooks enabled-list="pre-upload" in-project="platform/tools/repohooks" />
+||||||| BASE   (ec306d9b9e0a075ce3bc4c3c12de33fb1fbad5a2 Pin manifest of androidx-hilt-release(None))
+  
+  <project path="prebuilts/fullsdk-darwin/build-tools" name="platform/prebuilts/fullsdk-darwin/build-tools" clone-depth="1" groups="notdefault,platform-darwin" revision="2fae2bd225a067a5167152ec41320ffe585bc094" upstream="androidx-hilt-release" />
+  <project path="prebuilts/fullsdk-darwin/cmdline-tools" name="platform/prebuilts/fullsdk-darwin/cmdline-tools" clone-depth="1" groups="notdefault,platform-darwin" revision="259b6a33db4ae6e34ce4121c79b48b222f9815ff" upstream="androidx-hilt-release" />
+  <project path="prebuilts/fullsdk-darwin/platform-tools" name="platform/prebuilts/fullsdk-darwin/platform-tools" clone-depth="1" groups="notdefault,platform-darwin" revision="f545cec3a6f57db0802d8b27cfc17cda57203f5d" upstream="androidx-hilt-release" />
+  <project path="prebuilts/fullsdk-darwin/tools" name="platform/prebuilts/fullsdk-darwin/tools" clone-depth="1" groups="notdefault,platform-darwin" revision="204b8813ffedef10214a4afe04c843f1ee9e4fe7" upstream="androidx-hilt-release" />
+=======
+  
+  <project path="prebuilts/fullsdk-darwin/build-tools" name="platform/prebuilts/fullsdk-darwin/build-tools" clone-depth="1" groups="notdefault,platform-darwin" revision="1046ffee454f5ee03399a24a436b88fc73dd441f" upstream="androidx-hilt-release" />
+  <project path="prebuilts/fullsdk-darwin/cmdline-tools" name="platform/prebuilts/fullsdk-darwin/cmdline-tools" clone-depth="1" groups="notdefault,platform-darwin" revision="259b6a33db4ae6e34ce4121c79b48b222f9815ff" upstream="androidx-hilt-release" />
+  <project path="prebuilts/fullsdk-darwin/platform-tools" name="platform/prebuilts/fullsdk-darwin/platform-tools" clone-depth="1" groups="notdefault,platform-darwin" revision="573ff42c5a2402ece2decb11d871328aa27e9046" upstream="androidx-hilt-release" />
+  <project path="prebuilts/fullsdk-darwin/tools" name="platform/prebuilts/fullsdk-darwin/tools" clone-depth="1" groups="notdefault,platform-darwin" revision="204b8813ffedef10214a4afe04c843f1ee9e4fe7" upstream="androidx-hilt-release" />
+>>>>>>> BRANCH (7849178a33d6e10cadeec2635b082a2c8d918e41 Pin manifest of sparse-13951452-L65200030017368919(None))
 
+<<<<<<< HEAD   (92bc6939933db3c202b0228c88eecbd555bbc2e7 Merge empty history for sparse-13356977-L11300030017345389)
+||||||| BASE   (ec306d9b9e0a075ce3bc4c3c12de33fb1fbad5a2 Pin manifest of androidx-hilt-release(None))
+  
+  <project path="prebuilts/fullsdk-linux/build-tools" name="platform/prebuilts/fullsdk-linux/build-tools" clone-depth="1" groups="notdefault,platform-linux" revision="b58f96ae80f544390fb0da12e687a51d703e2ce3" upstream="androidx-hilt-release" />
+  <project path="prebuilts/fullsdk-linux/cmdline-tools" name="platform/prebuilts/fullsdk-linux/cmdline-tools" clone-depth="1" groups="notdefault,platform-linux" revision="066e40b1aba006cf95698c9d34a5c50ff992f5d8" upstream="androidx-hilt-release" />
+  <project path="prebuilts/fullsdk-linux/platform-tools" name="platform/prebuilts/fullsdk-linux/platform-tools" clone-depth="1" groups="notdefault,platform-linux" revision="0c0935a6b548063821b6a8626e681a65fb6a494b" upstream="androidx-hilt-release" />
+  <project path="prebuilts/fullsdk-linux/tools" name="platform/prebuilts/fullsdk-linux/tools" clone-depth="1" groups="notdefault,platform-linux" revision="2d5e66a40bd1e6d43ee458efea6f1dd5d5166a59" upstream="androidx-hilt-release" />
+  <project path="prebuilts/build-tools" name="platform/prebuilts/build-tools" groups="notdefault,platform-linux" clone-depth="1" revision="f1e15ee3498c00a329ce89d2758a5542368c209a" upstream="androidx-hilt-release" />
+
+  
+  
+  <project path="prebuilts/fullsdk-darwin/ndk-bundle" name="toolchain/prebuilts/ndk-darwin/r25" revision="6f9339fe3d6319e482dd44bb0d44c2d3c1066f9d" clone-depth="1" groups="notdefault,platform-darwin" upstream="androidx-hilt-release" />
+  <project path="prebuilts/fullsdk-darwin/cmake" name="platform/prebuilts/cmake/darwin-x86" revision="e5a97dfb865488e653b4a396f9a9e8a8965bde71" groups="notdefault,platform-darwin" clone-depth="1" upstream="androidx-hilt-release">
+    <linkfile src="bin/cmake" dest="prebuilts/fullsdk-darwin/native-build-tools/bin/cmake" />
+  </project>
+  <project path="prebuilts/fullsdk-darwin/ninja" name="platform/prebuilts/ninja/darwin-x86" revision="f321e197944c19d273cec788b9a3e8ca94331248" groups="notdefault,platform-darwin" clone-depth="1" upstream="androidx-hilt-release">
+    <linkfile src="ninja" dest="prebuilts/fullsdk-darwin/native-build-tools/bin/ninja" />
+  </project>
+  <project path="prebuilts/fullsdk-linux/ndk-bundle" name="toolchain/prebuilts/ndk/r25" revision="1622e087e1b881a0c7c744091d314662d12f0997" clone-depth="1" groups="notdefault,platform-linux" upstream="androidx-hilt-release" />
+  <project path="prebuilts/fullsdk-linux/cmake" name="platform/prebuilts/cmake/linux-x86" revision="9f76c86a41e613d6dfbfbcefc92a776ed9bfd99b" groups="notdefault,platform-linux" clone-depth="1" upstream="androidx-hilt-release">
+    <linkfile src="bin/cmake" dest="prebuilts/fullsdk-linux/native-build-tools/bin/cmake" />
+  </project>
+  <project path="prebuilts/fullsdk-linux/ninja" name="platform/prebuilts/ninja/linux-x86" revision="8a10824f74fe0e22af9bf314a837f5b70e2bb67f" groups="notdefault,platform-linux" clone-depth="1" upstream="androidx-hilt-release">
+    <linkfile src="ninja" dest="prebuilts/fullsdk-linux/native-build-tools/bin/ninja" />
+  </project>
+  
+  
+  
+  <project path="prebuilts/jdk/jdk17" name="platform/prebuilts/jdk/jdk17" revision="d4c4b99b3cad068809f16810294369215bc78bab" clone-depth="1" upstream="androidx-hilt-release" />
+  
+  
+  <project path="golden" name="platform/frameworks/support-golden" clone-depth="1" revision="45b289013d07bb929df8eebba70be14e8217332f" upstream="androidx-hilt-release" />
+
+  
+
+  
+  <project path="frameworks/support" name="platform/frameworks/support" revision="1f71c3fa96b258a9b8b03d0515fc0c1110b3a65d" upstream="androidx-hilt-release" />
+  
+
+  <repo-hooks in-project="platform/tools/repohooks" enabled-list="pre-upload" />
+=======
+  
+  <project path="prebuilts/fullsdk-linux/build-tools" name="platform/prebuilts/fullsdk-linux/build-tools" clone-depth="1" groups="notdefault,platform-linux" revision="dcba6a0e0cd501329918297a570792ba5903b86f" upstream="androidx-hilt-release" />
+  <project path="prebuilts/fullsdk-linux/cmdline-tools" name="platform/prebuilts/fullsdk-linux/cmdline-tools" clone-depth="1" groups="notdefault,platform-linux" revision="066e40b1aba006cf95698c9d34a5c50ff992f5d8" upstream="androidx-hilt-release" />
+  <project path="prebuilts/fullsdk-linux/platform-tools" name="platform/prebuilts/fullsdk-linux/platform-tools" clone-depth="1" groups="notdefault,platform-linux" revision="835ea8a27bde560cdea53a239f12396f6e1df730" upstream="androidx-hilt-release" />
+  <project path="prebuilts/fullsdk-linux/tools" name="platform/prebuilts/fullsdk-linux/tools" clone-depth="1" groups="notdefault,platform-linux" revision="2d5e66a40bd1e6d43ee458efea6f1dd5d5166a59" upstream="androidx-hilt-release" />
+
+
+  
+  
+  <project path="prebuilts/fullsdk-darwin/ndk-bundle" name="toolchain/prebuilts/ndk-darwin/r27" clone-depth="1" groups="notdefault,platform-darwin" revision="ca75344ceaacb4e90888371aa3b640d8f4fbcfa8" upstream="androidx-hilt-release" />
+  <project path="prebuilts/fullsdk-darwin/cmake" name="platform/prebuilts/cmake/darwin-x86" groups="notdefault,platform-darwin" clone-depth="1" revision="e5a97dfb865488e653b4a396f9a9e8a8965bde71" upstream="androidx-hilt-release">
+    <linkfile src="bin/cmake" dest="prebuilts/fullsdk-darwin/native-build-tools/bin/cmake" />
+  </project>
+  <project path="prebuilts/fullsdk-darwin/ninja" name="platform/prebuilts/ninja/darwin-x86" groups="notdefault,platform-darwin" clone-depth="1" revision="8b1176de529ea143dedb13c37c20ce0af3f0ca96" upstream="androidx-hilt-release">
+    <linkfile src="ninja" dest="prebuilts/fullsdk-darwin/native-build-tools/bin/ninja" />
+  </project>
+  <project path="prebuilts/fullsdk-linux/ndk-bundle" name="toolchain/prebuilts/ndk/r27" clone-depth="1" groups="notdefault,platform-linux" revision="df0cd542a4f0625a278f69547884a5e59a19a5d9" upstream="androidx-hilt-release" />
+  <project path="prebuilts/fullsdk-linux/cmake" name="platform/prebuilts/cmake/linux-x86" groups="notdefault,platform-linux" clone-depth="1" revision="18be9dbedaba18af2fd3182291e075d9c2720db8" upstream="androidx-hilt-release">
+    <linkfile src="bin/cmake" dest="prebuilts/fullsdk-linux/native-build-tools/bin/cmake" />
+  </project>
+  <project path="prebuilts/fullsdk-linux/ninja" name="platform/prebuilts/ninja/linux-x86" groups="notdefault,platform-linux" clone-depth="1" revision="5f78670f8e8e3128903034dcb40dd1a962b1f219" upstream="androidx-hilt-release">
+    <linkfile src="ninja" dest="prebuilts/fullsdk-linux/native-build-tools/bin/ninja" />
+  </project>
+
+  
+  
+  <project path="prebuilts/jdk/jdk17" name="platform/prebuilts/jdk/jdk17" clone-depth="1" revision="2b8e7dd753d2d4f2113c259fe4d115858cebc905" upstream="androidx-hilt-release" />
+  <project path="prebuilts/jdk/jdk21" name="platform/prebuilts/jdk/jdk21" clone-depth="1" revision="0d5dc22d255ae6a33738281b814238045ec7a723" upstream="androidx-hilt-release" />
+
+  
+  <project path="golden" name="platform/frameworks/support-golden" clone-depth="1" revision="641508b83c5d0745a2cbc382c96c46003e6086e9" upstream="androidx-hilt-release" />
+
+  
+
+  
+  <project path="frameworks/support" name="platform/frameworks/support" revision="8f2856c016c86cdd247231069fe5f4bfd056410b" upstream="androidx-hilt-release" />
+  
+
+  <repo-hooks in-project="platform/tools/repohooks" enabled-list="pre-upload" />
+
+  
+  
+  
+>>>>>>> BRANCH (7849178a33d6e10cadeec2635b082a2c8d918e41 Pin manifest of sparse-13951452-L65200030017368919(None))
 </manifest>
