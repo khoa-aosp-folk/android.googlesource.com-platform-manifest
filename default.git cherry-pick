@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <manifest>
 
-  <remote  name="aosp"
+  <remote  nameandroid-latest-release"
            fetch=".."
            review="https://android-review.googlesource.com/" />
   <default revision="android16-release"
-           remote="aosp"
+           remoandroid-latest-release"
            sync-j="4" />
 
   <superproject name="platform/superproject" remote="aosp" revision="android-latest-release"/>
