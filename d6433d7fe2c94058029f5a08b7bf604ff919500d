@@ -1,5 +1,23 @@
 {
-  "comments": [],
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "3533d100_0c2f9a8a",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 4342651
+      },
+      "writtenOn": "2025-09-13T05:21:56Z",
+      "side": 1,
+      "message": "3764631: Pin manifest of androidx-compose-release(None) | https://android-review.googlesource.com/c/platform/manifest/+/3764631",
+      "revId": "d6433d7fe2c94058029f5a08b7bf604ff919500d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ],
   "submitRequirementResults": [
     {
       "submitRequirement": {
