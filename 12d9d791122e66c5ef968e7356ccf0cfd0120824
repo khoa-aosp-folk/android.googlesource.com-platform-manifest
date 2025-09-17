@@ -67,6 +67,23 @@
       "message": "273501: Remove external/jhead and hardware/ti/omap4*. | https://android-review.googlesource.com/c/platform/manifest/+/273501",
       "revId": "12d9d791122e66c5ef968e7356ccf0cfd0120824",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "f130b3b7_a57f6ab2",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 4340397
+      },
+      "writtenOn": "2025-09-17T06:40:59Z",
+      "side": 1,
+      "message": "273501: Remove external/jhead and hardware/ti/omap4*. | https://android-review.googlesource.com/c/platform/manifest/+/273501",
+      "revId": "12d9d791122e66c5ef968e7356ccf0cfd0120824",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
