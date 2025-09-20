@@ -16,6 +16,24 @@
       "message": "The android-latest-release is based on the internal 25Q2-release branch. Those projects do not present in the 25Q2-release branch, hence they don\u0027t have the corresponding \u0027android16-release\u0027 branch.\n\nA proper way to add them is to add to the git_main manifest first. Then get them into the next release branch through snapping or cherrypicking.",
       "revId": "bc7750f126f476d517a52b92b24e14afd7bb1da5",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "137e0273_fc2fd17e",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1499410
+      },
+      "writtenOn": "2025-09-20T03:32:37Z",
+      "side": 1,
+      "message": "THnaks Bill, I\u0027ve moved it to here: http://ag/35862756",
+      "parentUuid": "7601fd64_c7b0e3c1",
+      "revId": "bc7750f126f476d517a52b92b24e14afd7bb1da5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
