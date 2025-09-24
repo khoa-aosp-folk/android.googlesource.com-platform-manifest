@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "0f4fb261_801f86da",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 4097220
+      },
+      "writtenOn": "2025-09-24T17:21:01Z",
+      "side": 1,
+      "message": "git clone https://android.googlesource.com/assets/android-studio-ux-assets",
+      "revId": "3dc2154328e2bc969414dbbd50f280c297dc3e4b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
