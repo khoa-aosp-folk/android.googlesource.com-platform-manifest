@@ -1,8 +1,52 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <manifest>
+<<<<<<< HEAD   (7d52ba69eb831bed44e90395cf8b35c02bd414bc Merge empty history for sparse-14164481-L30300030018635502)
+||||||| BASE   (cac98344ff5f8deeff08f9adde00df506f1b761f Pin manifest of androidx-datastore-release(None))
+  <remote name="aosp" fetch=".." review="https://android-review.googlesource.com/" />
+  <default revision="androidx-datastore-release" remote="aosp" />
+  <project path="build/make" name="platform/build" revision="ed06b9fb8cf69ebfeae44bd96e9e4de6374a04c3" upstream="androidx-datastore-release" />
+=======
+  <remote name="aosp" fetch=".." review="https://android-review.googlesource.com/" />
+  <default revision="sparse-14135494-L37800030018664093" remote="aosp" />
+  <project path="build/make" name="platform/build" revision="ed06b9fb8cf69ebfeae44bd96e9e4de6374a04c3" upstream="androidx-datastore-release" />
+>>>>>>> BRANCH (a3be153d0417c9843b260c15f76ec846d6d6f9b2 Pin manifest of sparse-14135494-L37800030018664093(None))
 
+<<<<<<< HEAD   (7d52ba69eb831bed44e90395cf8b35c02bd414bc Merge empty history for sparse-14164481-L30300030018635502)
   <remote fetch=".." name="aosp" review="https://android-review.googlesource.com/" />
   <default remote="aosp" revision="sparse-4986261-L13200000208673522" sync-j="4" />
+||||||| BASE   (cac98344ff5f8deeff08f9adde00df506f1b761f Pin manifest of androidx-datastore-release(None))
+  
+  
+  <project path="external/dexter" name="platform/tools/dexter" clone-depth="1" revision="7bc2c8ccf1db5bd95d471f52ecfe732b5722ff61" upstream="androidx-datastore-release" />
+  <project path="external/noto-fonts" name="platform/external/noto-fonts" clone-depth="1" revision="eaa22e7e0003da608c0ef95fada981071a9a14b4" upstream="androidx-datastore-release" />
+  <project path="external/webview_support_interfaces" name="platform/external/webview_support_interfaces" clone-depth="1" revision="6ad13e0ab2af740317d5b1b34f44dc04257a1014" upstream="androidx-datastore-release" />
+  <project path="external/icing" name="platform/external/icing" clone-depth="1" revision="f15991e8a36d9e91f16294d1d905e86536b12ab6" upstream="androidx-datastore-release" />
+  <project path="external/icu" name="platform/external/icu" clone-depth="1" revision="ab7ed14d1aff7d396f9f398c3ec18c9ddfcc7dcd" upstream="androidx-datastore-release" />
+  <project path="external/sqlite" name="platform/external/sqlite" clone-depth="1" revision="faf50912c8ff37d969db9c9d4b8f1e3139f28a7c" upstream="androidx-datastore-release" />
+  
+  <project path="external/protobuf" name="platform/external/protobuf" clone-depth="1" revision="4034db7b6ca7fcb8257f848f49c40c8754b151a7" upstream="androidx-datastore-release" />
+  <project path="prebuilts/androidx/external" name="platform/prebuilts/androidx/external" clone-depth="1" revision="55a70b2cfb5c3b0aad2ca633a3abd766acc43bed" upstream="androidx-datastore-release" />
+  <project path="prebuilts/androidx/internal" name="platform/prebuilts/androidx/internal" clone-depth="1" revision="673ac8969487e3bda0adc67a1f2277f4ad1ae2ef" upstream="androidx-datastore-release" />
+  <project path="prebuilts/androidx/exoplayer" name="platform/prebuilts/androidx/exoplayer" clone-depth="1" revision="8759893b15627e09a76140ae550f478c782d3387" upstream="androidx-datastore-release" />
+  <project path="prebuilts/androidx/traceprocessor" name="platform/prebuilts/androidx/traceprocessor" clone-depth="1" revision="b49c593fc06b911c76c17487e3e6d9c3aaf1cd10" upstream="androidx-datastore-release" />
+  <project path="prebuilts/androidx/konan" name="platform/prebuilts/androidx/konan" clone-depth="1" revision="dec8ba079c9f46248dfdb3c60e93a4929dbcab64" upstream="androidx-datastore-release" />
+=======
+  
+  
+  <project path="external/dexter" name="platform/tools/dexter" clone-depth="1" revision="7bc2c8ccf1db5bd95d471f52ecfe732b5722ff61" upstream="androidx-datastore-release" />
+  <project path="external/noto-fonts" name="platform/external/noto-fonts" clone-depth="1" revision="eaa22e7e0003da608c0ef95fada981071a9a14b4" upstream="androidx-datastore-release" />
+  <project path="external/webview_support_interfaces" name="platform/external/webview_support_interfaces" clone-depth="1" revision="6ad13e0ab2af740317d5b1b34f44dc04257a1014" upstream="androidx-datastore-release" />
+  <project path="external/icing" name="platform/external/icing" clone-depth="1" revision="f15991e8a36d9e91f16294d1d905e86536b12ab6" upstream="androidx-datastore-release" />
+  <project path="external/icu" name="platform/external/icu" clone-depth="1" revision="ab7ed14d1aff7d396f9f398c3ec18c9ddfcc7dcd" upstream="androidx-datastore-release" />
+  <project path="external/sqlite" name="platform/external/sqlite" clone-depth="1" revision="faf50912c8ff37d969db9c9d4b8f1e3139f28a7c" upstream="androidx-datastore-release" />
+  
+  <project path="external/protobuf" name="platform/external/protobuf" clone-depth="1" revision="4034db7b6ca7fcb8257f848f49c40c8754b151a7" upstream="androidx-datastore-release" />
+  <project path="prebuilts/androidx/external" name="platform/prebuilts/androidx/external" clone-depth="1" revision="55a70b2cfb5c3b0aad2ca633a3abd766acc43bed" upstream="androidx-datastore-release" />
+  <project path="prebuilts/androidx/internal" name="platform/prebuilts/androidx/internal" clone-depth="1" revision="f3c1944c4dcab5dde51a7b98c18f7bf8bd486673" upstream="androidx-datastore-release" />
+  <project path="prebuilts/androidx/exoplayer" name="platform/prebuilts/androidx/exoplayer" clone-depth="1" revision="8759893b15627e09a76140ae550f478c782d3387" upstream="androidx-datastore-release" />
+  <project path="prebuilts/androidx/traceprocessor" name="platform/prebuilts/androidx/traceprocessor" clone-depth="1" revision="b49c593fc06b911c76c17487e3e6d9c3aaf1cd10" upstream="androidx-datastore-release" />
+  <project path="prebuilts/androidx/konan" name="platform/prebuilts/androidx/konan" clone-depth="1" revision="dec8ba079c9f46248dfdb3c60e93a4929dbcab64" upstream="androidx-datastore-release" />
+>>>>>>> BRANCH (a3be153d0417c9843b260c15f76ec846d6d6f9b2 Pin manifest of sparse-14135494-L37800030018664093(None))
 
   <project groups="pdk" name="platform/build" path="build/make" revision="c4513fd7c04d096845355c728533de8273301e48">
     <copyfile dest="Makefile" src="core/root.mk" />
