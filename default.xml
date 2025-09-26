@@ -1,9 +1,20 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <manifest>
+<<<<<<< HEAD   (291db381803dff5f53b0a4fa58067cedff499464 Merge empty history for sparse-14164989-L37200030018817721)
+||||||| BASE   (7a3a828ffaafd6f939b2361624b8f51ef8f758c3 Pin manifest of androidx-tracing-release(None))
+  <remote name="aosp" fetch=".." review="https://android-review.googlesource.com/" />
+  <default revision="androidx-tracing-release" remote="aosp" />
+  <project path="build/make" name="platform/build" revision="f05cc6241b70bdaeaba3c6e532469eb3117ace01" upstream="androidx-tracing-release" />
+=======
+  <remote name="aosp" fetch=".." review="https://android-review.googlesource.com/" />
+  <default revision="sparse-13362599-L39300030018902008" remote="aosp" />
+  <project path="build/make" name="platform/build" revision="f05cc6241b70bdaeaba3c6e532469eb3117ace01" upstream="androidx-tracing-release" />
+>>>>>>> BRANCH (c398ecbf37cf6c1bfec24b4afbef86e8bb5d30e1 Pin manifest of sparse-13362599-L39300030018902008(None))
 
   <remote fetch=".." name="aosp" review="https://android-review.googlesource.com/" />
   <default remote="aosp" revision="sparse-4986261-L13200000208673522" sync-j="4" />
 
+<<<<<<< HEAD   (291db381803dff5f53b0a4fa58067cedff499464 Merge empty history for sparse-14164989-L37200030018817721)
   <project groups="pdk" name="platform/build" path="build/make" revision="c4513fd7c04d096845355c728533de8273301e48">
     <copyfile dest="Makefile" src="core/root.mk" />
     <linkfile dest="build/CleanSpec.mk" src="CleanSpec.mk" />
@@ -12,6 +23,79 @@
     <linkfile dest="build/envsetup.sh" src="envsetup.sh" />
     <linkfile dest="build/target" src="target" />
     <linkfile dest="build/tools" src="tools" />
+||||||| BASE   (7a3a828ffaafd6f939b2361624b8f51ef8f758c3 Pin manifest of androidx-tracing-release(None))
+  
+  <project path="external/compose-hero-benchmarks/poxedex-compose" name="platform/external/compose-hero-benchmarks/poxedex-compose" clone-depth="1" revision="74b961ed0bc81a43bd67d7b6dae669958cab9b03" upstream="androidx-tracing-release" />
+
+  
+  <project path="external/protobuf" name="platform/external/protobuf" clone-depth="1" revision="8bab779d7a4c73381377d444fc38b5db6b2c84d8" upstream="androidx-tracing-release" />
+
+  <project path="prebuilts/androidx/chrome-for-testing" name="platform/prebuilts/androidx/chrome-for-testing" clone-depth="1" revision="554ec2c1ece82dcbe358592caf4c86a11ea49e62" upstream="androidx-tracing-release" />
+  <project path="prebuilts/androidx/external" name="platform/prebuilts/androidx/external" clone-depth="1" revision="ca4adeef988acf3f5bf607298bd9d795c8d656e5" upstream="androidx-tracing-release" />
+  <project path="prebuilts/androidx/internal" name="platform/prebuilts/androidx/internal" clone-depth="1" revision="25c5d95b78e7efdde11691952b6ed7c3fcf5270b" upstream="androidx-tracing-release" />
+  <project path="prebuilts/androidx/javascript-for-kotlin" name="platform/prebuilts/androidx/javascript-for-kotlin" clone-depth="1" revision="886459d2647d41793c9e287856bcff6b7bd12aa8" upstream="androidx-tracing-release" />
+  <project path="prebuilts/androidx/exoplayer" name="platform/prebuilts/androidx/exoplayer" clone-depth="1" revision="8759893b15627e09a76140ae550f478c782d3387" upstream="androidx-tracing-release" />
+  <project path="prebuilts/androidx/ink" name="platform/prebuilts/androidx/ink" clone-depth="1" revision="7098ca4f6dda72c4a275678518ec9910c66cf52e" upstream="androidx-tracing-release" />
+  <project path="prebuilts/androidx/traceprocessor" name="platform/prebuilts/androidx/traceprocessor" clone-depth="1" revision="43d892e59ff2dc5e0ce1b0b458ff509fd34bda0e" upstream="androidx-tracing-release" />
+  <project path="prebuilts/androidx/konan" name="platform/prebuilts/androidx/konan" clone-depth="1" revision="655f40a40b5f4334141226f333da95cb5b7a4272" upstream="androidx-tracing-release" />
+  <project path="prebuilts/androidx/xr" name="platform/prebuilts/androidx/xr" clone-depth="1" revision="5b0fdab020e2612669e8ad91d8a24dac5c85ac40" upstream="androidx-tracing-release" />
+
+  
+  
+  <project path="tools/metalava" name="platform/tools/metalava" clone-depth="1" revision="05bd1822b25e582a3b9c94ad0d1e63259b01d851" upstream="androidx-tracing-release" />
+  
+  <project path="prebuilts/checkstyle" name="platform/prebuilts/checkstyle" clone-depth="1" revision="508deba6889a030d4c88f6a724643c859203f502" upstream="androidx-tracing-release" />
+  <project path="tools/repohooks" name="platform/tools/repohooks" clone-depth="1" revision="f5233222f55499709a3b5f3c78a0db8ae7452a01" upstream="androidx-tracing-release" />
+  <project path="tools/fetch_artifact" name="tools/fetch_artifact" clone-depth="1" revision="ddc7d9443bba6998b06fac5426ef530f9886f71b" upstream="androidx-tracing-release" />
+  
+  <project path="prebuilts/protobuf" name="platform/prebuilts/protobuf" clone-depth="1" revision="73d1806cdb1ca8c4e3c03ca38bce3a577d24637e" upstream="androidx-tracing-release" />
+  <project path="prebuilts/build-tools" name="platform/prebuilts/build-tools" clone-depth="1" revision="880b648bc1f923bf72b164a6af577f0e5845e08e" upstream="androidx-tracing-release" />
+
+
+  
+  
+  <project path="tools/external/gradle" name="platform/tools/external/gradle" clone-depth="1" revision="a778618192924d84d8d5538afbb888187533b66f" upstream="androidx-tracing-release" />
+
+  
+  <project path="prebuilts/fullsdk-darwin/platforms" name="platform/prebuilts/fullsdk/platforms" clone-depth="1" revision="26138a54caafda3be6c47810555a6b512510b408" upstream="androidx-tracing-release">
+    <linkfile src="." dest="prebuilts/fullsdk-linux/platforms" />
+=======
+  
+  <project path="external/compose-hero-benchmarks/poxedex-compose" name="platform/external/compose-hero-benchmarks/poxedex-compose" clone-depth="1" revision="74b961ed0bc81a43bd67d7b6dae669958cab9b03" upstream="androidx-tracing-release" />
+
+  
+  <project path="external/protobuf" name="platform/external/protobuf" clone-depth="1" revision="8bab779d7a4c73381377d444fc38b5db6b2c84d8" upstream="androidx-tracing-release" />
+
+  <project path="prebuilts/androidx/chrome-for-testing" name="platform/prebuilts/androidx/chrome-for-testing" clone-depth="1" revision="554ec2c1ece82dcbe358592caf4c86a11ea49e62" upstream="androidx-tracing-release" />
+  <project path="prebuilts/androidx/external" name="platform/prebuilts/androidx/external" clone-depth="1" revision="ca4adeef988acf3f5bf607298bd9d795c8d656e5" upstream="androidx-tracing-release" />
+  <project path="prebuilts/androidx/internal" name="platform/prebuilts/androidx/internal" clone-depth="1" revision="25c5d95b78e7efdde11691952b6ed7c3fcf5270b" upstream="androidx-tracing-release" />
+  <project path="prebuilts/androidx/javascript-for-kotlin" name="platform/prebuilts/androidx/javascript-for-kotlin" clone-depth="1" revision="886459d2647d41793c9e287856bcff6b7bd12aa8" upstream="androidx-tracing-release" />
+  <project path="prebuilts/androidx/exoplayer" name="platform/prebuilts/androidx/exoplayer" clone-depth="1" revision="8759893b15627e09a76140ae550f478c782d3387" upstream="androidx-tracing-release" />
+  <project path="prebuilts/androidx/ink" name="platform/prebuilts/androidx/ink" clone-depth="1" revision="7098ca4f6dda72c4a275678518ec9910c66cf52e" upstream="androidx-tracing-release" />
+  <project path="prebuilts/androidx/traceprocessor" name="platform/prebuilts/androidx/traceprocessor" clone-depth="1" revision="3efe8ff98a6369927e7f80bc8887263876857ed3" upstream="androidx-tracing-release" />
+  <project path="prebuilts/androidx/konan" name="platform/prebuilts/androidx/konan" clone-depth="1" revision="655f40a40b5f4334141226f333da95cb5b7a4272" upstream="androidx-tracing-release" />
+  <project path="prebuilts/androidx/xr" name="platform/prebuilts/androidx/xr" clone-depth="1" revision="5b0fdab020e2612669e8ad91d8a24dac5c85ac40" upstream="androidx-tracing-release" />
+
+  
+  
+  <project path="tools/metalava" name="platform/tools/metalava" clone-depth="1" revision="05bd1822b25e582a3b9c94ad0d1e63259b01d851" upstream="androidx-tracing-release" />
+  
+  <project path="prebuilts/checkstyle" name="platform/prebuilts/checkstyle" clone-depth="1" revision="508deba6889a030d4c88f6a724643c859203f502" upstream="androidx-tracing-release" />
+  <project path="tools/repohooks" name="platform/tools/repohooks" clone-depth="1" revision="f5233222f55499709a3b5f3c78a0db8ae7452a01" upstream="androidx-tracing-release" />
+  <project path="tools/fetch_artifact" name="tools/fetch_artifact" clone-depth="1" revision="ddc7d9443bba6998b06fac5426ef530f9886f71b" upstream="androidx-tracing-release" />
+  
+  <project path="prebuilts/protobuf" name="platform/prebuilts/protobuf" clone-depth="1" revision="73d1806cdb1ca8c4e3c03ca38bce3a577d24637e" upstream="androidx-tracing-release" />
+  <project path="prebuilts/build-tools" name="platform/prebuilts/build-tools" clone-depth="1" revision="880b648bc1f923bf72b164a6af577f0e5845e08e" upstream="androidx-tracing-release" />
+
+
+  
+  
+  <project path="tools/external/gradle" name="platform/tools/external/gradle" clone-depth="1" revision="a778618192924d84d8d5538afbb888187533b66f" upstream="androidx-tracing-release" />
+
+  
+  <project path="prebuilts/fullsdk-darwin/platforms" name="platform/prebuilts/fullsdk/platforms" clone-depth="1" revision="26138a54caafda3be6c47810555a6b512510b408" upstream="androidx-tracing-release">
+    <linkfile src="." dest="prebuilts/fullsdk-linux/platforms" />
+>>>>>>> BRANCH (c398ecbf37cf6c1bfec24b4afbef86e8bb5d30e1 Pin manifest of sparse-13362599-L39300030018902008(None))
   </project>
   <project groups="pdk,tradefed" name="platform/build/blueprint" path="build/blueprint" revision="e730f4f2b9d1da39ab1ac3b6375acee2d6cf4069" />
   <project groups="pdk,tradefed" name="platform/build/kati" path="build/kati" revision="17da287661100ee95f6f7b16c86afbdd78243dc5" />
