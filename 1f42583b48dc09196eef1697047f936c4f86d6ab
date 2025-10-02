@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "411496e1_6779306c",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 4117885
+      },
+      "writtenOn": "2025-10-02T16:26:11Z",
+      "side": 1,
+      "message": "Android 16",
+      "revId": "1f42583b48dc09196eef1697047f936c4f86d6ab",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
