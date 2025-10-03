@@ -1,0 +1,45 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "606bcd39_9c713bbf",
+        "filename": "default.xml",
+        "patchSetId": 3
+      },
+      "lineNbr": 50,
+      "author": {
+        "id": 1042719
+      },
+      "writtenOn": "2025-10-03T22:52:32Z",
+      "side": 1,
+      "message": "The project should be platform/packages/apps/Car/MultiDisplay.\nhttps://android.googlesource.com/platform/packages/apps/Car/MultiDisplay/+/refs/heads/mirror-car-apps-aosp-release",
+      "range": {
+        "startLine": 50,
+        "startChar": 0,
+        "endLine": 50,
+        "endChar": 182
+      },
+      "fixSuggestions": [
+        {
+          "fixId": "2194955a_cc272d26",
+          "description": "prompt_to_edit API",
+          "replacements": [
+            {
+              "path": "default.xml",
+              "range": {
+                "startLine": 50,
+                "startChar": 0,
+                "endLine": 51,
+                "endChar": 0
+              },
+              "replacement": "  \u003cproject path\u003d\"packages/apps/Car/MultiDisplay/ControlCenter\" name\u003d\"platform/packages/apps/Car/MultiDisplay\" groups\u003d\"pdk-fs\" revision\u003d\"mirror-car-apps-aosp-release\" /\u003e\n"
+            }
+          ]
+        }
+      ],
+      "revId": "5c4e69de4479bc3b19d4139f6cf55038ca74520b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
