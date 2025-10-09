@@ -50,6 +50,23 @@
       "message": "Canım",
       "revId": "3522b7d12d3d05008cd395514c11ea3a41f7ff26",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "6af18ea6_fb264ca9",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 4394233
+      },
+      "writtenOn": "2025-10-09T06:22:05Z",
+      "side": 1,
+      "message": "Merhaba",
+      "revId": "3522b7d12d3d05008cd395514c11ea3a41f7ff26",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
