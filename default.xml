@@ -1,11 +1,17 @@
 <manifest>
 
   <remote name="aosp" fetch=".." review="https://android-review.googlesource.com/" />
-  <default revision="android14-tests-release" remote="aosp" sync-j="4" />
+  <default revision="sparse-14221073-L56400030025514482" remote="aosp" sync-j="4" />
 
   <contactinfo bugurl="go/repo-bug" />
   
+<<<<<<< HEAD   (47e59c8da790695c546cd8608b66bbec0a37ac3c Pin manifest of android14-tests-release(None))
   <project path="build/make" name="platform/build" revision="0ad42d50b4a3d7deb9e0adeef10f8861b6ddcd9e" groups="pdk" upstream="android14-tests-release">
+||||||| BASE   (5e65e9cf099556627fd1cab914fc8a481ad1970b Pin manifest of android14-tests-release(None))
+  <project path="build/make" name="platform/build" revision="b8657f9edc8d1533720fa4263f639a17e861e601" groups="pdk" upstream="android14-tests-release">
+=======
+  <project path="build/make" name="platform/build" revision="9ea7a97e4dbdd1be7d206c004b36eb94372168b7" groups="pdk" upstream="android14-tests-release">
+>>>>>>> BRANCH (5409082d29698a2be66c4bbd7a91acfb6d1f09d7 Pin manifest of sparse-14221073-L56400030025514482(None))
     <linkfile src="CleanSpec.mk" dest="build/CleanSpec.mk" />
     <linkfile src="buildspec.mk.default" dest="build/buildspec.mk.default" />
     <linkfile src="core" dest="build/core" />
@@ -1253,7 +1259,13 @@
   <project path="tools/test/mobly_extensions" name="platform/tools/test/mobly_extensions" groups="pdk" revision="871d8de65b50510e3c0001764f33529d5d5f5dca" upstream="android14-tests-release" />
   <project path="tools/test/mobly_snippets" name="platform/tools/test/mobly_snippets" groups="pdk" revision="6ea45c1608f8b7b255f323c2da807cd6681cc6cb" upstream="android14-tests-release" />
   <project path="tools/test/openhst" name="platform/tools/test/openhst" groups="tools" revision="9b5b8bd306d3d4aa61d6e1ffa4dc6f19fd4e412e" upstream="android14-tests-release" />
+<<<<<<< HEAD   (47e59c8da790695c546cd8608b66bbec0a37ac3c Pin manifest of android14-tests-release(None))
   <project path="tools/tradefederation/prebuilts" name="platform/tools/tradefederation/prebuilts" revision="c3344c34b3b33781b0d118138c4de2915e163bd4" groups="pdk,tradefed" clone-depth="1" upstream="android14-tests-release" />
+||||||| BASE   (5e65e9cf099556627fd1cab914fc8a481ad1970b Pin manifest of android14-tests-release(None))
+  <project path="tools/tradefederation/prebuilts" name="platform/tools/tradefederation/prebuilts" revision="1b98c0e752decc400aa9b8fc809f2bb74dbe1edb" groups="pdk,tradefed" clone-depth="1" upstream="android14-tests-release" />
+=======
+  <project path="tools/tradefederation/prebuilts" name="platform/tools/tradefederation/prebuilts" revision="f60d4cc8a4302b6c6bc76a5e8a12f99f69f6ff28" groups="pdk,tradefed" clone-depth="1" upstream="android14-tests-release" />
+>>>>>>> BRANCH (5409082d29698a2be66c4bbd7a91acfb6d1f09d7 Pin manifest of sparse-14221073-L56400030025514482(None))
   <project path="tools/treble" name="platform/tools/treble" groups="tools,pdk" revision="bbc410a8f74311eab22c3497b591eed89e9a4eda" upstream="android14-tests-release" />
   <project path="tools/trebuchet" name="platform/tools/trebuchet" groups="tools,cts,pdk,pdk-cw-fs,pdk-fs" revision="53a3443be6cb92b68ca7c0c3a52c372f123e6211" upstream="android14-tests-release" />
   
