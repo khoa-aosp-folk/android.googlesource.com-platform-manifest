@@ -1,9 +1,43 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <manifest>
+<<<<<<< HEAD   (f120d6a9ae844c383c027ae831c79c7ab46f4c63 Merge empty history for sparse-14270809-L84800030027987659)
+||||||| BASE   (bdf3adc35e0c766d152cc393a8de79e7a7e85c66 Pin manifest of androidx-sqlite-release(None))
+  <remote name="aosp" fetch=".." review="https://android-review.googlesource.com/" />
+  <default revision="androidx-sqlite-release" remote="aosp" />
+  <project path="build/make" name="platform/build" revision="a897a1916f9a3ef2a7eb2ca6bae2b181faa18c64" upstream="androidx-sqlite-release" />
+=======
+  <remote name="aosp" fetch=".." review="https://android-review.googlesource.com/" />
+  <default revision="sparse-14087977-L96500030028901093" remote="aosp" />
+  <project path="build/make" name="platform/build" revision="528145085291004f76a670318cc303932192eaf5" upstream="androidx-sqlite-release" />
+>>>>>>> BRANCH (16a1c5139ec19e1745a9b6573914ee44c4fe0eb5 Pin manifest of sparse-14087977-L96500030028901093(None))
 
+<<<<<<< HEAD   (f120d6a9ae844c383c027ae831c79c7ab46f4c63 Merge empty history for sparse-14270809-L84800030027987659)
   <remote fetch=".." name="aosp" review="https://android-review.googlesource.com/" />
   <default remote="aosp" revision="sparse-4986261-L13200000208673522" sync-j="4" />
+||||||| BASE   (bdf3adc35e0c766d152cc393a8de79e7a7e85c66 Pin manifest of androidx-sqlite-release(None))
+  
+  
+  <project path="external/dexter" name="platform/tools/dexter" clone-depth="1" revision="19d878905eb736b9f4b44d1773ed1ce866032c3a" upstream="androidx-sqlite-release" />
+  <project path="external/noto-fonts" name="platform/external/noto-fonts" clone-depth="1" revision="0b237b03f656de8b94dfc04eef0b202a3d9e560a" upstream="androidx-sqlite-release" />
+  <project path="external/webview_support_interfaces" name="platform/external/webview_support_interfaces" clone-depth="1" revision="e7eaaea842c9d37ba67272646314d19595fa2d4c" upstream="androidx-sqlite-release" />
+  <project path="external/icing" name="platform/external/icing" clone-depth="1" revision="d9ecf5f334c6707e3e4723722ae751c54c8caebd" upstream="androidx-sqlite-release" />
+  <project path="external/icu" name="platform/external/icu" clone-depth="1" revision="d4da47a04626908f94c84fc097fc1fbc33dff328" upstream="androidx-sqlite-release" />
+  <project path="external/sqlite" name="platform/external/sqlite" clone-depth="1" revision="ea82b873876703f67948107f0d59691cea51ebd0" upstream="androidx-sqlite-release" />
+=======
+  
+  
+  <project path="external/dexter" name="platform/tools/dexter" clone-depth="1" revision="19d878905eb736b9f4b44d1773ed1ce866032c3a" upstream="androidx-sqlite-release" />
+  <project path="external/noto-fonts" name="platform/external/noto-fonts" clone-depth="1" revision="0b237b03f656de8b94dfc04eef0b202a3d9e560a" upstream="androidx-sqlite-release" />
+  <project path="external/webview_support_interfaces" name="platform/external/webview_support_interfaces" clone-depth="1" revision="c9a27f6174a4b21eb0037cb4442e4c7ecff956f7" upstream="androidx-sqlite-release" />
+  <project path="external/icing" name="platform/external/icing" clone-depth="1" revision="22035fe6f74825890228ddd103267d6c2ba6d518" upstream="androidx-sqlite-release" />
+  <project path="external/icu" name="platform/external/icu" clone-depth="1" revision="d4da47a04626908f94c84fc097fc1fbc33dff328" upstream="androidx-sqlite-release" />
+  <project path="external/sqlite" name="platform/external/sqlite" clone-depth="1" revision="277e4ffbbdfb66116741e5e9cde9c91d5224c8ab" upstream="androidx-sqlite-release" />
+  <project path="external/abseil-cpp" name="platform/external/abseil-cpp" clone-depth="1" revision="c07505374eefa80e998a268a17ea59ff54781983" upstream="androidx-sqlite-release" />
+  <project path="external/ink-stroke-modeler" name="platform/external/ink-stroke-modeler" clone-depth="1" revision="237998b9a60e88516ba166aca705b43031860fcc" upstream="androidx-sqlite-release" />
+  <project path="external/libyuv" name="platform/external/libyuv" clone-depth="1" revision="efd562110b491d189ecf6d4277860821f75979af" upstream="androidx-sqlite-release" />
+>>>>>>> BRANCH (16a1c5139ec19e1745a9b6573914ee44c4fe0eb5 Pin manifest of sparse-14087977-L96500030028901093(None))
 
+<<<<<<< HEAD   (f120d6a9ae844c383c027ae831c79c7ab46f4c63 Merge empty history for sparse-14270809-L84800030027987659)
   <project groups="pdk" name="platform/build" path="build/make" revision="c4513fd7c04d096845355c728533de8273301e48">
     <copyfile dest="Makefile" src="core/root.mk" />
     <linkfile dest="build/CleanSpec.mk" src="CleanSpec.mk" />
@@ -12,6 +46,84 @@
     <linkfile dest="build/envsetup.sh" src="envsetup.sh" />
     <linkfile dest="build/target" src="target" />
     <linkfile dest="build/tools" src="tools" />
+||||||| BASE   (bdf3adc35e0c766d152cc393a8de79e7a7e85c66 Pin manifest of androidx-sqlite-release(None))
+  
+  <project path="external/compose-hero-benchmarks/poxedex-compose" name="platform/external/compose-hero-benchmarks/poxedex-compose" clone-depth="1" revision="73a128417d4b171e6ebda0618ec81e130c00e53a" upstream="androidx-sqlite-release" />
+
+  
+  <project path="external/protobuf" name="platform/external/protobuf" clone-depth="1" revision="d1cd8f242ddaea1d0d59b39dcec9faf9df2714ca" upstream="androidx-sqlite-release" />
+  <project path="prebuilts/androidx/chrome-for-testing" name="platform/prebuilts/androidx/chrome-for-testing" clone-depth="1" revision="554ec2c1ece82dcbe358592caf4c86a11ea49e62" upstream="androidx-sqlite-release" />
+  <project path="prebuilts/androidx/external" name="platform/prebuilts/androidx/external" clone-depth="1" revision="79d095da3722528aa6165da64df2350f16a7c97f" upstream="androidx-sqlite-release" />
+  <project path="prebuilts/androidx/internal" name="platform/prebuilts/androidx/internal" clone-depth="1" revision="88c26ae8d23d9972ab810baa78848e80069a5b03" upstream="androidx-sqlite-release" />
+  <project path="prebuilts/androidx/javascript-for-kotlin" name="platform/prebuilts/androidx/javascript-for-kotlin" clone-depth="1" revision="fc3fd63751b5b6e9e24827dc99d6235c5a54015b" upstream="androidx-sqlite-release" />
+  <project path="prebuilts/androidx/exoplayer" name="platform/prebuilts/androidx/exoplayer" clone-depth="1" revision="8759893b15627e09a76140ae550f478c782d3387" upstream="androidx-sqlite-release" />
+  <project path="prebuilts/androidx/ink" name="platform/prebuilts/androidx/ink" clone-depth="1" revision="c87bca1c04ccc97281df484ef354226b4ede1469" upstream="androidx-sqlite-release" />
+  <project path="prebuilts/androidx/traceprocessor" name="platform/prebuilts/androidx/traceprocessor" clone-depth="1" revision="7be2d2e02e5a0ee62bb810be2ffee700dd1aa957" upstream="androidx-sqlite-release" />
+  <project path="prebuilts/androidx/konan" name="platform/prebuilts/androidx/konan" clone-depth="1" revision="16ba21d84cfc428743ccd7525a628be5e5d25848" upstream="androidx-sqlite-release" />
+  <project path="prebuilts/androidx/xr" name="platform/prebuilts/androidx/xr" clone-depth="1" revision="e6a07bdb64065a8234690d92d0da4c279ee7f3ba" upstream="androidx-sqlite-release" />
+  
+  <project path="external/abseil-cpp" name="platform/external/abseil-cpp" clone-depth="1" revision="fadbdf6577f7ce5ea5e2f79ad765ddc3d2338e3f" upstream="androidx-sqlite-release" />
+  <project path="external/ink-stroke-modeler" name="platform/external/ink-stroke-modeler" clone-depth="1" revision="237998b9a60e88516ba166aca705b43031860fcc" upstream="androidx-sqlite-release" />
+  <project path="external/libyuv" name="platform/external/libyuv" clone-depth="1" revision="12929a34e5cfa1e88c01cfc4f7946e71ce909059" upstream="androidx-sqlite-release" />
+
+  
+  
+  <project path="prebuilts/checkstyle" name="platform/prebuilts/checkstyle" clone-depth="1" revision="dd9fce0e0482f618c648f49225234228971e6d68" upstream="androidx-sqlite-release" />
+  <project path="tools/repohooks" name="platform/tools/repohooks" clone-depth="1" revision="555b4517a28ef63d9a7c050abd6d119787be9b2b" upstream="androidx-sqlite-release" />
+  <project path="tools/fetch_artifact" name="tools/fetch_artifact" clone-depth="1" revision="2a6dde1c7100f8d8d2af0b962f61fab5d8b5a1b2" upstream="androidx-sqlite-release" />
+  <project path="tools/metalava" name="platform/tools/metalava" clone-depth="1" revision="3330edcbbc516dc74093985b7bbd6a7d062b9137" upstream="androidx-sqlite-release" />
+  
+  
+  <project path="prebuilts/protobuf" name="platform/prebuilts/protobuf" clone-depth="1" revision="1032661b632ef1325de4c4829008dab8571c346e" upstream="androidx-sqlite-release" />
+  <project path="prebuilts/build-tools" name="platform/prebuilts/build-tools" clone-depth="1" revision="77af5e134ca47e3a40240693b9da969fe81229da" upstream="androidx-sqlite-release" />
+
+
+  
+  
+  <project path="tools/external/gradle" name="platform/tools/external/gradle" clone-depth="1" revision="2c1008dc1555be43584b877182e4a17e77188de4" upstream="androidx-sqlite-release" />
+
+  
+  <project path="prebuilts/fullsdk-darwin/platforms" name="platform/prebuilts/fullsdk/platforms" clone-depth="1" revision="757b262d86a40ff8e5d47cc5a7b008d9e1cec16f" upstream="androidx-sqlite-release">
+    <linkfile src="." dest="prebuilts/fullsdk-linux/platforms" />
+=======
+  
+  <project path="external/compose-hero-benchmarks/poxedex-compose" name="platform/external/compose-hero-benchmarks/poxedex-compose" clone-depth="1" revision="5e1b1ffe5ffc9d0565171e62bc53f15b6a2a9ece" upstream="androidx-sqlite-release" />
+  <project path="external/compose-hero-benchmarks/pokedex-views" name="platform/external/compose-hero-benchmarks/pokedex-views" clone-depth="1" revision="5c56d4ccdd3defed538173a0decb670989263ed6" upstream="androidx-sqlite-release" />
+
+  
+  <project path="external/protobuf" name="platform/external/protobuf" clone-depth="1" revision="d1cd8f242ddaea1d0d59b39dcec9faf9df2714ca" upstream="androidx-sqlite-release" />
+
+  <project path="prebuilts/androidx/chrome-for-testing" name="platform/prebuilts/androidx/chrome-for-testing" clone-depth="1" revision="554ec2c1ece82dcbe358592caf4c86a11ea49e62" upstream="androidx-sqlite-release" />
+  <project path="prebuilts/androidx/external" name="platform/prebuilts/androidx/external" clone-depth="1" revision="5d078e3b88fc8f120d7c1cd0e6e671b89c6551a9" upstream="androidx-sqlite-release" />
+  <project path="prebuilts/androidx/internal" name="platform/prebuilts/androidx/internal" clone-depth="1" revision="c67f378157d1941479c7ce47a88f0649274e07ee" upstream="androidx-sqlite-release" />
+  <project path="prebuilts/androidx/javascript-for-kotlin" name="platform/prebuilts/androidx/javascript-for-kotlin" clone-depth="1" revision="927edaf0966005e8022ba4bfdc1500ea84e42c6d" upstream="androidx-sqlite-release" />
+  <project path="prebuilts/androidx/exoplayer" name="platform/prebuilts/androidx/exoplayer" clone-depth="1" revision="8759893b15627e09a76140ae550f478c782d3387" upstream="androidx-sqlite-release" />
+  <project path="prebuilts/androidx/ink" name="platform/prebuilts/androidx/ink" clone-depth="1" revision="fcd11cdc2403a589f47788c6d7f1eea75700369f" upstream="androidx-sqlite-release" />
+  <project path="prebuilts/androidx/traceprocessor" name="platform/prebuilts/androidx/traceprocessor" clone-depth="1" revision="1ce295186d6e537f202542b48ebfd33ab329c609" upstream="androidx-sqlite-release" />
+  <project path="prebuilts/androidx/konan" name="platform/prebuilts/androidx/konan" clone-depth="1" revision="7bc9af0f53a04ca1a19831b3e209566de6f50566" upstream="androidx-sqlite-release" />
+  <project path="prebuilts/androidx/webgpu" name="platform/prebuilts/androidx/webgpu" clone-depth="1" revision="b7450a3e55024ed3d1a2389866c8f78b387bb819" upstream="androidx-sqlite-release" />
+  <project path="prebuilts/androidx/xr" name="platform/prebuilts/androidx/xr" clone-depth="1" revision="4925336a42531745a8cc89aedc79e0463f4ce45e" upstream="androidx-sqlite-release" />
+
+  
+  
+  <project path="tools/metalava" name="platform/tools/metalava" clone-depth="1" revision="b83b0d986c3c6aceb3a92bef04627ed316088c63" upstream="androidx-sqlite-release" />
+  
+  <project path="prebuilts/checkstyle" name="platform/prebuilts/checkstyle" clone-depth="1" revision="dd9fce0e0482f618c648f49225234228971e6d68" upstream="androidx-sqlite-release" />
+  <project path="tools/repohooks" name="platform/tools/repohooks" clone-depth="1" revision="59db1c824389f8883c72cd54f358c84171ecae59" upstream="androidx-sqlite-release" />
+  <project path="tools/fetch_artifact" name="tools/fetch_artifact" clone-depth="1" revision="610e796eb50bb20c8959bb0d34bdc1a03d8b71f3" upstream="androidx-sqlite-release" />
+  
+  <project path="prebuilts/protobuf" name="platform/prebuilts/protobuf" clone-depth="1" revision="1032661b632ef1325de4c4829008dab8571c346e" upstream="androidx-sqlite-release" />
+  <project path="prebuilts/build-tools" name="platform/prebuilts/build-tools" clone-depth="1" revision="77af5e134ca47e3a40240693b9da969fe81229da" upstream="androidx-sqlite-release" />
+
+
+  
+  
+  <project path="tools/external/gradle" name="platform/tools/external/gradle" clone-depth="1" revision="c64e6210fdd0c1181a62bd3b15403f011b9aa619" upstream="androidx-sqlite-release" />
+
+  
+  <project path="prebuilts/fullsdk-darwin/platforms" name="platform/prebuilts/fullsdk/platforms" clone-depth="1" revision="43f354841f48d3196654a12bdaf236fda4387ab3" upstream="androidx-sqlite-release">
+    <linkfile src="." dest="prebuilts/fullsdk-linux/platforms" />
+>>>>>>> BRANCH (16a1c5139ec19e1745a9b6573914ee44c4fe0eb5 Pin manifest of sparse-14087977-L96500030028901093(None))
   </project>
   <project groups="pdk,tradefed" name="platform/build/blueprint" path="build/blueprint" revision="e730f4f2b9d1da39ab1ac3b6375acee2d6cf4069" />
   <project groups="pdk,tradefed" name="platform/build/kati" path="build/kati" revision="17da287661100ee95f6f7b16c86afbdd78243dc5" />
@@ -692,6 +804,110 @@
   <project groups="pdk,tradefed" name="platform/tools/tradefederation" path="tools/tradefederation/core" revision="29b565f92e3fdafa2851d6682e0353a0cae08856" />
   <project groups="pdk,tradefed" name="platform/tools/tradefederation/contrib" path="tools/tradefederation/contrib" revision="d5cb37813e7e126241766f004d93765b6473af2a" />
 
+<<<<<<< HEAD   (f120d6a9ae844c383c027ae831c79c7ab46f4c63 Merge empty history for sparse-14270809-L84800030027987659)
   <repo-hooks enabled-list="pre-upload" in-project="platform/tools/repohooks" />
+||||||| BASE   (bdf3adc35e0c766d152cc393a8de79e7a7e85c66 Pin manifest of androidx-sqlite-release(None))
+  
+  <project path="prebuilts/fullsdk-darwin/build-tools" name="platform/prebuilts/fullsdk-darwin/build-tools" clone-depth="1" groups="notdefault,platform-darwin" revision="bbfd6b2e4a45264e130f21db28ae4ff2582ab9d7" upstream="androidx-sqlite-release" />
+  <project path="prebuilts/fullsdk-darwin/cmdline-tools" name="platform/prebuilts/fullsdk-darwin/cmdline-tools" clone-depth="1" groups="notdefault,platform-darwin" revision="259b6a33db4ae6e34ce4121c79b48b222f9815ff" upstream="androidx-sqlite-release" />
+  <project path="prebuilts/fullsdk-darwin/platform-tools" name="platform/prebuilts/fullsdk-darwin/platform-tools" clone-depth="1" groups="notdefault,platform-darwin" revision="dd5f23137ee5641cf64daf80e120986790bff84f" upstream="androidx-sqlite-release" />
+  <project path="prebuilts/fullsdk-darwin/tools" name="platform/prebuilts/fullsdk-darwin/tools" clone-depth="1" groups="notdefault,platform-darwin" revision="204b8813ffedef10214a4afe04c843f1ee9e4fe7" upstream="androidx-sqlite-release" />
+=======
+  
+  <project path="prebuilts/fullsdk-darwin/build-tools" name="platform/prebuilts/fullsdk-darwin/build-tools" clone-depth="1" groups="notdefault,platform-darwin" revision="b4a039cfb6fac911e79edf6241b18dfdc8da5641" upstream="androidx-sqlite-release" />
+  <project path="prebuilts/fullsdk-darwin/cmdline-tools" name="platform/prebuilts/fullsdk-darwin/cmdline-tools" clone-depth="1" groups="notdefault,platform-darwin" revision="259b6a33db4ae6e34ce4121c79b48b222f9815ff" upstream="androidx-sqlite-release" />
+  <project path="prebuilts/fullsdk-darwin/platform-tools" name="platform/prebuilts/fullsdk-darwin/platform-tools" clone-depth="1" groups="notdefault,platform-darwin" revision="e2d25a585398fb93c7d54ac96e5a3e73b012e909" upstream="androidx-sqlite-release" />
+  <project path="prebuilts/fullsdk-darwin/tools" name="platform/prebuilts/fullsdk-darwin/tools" clone-depth="1" groups="notdefault,platform-darwin" revision="204b8813ffedef10214a4afe04c843f1ee9e4fe7" upstream="androidx-sqlite-release" />
+>>>>>>> BRANCH (16a1c5139ec19e1745a9b6573914ee44c4fe0eb5 Pin manifest of sparse-14087977-L96500030028901093(None))
 
+<<<<<<< HEAD   (f120d6a9ae844c383c027ae831c79c7ab46f4c63 Merge empty history for sparse-14270809-L84800030027987659)
+||||||| BASE   (bdf3adc35e0c766d152cc393a8de79e7a7e85c66 Pin manifest of androidx-sqlite-release(None))
+  
+  <project path="prebuilts/fullsdk-linux/build-tools" name="platform/prebuilts/fullsdk-linux/build-tools" clone-depth="1" groups="notdefault,platform-linux" revision="5c0b91b440c56b01117d9a35f761e1b3008485cc" upstream="androidx-sqlite-release" />
+  <project path="prebuilts/fullsdk-linux/cmdline-tools" name="platform/prebuilts/fullsdk-linux/cmdline-tools" clone-depth="1" groups="notdefault,platform-linux" revision="066e40b1aba006cf95698c9d34a5c50ff992f5d8" upstream="androidx-sqlite-release" />
+  <project path="prebuilts/fullsdk-linux/platform-tools" name="platform/prebuilts/fullsdk-linux/platform-tools" clone-depth="1" groups="notdefault,platform-linux" revision="c616011251aea9781f9002f789e52291efe71a2f" upstream="androidx-sqlite-release" />
+  <project path="prebuilts/fullsdk-linux/tools" name="platform/prebuilts/fullsdk-linux/tools" clone-depth="1" groups="notdefault,platform-linux" revision="2d5e66a40bd1e6d43ee458efea6f1dd5d5166a59" upstream="androidx-sqlite-release" />
+
+
+  
+  
+  <project path="prebuilts/fullsdk-darwin/ndk-bundle" name="toolchain/prebuilts/ndk-darwin/r27" revision="ca75344ceaacb4e90888371aa3b640d8f4fbcfa8" clone-depth="1" groups="notdefault,platform-darwin" upstream="androidx-sqlite-release" />
+  <project path="prebuilts/fullsdk-darwin/cmake" name="platform/prebuilts/cmake/darwin-x86" revision="7fa50dccbc5d61c99c0f57b825f37a3b03f06688" groups="notdefault,platform-darwin" clone-depth="1" upstream="androidx-sqlite-release">
+    <linkfile src="bin/cmake" dest="prebuilts/fullsdk-darwin/native-build-tools/bin/cmake" />
+  </project>
+  <project path="prebuilts/fullsdk-darwin/ninja" name="platform/prebuilts/ninja/darwin-x86" revision="5bb73154a383eaedcfde384b9dd336e2b25f7419" groups="notdefault,platform-darwin" clone-depth="1" upstream="androidx-sqlite-release">
+    <linkfile src="ninja" dest="prebuilts/fullsdk-darwin/native-build-tools/bin/ninja" />
+  </project>
+  <project path="prebuilts/fullsdk-linux/ndk-bundle" name="toolchain/prebuilts/ndk/r27" revision="77eba0d553f8f58557f99fa98f327eb5f46e0c8c" clone-depth="1" groups="notdefault,platform-linux" upstream="androidx-sqlite-release" />
+  <project path="prebuilts/fullsdk-linux/cmake" name="platform/prebuilts/cmake/linux-x86" revision="ef9d4315dc1fa6715e2a55ad6101093df54cc130" groups="notdefault,platform-linux" clone-depth="1" upstream="androidx-sqlite-release">
+    <linkfile src="bin/cmake" dest="prebuilts/fullsdk-linux/native-build-tools/bin/cmake" />
+  </project>
+  <project path="prebuilts/fullsdk-linux/ninja" name="platform/prebuilts/ninja/linux-x86" revision="7f4c04ae4ac73ae0b7e96348f2360ed90226cc67" groups="notdefault,platform-linux" clone-depth="1" upstream="androidx-sqlite-release">
+    <linkfile src="ninja" dest="prebuilts/fullsdk-linux/native-build-tools/bin/ninja" />
+  </project>
+  
+  
+  
+  <project path="prebuilts/jdk/jdk17" name="platform/prebuilts/jdk/jdk17" revision="b916bb21414206ee15a4fc53f3e077c1137525d8" clone-depth="1" upstream="androidx-sqlite-release" />
+  <project path="prebuilts/jdk/jdk21" name="platform/prebuilts/jdk/jdk21" revision="74744435645bc33cfbeb3187d1550ded2f61a55f" clone-depth="1" upstream="androidx-sqlite-release" />
+  
+  
+  <project path="golden" name="platform/frameworks/support-golden" clone-depth="1" revision="db7f6e91cba721d9a8cc50ccdaaddcb4720a6bff" upstream="androidx-sqlite-release" />
+
+  
+
+  
+  <project path="frameworks/support" name="platform/frameworks/support" revision="c1e9e6e668a16938301a961fb7a576392b84220e" upstream="androidx-sqlite-release" />
+  
+
+  <repo-hooks in-project="platform/tools/repohooks" enabled-list="pre-upload" />
+
+  
+  
+  
+=======
+  
+  <project path="prebuilts/fullsdk-linux/build-tools" name="platform/prebuilts/fullsdk-linux/build-tools" clone-depth="1" groups="notdefault,platform-linux" revision="3bf3fff2b8b29a9aac08c303f454ebe38ede3b8d" upstream="androidx-sqlite-release" />
+  <project path="prebuilts/fullsdk-linux/cmdline-tools" name="platform/prebuilts/fullsdk-linux/cmdline-tools" clone-depth="1" groups="notdefault,platform-linux" revision="066e40b1aba006cf95698c9d34a5c50ff992f5d8" upstream="androidx-sqlite-release" />
+  <project path="prebuilts/fullsdk-linux/platform-tools" name="platform/prebuilts/fullsdk-linux/platform-tools" clone-depth="1" groups="notdefault,platform-linux" revision="9d64b2e5858b7230445d71a7233d475b64718fe3" upstream="androidx-sqlite-release" />
+  <project path="prebuilts/fullsdk-linux/tools" name="platform/prebuilts/fullsdk-linux/tools" clone-depth="1" groups="notdefault,platform-linux" revision="2d5e66a40bd1e6d43ee458efea6f1dd5d5166a59" upstream="androidx-sqlite-release" />
+
+
+  
+  
+  <project path="prebuilts/fullsdk-darwin/ndk-bundle" name="toolchain/prebuilts/ndk-darwin/r27" clone-depth="1" groups="notdefault,platform-darwin" revision="ca75344ceaacb4e90888371aa3b640d8f4fbcfa8" upstream="androidx-sqlite-release" />
+  <project path="prebuilts/fullsdk-darwin/cmake" name="platform/prebuilts/cmake/darwin-x86" groups="notdefault,platform-darwin" clone-depth="1" revision="7fa50dccbc5d61c99c0f57b825f37a3b03f06688" upstream="androidx-sqlite-release">
+    <linkfile src="bin/cmake" dest="prebuilts/fullsdk-darwin/native-build-tools/bin/cmake" />
+  </project>
+  <project path="prebuilts/fullsdk-darwin/ninja" name="platform/prebuilts/ninja/darwin-x86" groups="notdefault,platform-darwin" clone-depth="1" revision="702c42c2193e9c13ae35ca4502fb52d270a2ea90" upstream="androidx-sqlite-release">
+    <linkfile src="ninja" dest="prebuilts/fullsdk-darwin/native-build-tools/bin/ninja" />
+  </project>
+  <project path="prebuilts/fullsdk-linux/ndk-bundle" name="toolchain/prebuilts/ndk/r27" clone-depth="1" groups="notdefault,platform-linux" revision="9d33950863af246a36bfbd6b51170f03ae8655f5" upstream="androidx-sqlite-release" />
+  <project path="prebuilts/fullsdk-linux/cmake" name="platform/prebuilts/cmake/linux-x86" groups="notdefault,platform-linux" clone-depth="1" revision="ef9d4315dc1fa6715e2a55ad6101093df54cc130" upstream="androidx-sqlite-release">
+    <linkfile src="bin/cmake" dest="prebuilts/fullsdk-linux/native-build-tools/bin/cmake" />
+  </project>
+  <project path="prebuilts/fullsdk-linux/ninja" name="platform/prebuilts/ninja/linux-x86" groups="notdefault,platform-linux" clone-depth="1" revision="1e31b692ca18a6dfd4d76da576dc767069b6be82" upstream="androidx-sqlite-release">
+    <linkfile src="ninja" dest="prebuilts/fullsdk-linux/native-build-tools/bin/ninja" />
+  </project>
+
+  
+  
+  <project path="prebuilts/jdk/jdk17" name="platform/prebuilts/jdk/jdk17" clone-depth="1" revision="b854536b1de31a3aacb2f9f41fb1dab92185cd0b" upstream="androidx-sqlite-release" />
+  <project path="prebuilts/jdk/jdk21" name="platform/prebuilts/jdk/jdk21" clone-depth="1" revision="e8042f9bf210cf64e8dd55a2bcf5f2e502728ba8" upstream="androidx-sqlite-release" />
+
+  
+  <project path="golden" name="platform/frameworks/support-golden" clone-depth="1" revision="7ed94b99a4732d0fc5e2395bd5ac815ace8e5442" upstream="androidx-sqlite-release" />
+
+  
+
+  
+  <project path="frameworks/support" name="platform/frameworks/support" revision="fdb8dd14b3b786acae2482512961b67576cb1f1e" upstream="androidx-sqlite-release" />
+  
+
+  <repo-hooks in-project="platform/tools/repohooks" enabled-list="pre-upload" />
+
+  
+  
+  
+>>>>>>> BRANCH (16a1c5139ec19e1745a9b6573914ee44c4fe0eb5 Pin manifest of sparse-14087977-L96500030028901093(None))
 </manifest>
