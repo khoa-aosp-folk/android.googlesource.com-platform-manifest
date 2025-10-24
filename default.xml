@@ -1,12 +1,4 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<manifest>
 
-  <remote  name="aosp"
-           fetch=".."
-           review="https://android-review.googlesource.com/" />
-  <default revision="android16-release"
-           remote="aosp"
-           sync-j="4" />
 
   <superproject name="platform/superproject" remote="aosp" revision="android-latest-release"/>
   <contactinfo bugurl="go/repo-bug" />
