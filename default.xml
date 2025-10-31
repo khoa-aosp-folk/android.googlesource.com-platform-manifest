@@ -1,9 +1,20 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <manifest>
+<<<<<<< HEAD   (f1489dc9cbfe582bddfa8664633434edc015b379 Merge empty history for sparse-14359980-L29600030032429161)
+||||||| BASE   (4eacbad20152428d6d9f7f42cd56108313bf4fde Pin manifest of androidx-lifecycle-release(None))
+  <remote name="aosp" fetch=".." review="https://android-review.googlesource.com/" />
+  <default revision="androidx-lifecycle-release" remote="aosp" />
+  <project path="build/make" name="platform/build" revision="d995ea168a6930222d1274045a4a5b4c829a0139" upstream="androidx-lifecycle-release" />
+=======
+  <remote name="aosp" fetch=".." review="https://android-review.googlesource.com/" />
+  <default revision="sparse-14359980-L12500030032997947" remote="aosp" />
+  <project path="build/make" name="platform/build" revision="d995ea168a6930222d1274045a4a5b4c829a0139" upstream="androidx-lifecycle-release" />
+>>>>>>> BRANCH (87b47fd1c4835eb42881c677944ad832d76be370 Pin manifest of sparse-14359980-L12500030032997947(None))
 
   <remote fetch=".." name="aosp" review="https://android-review.googlesource.com/" />
   <default remote="aosp" revision="sparse-4986261-L13200000208673522" sync-j="4" />
 
+<<<<<<< HEAD   (f1489dc9cbfe582bddfa8664633434edc015b379 Merge empty history for sparse-14359980-L29600030032429161)
   <project groups="pdk" name="platform/build" path="build/make" revision="c4513fd7c04d096845355c728533de8273301e48">
     <copyfile dest="Makefile" src="core/root.mk" />
     <linkfile dest="build/CleanSpec.mk" src="CleanSpec.mk" />
@@ -12,6 +23,83 @@
     <linkfile dest="build/envsetup.sh" src="envsetup.sh" />
     <linkfile dest="build/target" src="target" />
     <linkfile dest="build/tools" src="tools" />
+||||||| BASE   (4eacbad20152428d6d9f7f42cd56108313bf4fde Pin manifest of androidx-lifecycle-release(None))
+  
+  <project path="external/compose-hero-benchmarks/poxedex-compose" name="platform/external/compose-hero-benchmarks/poxedex-compose" clone-depth="1" revision="482c1152eaa9e61251c32bde7603f7a2bf4349d5" upstream="androidx-lifecycle-release" />
+  <project path="external/compose-hero-benchmarks/pokedex-views" name="platform/external/compose-hero-benchmarks/pokedex-views" clone-depth="1" revision="cd6f218051b603a1e43b09446ace3500bc44b574" upstream="androidx-lifecycle-release" />
+
+  
+  <project path="external/protobuf" name="platform/external/protobuf" clone-depth="1" revision="9d4e8d4bf2dc6eb05af16c0ad69e191808ba9517" upstream="androidx-lifecycle-release" />
+
+  <project path="prebuilts/androidx/chrome-for-testing" name="platform/prebuilts/androidx/chrome-for-testing" clone-depth="1" revision="554ec2c1ece82dcbe358592caf4c86a11ea49e62" upstream="androidx-lifecycle-release" />
+  <project path="prebuilts/androidx/external" name="platform/prebuilts/androidx/external" clone-depth="1" revision="006f5774808e622d56ec02a89aff7690117751b1" upstream="androidx-lifecycle-release" />
+  <project path="prebuilts/androidx/internal" name="platform/prebuilts/androidx/internal" clone-depth="1" revision="9a8ee239679c127d05846b4598a55a81da22d6e0" upstream="androidx-lifecycle-release" />
+  <project path="prebuilts/androidx/javascript-for-kotlin" name="platform/prebuilts/androidx/javascript-for-kotlin" clone-depth="1" revision="ba96cb1263e17dc8cec034d3bb807b2fee4f0147" upstream="androidx-lifecycle-release" />
+  <project path="prebuilts/androidx/exoplayer" name="platform/prebuilts/androidx/exoplayer" clone-depth="1" revision="bff65283d9c2ce3ce06517aff965b7b63ee5ee38" upstream="androidx-lifecycle-release" />
+  <project path="prebuilts/androidx/ink" name="platform/prebuilts/androidx/ink" clone-depth="1" revision="011f1a4143e3d8ba1440d745c588a6a094083bed" upstream="androidx-lifecycle-release" />
+  <project path="prebuilts/androidx/traceprocessor" name="platform/prebuilts/androidx/traceprocessor" clone-depth="1" revision="47d5b03fdd08c5c62c7b2377bfdb801d514be957" upstream="androidx-lifecycle-release" />
+  <project path="prebuilts/androidx/konan" name="platform/prebuilts/androidx/konan" clone-depth="1" revision="ba20c00a054ffd3f9837dbbbd0f7c8796ef3c5f9" upstream="androidx-lifecycle-release" />
+  <project path="prebuilts/androidx/webgpu" name="platform/prebuilts/androidx/webgpu" clone-depth="1" revision="f88470eb4a308c9cc196818fb18bae2453e7b478" upstream="androidx-lifecycle-release" />
+  <project path="prebuilts/androidx/xr" name="platform/prebuilts/androidx/xr" clone-depth="1" revision="374ab0cbda93f6454385abfa853cd403dcd44f2d" upstream="androidx-lifecycle-release" />
+
+  
+  
+  <project path="tools/metalava" name="platform/tools/metalava" clone-depth="1" revision="dcc60d02a818227d083c8c89c4313d5041e90d22" upstream="androidx-lifecycle-release" />
+  
+  <project path="prebuilts/checkstyle" name="platform/prebuilts/checkstyle" clone-depth="1" revision="3d9538fead79b00886ccabbd77f2d7dc9cf89b95" upstream="androidx-lifecycle-release" />
+  <project path="tools/repohooks" name="platform/tools/repohooks" clone-depth="1" revision="72f0f3d093ada5e082e0f9f367729325c27cd229" upstream="androidx-lifecycle-release" />
+  <project path="tools/fetch_artifact" name="tools/fetch_artifact" clone-depth="1" revision="a0d7d4c5aa65ffaf91b336c92068be491481332e" upstream="androidx-lifecycle-release" />
+  
+  <project path="prebuilts/protobuf" name="platform/prebuilts/protobuf" clone-depth="1" revision="6b278d6917af09743fdb6078ad5ef63983b29b70" upstream="androidx-lifecycle-release" />
+  <project path="prebuilts/build-tools" name="platform/prebuilts/build-tools" clone-depth="1" revision="2fd12e71bbc5c37651895a0ea2b9050e3fa70c51" upstream="androidx-lifecycle-release" />
+
+
+  
+  
+  <project path="tools/external/gradle" name="platform/tools/external/gradle" clone-depth="1" revision="97adffa12a1bf3d5f4ce1ff3531d94444726e666" upstream="androidx-lifecycle-release" />
+
+  
+  <project path="prebuilts/fullsdk-darwin/platforms" name="platform/prebuilts/fullsdk/platforms" clone-depth="1" revision="5e3d9d61a8bd49762c9fa1f5cc23635a54890bb6" upstream="androidx-lifecycle-release">
+    <linkfile src="." dest="prebuilts/fullsdk-linux/platforms" />
+=======
+  
+  <project path="external/compose-hero-benchmarks/poxedex-compose" name="platform/external/compose-hero-benchmarks/poxedex-compose" clone-depth="1" revision="482c1152eaa9e61251c32bde7603f7a2bf4349d5" upstream="androidx-lifecycle-release" />
+  <project path="external/compose-hero-benchmarks/pokedex-views" name="platform/external/compose-hero-benchmarks/pokedex-views" clone-depth="1" revision="cd6f218051b603a1e43b09446ace3500bc44b574" upstream="androidx-lifecycle-release" />
+
+  
+  <project path="external/protobuf" name="platform/external/protobuf" clone-depth="1" revision="9d4e8d4bf2dc6eb05af16c0ad69e191808ba9517" upstream="androidx-lifecycle-release" />
+
+  <project path="prebuilts/androidx/chrome-for-testing" name="platform/prebuilts/androidx/chrome-for-testing" clone-depth="1" revision="554ec2c1ece82dcbe358592caf4c86a11ea49e62" upstream="androidx-lifecycle-release" />
+  <project path="prebuilts/androidx/external" name="platform/prebuilts/androidx/external" clone-depth="1" revision="006f5774808e622d56ec02a89aff7690117751b1" upstream="androidx-lifecycle-release" />
+  <project path="prebuilts/androidx/internal" name="platform/prebuilts/androidx/internal" clone-depth="1" revision="58bb7e508df0be94bd21c18c2ec6a78cbde564fc" upstream="androidx-lifecycle-release" />
+  <project path="prebuilts/androidx/javascript-for-kotlin" name="platform/prebuilts/androidx/javascript-for-kotlin" clone-depth="1" revision="ba96cb1263e17dc8cec034d3bb807b2fee4f0147" upstream="androidx-lifecycle-release" />
+  <project path="prebuilts/androidx/exoplayer" name="platform/prebuilts/androidx/exoplayer" clone-depth="1" revision="bff65283d9c2ce3ce06517aff965b7b63ee5ee38" upstream="androidx-lifecycle-release" />
+  <project path="prebuilts/androidx/ink" name="platform/prebuilts/androidx/ink" clone-depth="1" revision="011f1a4143e3d8ba1440d745c588a6a094083bed" upstream="androidx-lifecycle-release" />
+  <project path="prebuilts/androidx/traceprocessor" name="platform/prebuilts/androidx/traceprocessor" clone-depth="1" revision="47d5b03fdd08c5c62c7b2377bfdb801d514be957" upstream="androidx-lifecycle-release" />
+  <project path="prebuilts/androidx/konan" name="platform/prebuilts/androidx/konan" clone-depth="1" revision="ba20c00a054ffd3f9837dbbbd0f7c8796ef3c5f9" upstream="androidx-lifecycle-release" />
+  <project path="prebuilts/androidx/webgpu" name="platform/prebuilts/androidx/webgpu" clone-depth="1" revision="f88470eb4a308c9cc196818fb18bae2453e7b478" upstream="androidx-lifecycle-release" />
+  <project path="prebuilts/androidx/xr" name="platform/prebuilts/androidx/xr" clone-depth="1" revision="374ab0cbda93f6454385abfa853cd403dcd44f2d" upstream="androidx-lifecycle-release" />
+
+  
+  
+  <project path="tools/metalava" name="platform/tools/metalava" clone-depth="1" revision="dcc60d02a818227d083c8c89c4313d5041e90d22" upstream="androidx-lifecycle-release" />
+  
+  <project path="prebuilts/checkstyle" name="platform/prebuilts/checkstyle" clone-depth="1" revision="3d9538fead79b00886ccabbd77f2d7dc9cf89b95" upstream="androidx-lifecycle-release" />
+  <project path="tools/repohooks" name="platform/tools/repohooks" clone-depth="1" revision="72f0f3d093ada5e082e0f9f367729325c27cd229" upstream="androidx-lifecycle-release" />
+  <project path="tools/fetch_artifact" name="tools/fetch_artifact" clone-depth="1" revision="a0d7d4c5aa65ffaf91b336c92068be491481332e" upstream="androidx-lifecycle-release" />
+  
+  <project path="prebuilts/protobuf" name="platform/prebuilts/protobuf" clone-depth="1" revision="6b278d6917af09743fdb6078ad5ef63983b29b70" upstream="androidx-lifecycle-release" />
+  <project path="prebuilts/build-tools" name="platform/prebuilts/build-tools" clone-depth="1" revision="2fd12e71bbc5c37651895a0ea2b9050e3fa70c51" upstream="androidx-lifecycle-release" />
+
+
+  
+  
+  <project path="tools/external/gradle" name="platform/tools/external/gradle" clone-depth="1" revision="97adffa12a1bf3d5f4ce1ff3531d94444726e666" upstream="androidx-lifecycle-release" />
+
+  
+  <project path="prebuilts/fullsdk-darwin/platforms" name="platform/prebuilts/fullsdk/platforms" clone-depth="1" revision="5e3d9d61a8bd49762c9fa1f5cc23635a54890bb6" upstream="androidx-lifecycle-release">
+    <linkfile src="." dest="prebuilts/fullsdk-linux/platforms" />
+>>>>>>> BRANCH (87b47fd1c4835eb42881c677944ad832d76be370 Pin manifest of sparse-14359980-L12500030032997947(None))
   </project>
   <project groups="pdk,tradefed" name="platform/build/blueprint" path="build/blueprint" revision="e730f4f2b9d1da39ab1ac3b6375acee2d6cf4069" />
   <project groups="pdk,tradefed" name="platform/build/kati" path="build/kati" revision="17da287661100ee95f6f7b16c86afbdd78243dc5" />
