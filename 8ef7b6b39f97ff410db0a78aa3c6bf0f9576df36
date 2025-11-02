@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "6bcd3b12_801c097f",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 4450997
+      },
+      "writtenOn": "2025-11-02T20:14:37Z",
+      "side": 1,
+      "message": "272476: Remove native Brillo components | https://android-review.googlesource.com/c/platform/manifest/+/272476",
+      "revId": "8ef7b6b39f97ff410db0a78aa3c6bf0f9576df36",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
