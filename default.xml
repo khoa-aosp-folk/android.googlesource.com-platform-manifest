@@ -1,6 +1,17 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <manifest>
+<<<<<<< HEAD   (622730ddb91e3cce1cd7629d0f7a09ca4207027e Merge empty history for sparse-14386007-L72300030034811671)
+||||||| BASE   (cac98344ff5f8deeff08f9adde00df506f1b761f Pin manifest of androidx-datastore-release(None))
+  <remote name="aosp" fetch=".." review="https://android-review.googlesource.com/" />
+  <default revision="androidx-datastore-release" remote="aosp" />
+  <project path="build/make" name="platform/build" revision="ed06b9fb8cf69ebfeae44bd96e9e4de6374a04c3" upstream="androidx-datastore-release" />
+=======
+  <remote name="aosp" fetch=".." review="https://android-review.googlesource.com/" />
+  <default revision="sparse-14330462-L39900030035132784" remote="aosp" />
+  <project path="build/make" name="platform/build" revision="3ab288dd58f6851ef9dafd36d479092dcec2ecf7" upstream="androidx-datastore-release" />
+>>>>>>> BRANCH (13cb35a8172e772727a8f894add11dc344faef3d Pin manifest of sparse-14330462-L39900030035132784(None))
 
+<<<<<<< HEAD   (622730ddb91e3cce1cd7629d0f7a09ca4207027e Merge empty history for sparse-14386007-L72300030034811671)
   <remote fetch=".." name="aosp" review="https://android-review.googlesource.com/" />
   <default remote="aosp" revision="sparse-4986261-L13200000208673522" sync-j="4" />
 
@@ -12,12 +23,110 @@
     <linkfile dest="build/envsetup.sh" src="envsetup.sh" />
     <linkfile dest="build/target" src="target" />
     <linkfile dest="build/tools" src="tools" />
+||||||| BASE   (cac98344ff5f8deeff08f9adde00df506f1b761f Pin manifest of androidx-datastore-release(None))
+  
+  
+  <project path="external/dexter" name="platform/tools/dexter" clone-depth="1" revision="7bc2c8ccf1db5bd95d471f52ecfe732b5722ff61" upstream="androidx-datastore-release" />
+  <project path="external/noto-fonts" name="platform/external/noto-fonts" clone-depth="1" revision="eaa22e7e0003da608c0ef95fada981071a9a14b4" upstream="androidx-datastore-release" />
+  <project path="external/webview_support_interfaces" name="platform/external/webview_support_interfaces" clone-depth="1" revision="6ad13e0ab2af740317d5b1b34f44dc04257a1014" upstream="androidx-datastore-release" />
+  <project path="external/icing" name="platform/external/icing" clone-depth="1" revision="f15991e8a36d9e91f16294d1d905e86536b12ab6" upstream="androidx-datastore-release" />
+  <project path="external/icu" name="platform/external/icu" clone-depth="1" revision="ab7ed14d1aff7d396f9f398c3ec18c9ddfcc7dcd" upstream="androidx-datastore-release" />
+  <project path="external/sqlite" name="platform/external/sqlite" clone-depth="1" revision="faf50912c8ff37d969db9c9d4b8f1e3139f28a7c" upstream="androidx-datastore-release" />
+  
+  <project path="external/protobuf" name="platform/external/protobuf" clone-depth="1" revision="4034db7b6ca7fcb8257f848f49c40c8754b151a7" upstream="androidx-datastore-release" />
+  <project path="prebuilts/androidx/external" name="platform/prebuilts/androidx/external" clone-depth="1" revision="55a70b2cfb5c3b0aad2ca633a3abd766acc43bed" upstream="androidx-datastore-release" />
+  <project path="prebuilts/androidx/internal" name="platform/prebuilts/androidx/internal" clone-depth="1" revision="673ac8969487e3bda0adc67a1f2277f4ad1ae2ef" upstream="androidx-datastore-release" />
+  <project path="prebuilts/androidx/exoplayer" name="platform/prebuilts/androidx/exoplayer" clone-depth="1" revision="8759893b15627e09a76140ae550f478c782d3387" upstream="androidx-datastore-release" />
+  <project path="prebuilts/androidx/traceprocessor" name="platform/prebuilts/androidx/traceprocessor" clone-depth="1" revision="b49c593fc06b911c76c17487e3e6d9c3aaf1cd10" upstream="androidx-datastore-release" />
+  <project path="prebuilts/androidx/konan" name="platform/prebuilts/androidx/konan" clone-depth="1" revision="dec8ba079c9f46248dfdb3c60e93a4929dbcab64" upstream="androidx-datastore-release" />
+
+  
+  <project path="external/abseil-cpp" name="platform/external/abseil-cpp" clone-depth="1" revision="538aea662fef35630321f6cb84dd80b8d4846259" upstream="androidx-datastore-release" />
+  <project path="external/ink-stroke-modeler" name="platform/external/ink-stroke-modeler" clone-depth="1" revision="2a7a122b5c5b145a9e967b69ed8c3b02f8514f73" upstream="androidx-datastore-release" />
+  <project path="external/libyuv" name="platform/external/libyuv" clone-depth="1" revision="13cde6dc7d396f9241fff9619a8f2a23b6595f68" upstream="androidx-datastore-release" />
+
+  
+  
+  <project path="prebuilts/checkstyle" name="platform/prebuilts/checkstyle" clone-depth="1" revision="ead579761efe5fcc54dc4ee0ab2c6f22b8b2c0f6" upstream="androidx-datastore-release" />
+  <project path="tools/repohooks" name="platform/tools/repohooks" clone-depth="1" revision="96944bffa6da618301c26bdd5b40edba20c20fcb" upstream="androidx-datastore-release" />
+  <project path="tools/fetch_artifact" name="tools/fetch_artifact" clone-depth="1" revision="7d5d8c7e36eb15d8a5389ca19e3b0aeb1daa1326" upstream="androidx-datastore-release" />
+  <project path="tools/metalava" name="platform/tools/metalava" clone-depth="1" revision="4a1c450e4aae15d061eaa7c8493f0fefb39fac3f" upstream="androidx-datastore-release" />
+  
+  
+  <project path="prebuilts/protobuf" name="platform/prebuilts/protobuf" clone-depth="1" revision="f0e787dada5d44a058fb8b1e2796547e35877d39" upstream="androidx-datastore-release" />
+
+  
+  
+  <project path="tools/external/gradle" name="platform/tools/external/gradle" clone-depth="1" revision="941459d695f22e30e48ece29d732bb02777a374f" upstream="androidx-datastore-release" />
+
+  
+  <project path="prebuilts/fullsdk-darwin/platforms" name="platform/prebuilts/fullsdk/platforms" clone-depth="1" revision="f2015165801a4efb7c919e9bf39e8d5a18fb4d0f" upstream="androidx-datastore-release">
+    <linkfile src="." dest="prebuilts/fullsdk-linux/platforms" />
+=======
+  
+  
+  <project path="external/dexter" name="platform/tools/dexter" clone-depth="1" revision="7bc2c8ccf1db5bd95d471f52ecfe732b5722ff61" upstream="androidx-datastore-release" />
+  <project path="external/noto-fonts" name="platform/external/noto-fonts" clone-depth="1" revision="091bdd58dce67a01520a2cd4bff341a243107f27" upstream="androidx-datastore-release" />
+  <project path="external/webview_support_interfaces" name="platform/external/webview_support_interfaces" clone-depth="1" revision="65cfeb82d4671d23f6166032411f9d09fca1b714" upstream="androidx-datastore-release" />
+  <project path="external/icing" name="platform/external/icing" clone-depth="1" revision="8979b3858d692c50fe0f73b2503aafd99a32fee5" upstream="androidx-datastore-release" />
+  <project path="external/icu" name="platform/external/icu" clone-depth="1" revision="ab7ed14d1aff7d396f9f398c3ec18c9ddfcc7dcd" upstream="androidx-datastore-release" />
+  <project path="external/sqlite" name="platform/external/sqlite" clone-depth="1" revision="422440e5baf3835134b2515267abcb8d7aa80a8e" upstream="androidx-datastore-release" />
+  <project path="external/abseil-cpp" name="platform/external/abseil-cpp" clone-depth="1" revision="c7616c3a2422820fcca0515136caaf8fc46eea7a" upstream="androidx-datastore-release" />
+  <project path="external/ink-stroke-modeler" name="platform/external/ink-stroke-modeler" clone-depth="1" revision="22b18aa3de8def7243709d4367650e23d73c8fd3" upstream="androidx-datastore-release" />
+  <project path="external/libyuv" name="platform/external/libyuv" clone-depth="1" revision="7dfe19b1543652f911daf953e8ba672886a79985" upstream="androidx-datastore-release" />
+
+  
+  <project path="external/compose-hero-benchmarks/poxedex-compose" name="platform/external/compose-hero-benchmarks/poxedex-compose" clone-depth="1" revision="d0035d3cc7838f6a1d3cdc71d0ac3a20ba96164c" upstream="androidx-datastore-release" />
+  <project path="external/compose-hero-benchmarks/pokedex-views" name="platform/external/compose-hero-benchmarks/pokedex-views" clone-depth="1" revision="cd6f218051b603a1e43b09446ace3500bc44b574" upstream="androidx-datastore-release" />
+
+  
+  <project path="external/protobuf" name="platform/external/protobuf" clone-depth="1" revision="4034db7b6ca7fcb8257f848f49c40c8754b151a7" upstream="androidx-datastore-release" />
+
+  <project path="prebuilts/androidx/chrome-for-testing" name="platform/prebuilts/androidx/chrome-for-testing" clone-depth="1" revision="554ec2c1ece82dcbe358592caf4c86a11ea49e62" upstream="androidx-datastore-release" />
+  <project path="prebuilts/androidx/external" name="platform/prebuilts/androidx/external" clone-depth="1" revision="a07878dd49e626ff75c0e094b7b1bd67f4448180" upstream="androidx-datastore-release" />
+  <project path="prebuilts/androidx/internal" name="platform/prebuilts/androidx/internal" clone-depth="1" revision="203aac7eced5a5032b21c201530906d69df51d4c" upstream="androidx-datastore-release" />
+  <project path="prebuilts/androidx/javascript-for-kotlin" name="platform/prebuilts/androidx/javascript-for-kotlin" clone-depth="1" revision="1659b8716082fd1a497424bdf493a20423b2f6de" upstream="androidx-datastore-release" />
+  <project path="prebuilts/androidx/exoplayer" name="platform/prebuilts/androidx/exoplayer" clone-depth="1" revision="8759893b15627e09a76140ae550f478c782d3387" upstream="androidx-datastore-release" />
+  <project path="prebuilts/androidx/ink" name="platform/prebuilts/androidx/ink" clone-depth="1" revision="3d1a4f760d91f78c2b9110321916a965dd88e8bc" upstream="androidx-datastore-release" />
+  <project path="prebuilts/androidx/traceprocessor" name="platform/prebuilts/androidx/traceprocessor" clone-depth="1" revision="46e500ffd48c5c96dfbf3a99fcef339e6c332924" upstream="androidx-datastore-release" />
+  <project path="prebuilts/androidx/konan" name="platform/prebuilts/androidx/konan" clone-depth="1" revision="40db27466661f82dd83dd441b113666b3badc119" upstream="androidx-datastore-release" />
+  <project path="prebuilts/androidx/webgpu" name="platform/prebuilts/androidx/webgpu" clone-depth="1" revision="f88470eb4a308c9cc196818fb18bae2453e7b478" upstream="androidx-datastore-release" />
+  <project path="prebuilts/androidx/xr" name="platform/prebuilts/androidx/xr" clone-depth="1" revision="48f86c8543c31081cbb97aae6f4dc23343ce7332" upstream="androidx-datastore-release" />
+
+  
+  
+  <project path="tools/metalava" name="platform/tools/metalava" clone-depth="1" revision="8969cd9c7b2ee40fabf07d301d0b13b2a8340edb" upstream="androidx-datastore-release" />
+  
+  <project path="prebuilts/checkstyle" name="platform/prebuilts/checkstyle" clone-depth="1" revision="4f3f3712a8c57103b1619b011f58380a98d1286b" upstream="androidx-datastore-release" />
+  <project path="tools/repohooks" name="platform/tools/repohooks" clone-depth="1" revision="78f385a3a14574e035e65c98e6e1dd94494057b4" upstream="androidx-datastore-release" />
+  <project path="tools/fetch_artifact" name="tools/fetch_artifact" clone-depth="1" revision="d87f573310e3ad36a8a505e98d47d53ac545e46d" upstream="androidx-datastore-release" />
+  
+  <project path="prebuilts/protobuf" name="platform/prebuilts/protobuf" clone-depth="1" revision="f0e787dada5d44a058fb8b1e2796547e35877d39" upstream="androidx-datastore-release" />
+  <project path="prebuilts/build-tools" name="platform/prebuilts/build-tools" clone-depth="1" revision="53deb14e7106ebeac2d878f9e68e36b26a5b65ea" upstream="androidx-datastore-release" />
+
+
+  
+  
+  <project path="tools/external/gradle" name="platform/tools/external/gradle" clone-depth="1" revision="7cd4e033de03fd7fdbad7503e9e8fd744abc7a3f" upstream="androidx-datastore-release" />
+
+  
+  <project path="prebuilts/fullsdk-darwin/platforms" name="platform/prebuilts/fullsdk/platforms" clone-depth="1" revision="1034a7858403cd5db8689cec83b18a6be472efe7" upstream="androidx-datastore-release">
+    <linkfile src="." dest="prebuilts/fullsdk-linux/platforms" />
+>>>>>>> BRANCH (13cb35a8172e772727a8f894add11dc344faef3d Pin manifest of sparse-14330462-L39900030035132784(None))
   </project>
+<<<<<<< HEAD   (622730ddb91e3cce1cd7629d0f7a09ca4207027e Merge empty history for sparse-14386007-L72300030034811671)
   <project groups="pdk,tradefed" name="platform/build/blueprint" path="build/blueprint" revision="e730f4f2b9d1da39ab1ac3b6375acee2d6cf4069" />
   <project groups="pdk,tradefed" name="platform/build/kati" path="build/kati" revision="17da287661100ee95f6f7b16c86afbdd78243dc5" />
   <project groups="pdk,tradefed" name="platform/build/soong" path="build/soong" revision="a427e814f07d071b4a3c31976a7701b4f80546b5">
     <linkfile dest="Android.bp" src="root.bp" />
     <linkfile dest="bootstrap.bash" src="bootstrap.bash" />
+||||||| BASE   (cac98344ff5f8deeff08f9adde00df506f1b761f Pin manifest of androidx-datastore-release(None))
+  <project path="prebuilts/fullsdk-darwin/sources" name="platform/prebuilts/fullsdk/sources" clone-depth="1" revision="bcfbe3a5fc572ea731c08053d83160e677c877da" upstream="androidx-datastore-release">
+    <linkfile src="." dest="prebuilts/fullsdk-linux/sources" />
+=======
+  <project path="prebuilts/fullsdk-darwin/sources" name="platform/prebuilts/fullsdk/sources" clone-depth="1" revision="fbf9a76691b56b0c59a6e8fc5cfa1d2559a2793e" upstream="androidx-datastore-release">
+    <linkfile src="." dest="prebuilts/fullsdk-linux/sources" />
+>>>>>>> BRANCH (13cb35a8172e772727a8f894add11dc344faef3d Pin manifest of sparse-14330462-L39900030035132784(None))
   </project>
   <project groups="pdk" name="platform/art" path="art" revision="f0e3a368c80b7d32e2f85ffa948751525a9f903b" />
   <project groups="pdk" name="platform/bionic" path="bionic" revision="866374163a1164e1113a4d2e9e0453d68a06dfa3" />
@@ -692,6 +801,106 @@
   <project groups="pdk,tradefed" name="platform/tools/tradefederation" path="tools/tradefederation/core" revision="29b565f92e3fdafa2851d6682e0353a0cae08856" />
   <project groups="pdk,tradefed" name="platform/tools/tradefederation/contrib" path="tools/tradefederation/contrib" revision="d5cb37813e7e126241766f004d93765b6473af2a" />
 
+<<<<<<< HEAD   (622730ddb91e3cce1cd7629d0f7a09ca4207027e Merge empty history for sparse-14386007-L72300030034811671)
   <repo-hooks enabled-list="pre-upload" in-project="platform/tools/repohooks" />
+||||||| BASE   (cac98344ff5f8deeff08f9adde00df506f1b761f Pin manifest of androidx-datastore-release(None))
+  
+  <project path="prebuilts/fullsdk-darwin/build-tools" name="platform/prebuilts/fullsdk-darwin/build-tools" clone-depth="1" groups="notdefault,platform-darwin" revision="637bcc9898ef640de721c26a7aa2790666f5f8b1" upstream="androidx-datastore-release" />
+  <project path="prebuilts/fullsdk-darwin/cmdline-tools" name="platform/prebuilts/fullsdk-darwin/cmdline-tools" clone-depth="1" groups="notdefault,platform-darwin" revision="259b6a33db4ae6e34ce4121c79b48b222f9815ff" upstream="androidx-datastore-release" />
+  <project path="prebuilts/fullsdk-darwin/platform-tools" name="platform/prebuilts/fullsdk-darwin/platform-tools" clone-depth="1" groups="notdefault,platform-darwin" revision="de836187ff44e0670dee7b4944410bd3fbd4d686" upstream="androidx-datastore-release" />
+  <project path="prebuilts/fullsdk-darwin/tools" name="platform/prebuilts/fullsdk-darwin/tools" clone-depth="1" groups="notdefault,platform-darwin" revision="204b8813ffedef10214a4afe04c843f1ee9e4fe7" upstream="androidx-datastore-release" />
+=======
+  
+  <project path="prebuilts/fullsdk-darwin/build-tools" name="platform/prebuilts/fullsdk-darwin/build-tools" clone-depth="1" groups="notdefault,platform-darwin" revision="b478ca7ceea602bc517aad9c430ca069d489e7a1" upstream="androidx-datastore-release" />
+  <project path="prebuilts/fullsdk-darwin/cmdline-tools" name="platform/prebuilts/fullsdk-darwin/cmdline-tools" clone-depth="1" groups="notdefault,platform-darwin" revision="259b6a33db4ae6e34ce4121c79b48b222f9815ff" upstream="androidx-datastore-release" />
+  <project path="prebuilts/fullsdk-darwin/platform-tools" name="platform/prebuilts/fullsdk-darwin/platform-tools" clone-depth="1" groups="notdefault,platform-darwin" revision="ffb309da510cce4a7e07df617a42bbb9c79a71eb" upstream="androidx-datastore-release" />
+  <project path="prebuilts/fullsdk-darwin/tools" name="platform/prebuilts/fullsdk-darwin/tools" clone-depth="1" groups="notdefault,platform-darwin" revision="204b8813ffedef10214a4afe04c843f1ee9e4fe7" upstream="androidx-datastore-release" />
+>>>>>>> BRANCH (13cb35a8172e772727a8f894add11dc344faef3d Pin manifest of sparse-14330462-L39900030035132784(None))
 
+<<<<<<< HEAD   (622730ddb91e3cce1cd7629d0f7a09ca4207027e Merge empty history for sparse-14386007-L72300030034811671)
+||||||| BASE   (cac98344ff5f8deeff08f9adde00df506f1b761f Pin manifest of androidx-datastore-release(None))
+  
+  <project path="prebuilts/fullsdk-linux/build-tools" name="platform/prebuilts/fullsdk-linux/build-tools" clone-depth="1" groups="notdefault,platform-linux" revision="2cb14dfc87e3d9311a3cedb9a5e886679d5cdbf4" upstream="androidx-datastore-release" />
+  <project path="prebuilts/fullsdk-linux/cmdline-tools" name="platform/prebuilts/fullsdk-linux/cmdline-tools" clone-depth="1" groups="notdefault,platform-linux" revision="066e40b1aba006cf95698c9d34a5c50ff992f5d8" upstream="androidx-datastore-release" />
+  <project path="prebuilts/fullsdk-linux/platform-tools" name="platform/prebuilts/fullsdk-linux/platform-tools" clone-depth="1" groups="notdefault,platform-linux" revision="60631748c7cfe194a3437b780b57c7091d7bd316" upstream="androidx-datastore-release" />
+  <project path="prebuilts/fullsdk-linux/tools" name="platform/prebuilts/fullsdk-linux/tools" clone-depth="1" groups="notdefault,platform-linux" revision="2d5e66a40bd1e6d43ee458efea6f1dd5d5166a59" upstream="androidx-datastore-release" />
+  <project path="prebuilts/build-tools" name="platform/prebuilts/build-tools" groups="notdefault,platform-linux" clone-depth="1" revision="f1e15ee3498c00a329ce89d2758a5542368c209a" upstream="androidx-datastore-release" />
+
+  
+  
+  <project path="prebuilts/fullsdk-darwin/ndk-bundle" name="toolchain/prebuilts/ndk-darwin/r25" revision="9c16cc8e08a81c6ab7152269ab68cdab347185a3" clone-depth="1" groups="notdefault,platform-darwin" upstream="androidx-datastore-release" />
+  <project path="prebuilts/fullsdk-darwin/cmake" name="platform/prebuilts/cmake/darwin-x86" revision="a98589689f416f649ba5a0ee642849843f4952d9" groups="notdefault,platform-darwin" clone-depth="1" upstream="androidx-datastore-release">
+    <linkfile src="bin/cmake" dest="prebuilts/fullsdk-darwin/native-build-tools/bin/cmake" />
+  </project>
+  <project path="prebuilts/fullsdk-darwin/ninja" name="platform/prebuilts/ninja/darwin-x86" revision="f321e197944c19d273cec788b9a3e8ca94331248" groups="notdefault,platform-darwin" clone-depth="1" upstream="androidx-datastore-release">
+    <linkfile src="ninja" dest="prebuilts/fullsdk-darwin/native-build-tools/bin/ninja" />
+  </project>
+  <project path="prebuilts/fullsdk-linux/ndk-bundle" name="toolchain/prebuilts/ndk/r25" revision="e9d5e5c8446a599b20fe03bcb548a5fb7e161b4d" clone-depth="1" groups="notdefault,platform-linux" upstream="androidx-datastore-release" />
+  <project path="prebuilts/fullsdk-linux/cmake" name="platform/prebuilts/cmake/linux-x86" revision="5ef17fe84115aff0faca5cae2642b3d630c1571f" groups="notdefault,platform-linux" clone-depth="1" upstream="androidx-datastore-release">
+    <linkfile src="bin/cmake" dest="prebuilts/fullsdk-linux/native-build-tools/bin/cmake" />
+  </project>
+  <project path="prebuilts/fullsdk-linux/ninja" name="platform/prebuilts/ninja/linux-x86" revision="8a10824f74fe0e22af9bf314a837f5b70e2bb67f" groups="notdefault,platform-linux" clone-depth="1" upstream="androidx-datastore-release">
+    <linkfile src="ninja" dest="prebuilts/fullsdk-linux/native-build-tools/bin/ninja" />
+  </project>
+  
+  
+  
+  <project path="prebuilts/jdk/jdk17" name="platform/prebuilts/jdk/jdk17" revision="95939fdce9ef6e38940fca7968520a5e2324593d" clone-depth="1" upstream="androidx-datastore-release" />
+  <project path="prebuilts/jdk/jdk21" name="platform/prebuilts/jdk/jdk21" revision="ea22344ad79c16aaf0f9747057776b8fc34ac65f" clone-depth="1" upstream="androidx-datastore-release" />
+  
+  
+  <project path="golden" name="platform/frameworks/support-golden" clone-depth="1" revision="8c89f88e2d47ee87e432624fa002173b94e283c8" upstream="androidx-datastore-release" />
+
+  
+
+  
+  <project path="frameworks/support" name="platform/frameworks/support" revision="9890ca9996cb481b080a40fa5ca9a712aa091aa8" upstream="androidx-datastore-release" />
+  
+
+  <repo-hooks in-project="platform/tools/repohooks" enabled-list="pre-upload" />
+=======
+  
+  <project path="prebuilts/fullsdk-linux/build-tools" name="platform/prebuilts/fullsdk-linux/build-tools" clone-depth="1" groups="notdefault,platform-linux" revision="f0348ce2217b9240f6b9d8a4500ec51bb574b89d" upstream="androidx-datastore-release" />
+  <project path="prebuilts/fullsdk-linux/cmdline-tools" name="platform/prebuilts/fullsdk-linux/cmdline-tools" clone-depth="1" groups="notdefault,platform-linux" revision="066e40b1aba006cf95698c9d34a5c50ff992f5d8" upstream="androidx-datastore-release" />
+  <project path="prebuilts/fullsdk-linux/platform-tools" name="platform/prebuilts/fullsdk-linux/platform-tools" clone-depth="1" groups="notdefault,platform-linux" revision="3fb3c5e2cd442c2538537a4fcc9ddcefaeb2a5b8" upstream="androidx-datastore-release" />
+  <project path="prebuilts/fullsdk-linux/tools" name="platform/prebuilts/fullsdk-linux/tools" clone-depth="1" groups="notdefault,platform-linux" revision="2d5e66a40bd1e6d43ee458efea6f1dd5d5166a59" upstream="androidx-datastore-release" />
+
+
+  
+  
+  <project path="prebuilts/fullsdk-darwin/ndk-bundle" name="toolchain/prebuilts/ndk-darwin/r27" clone-depth="1" groups="notdefault,platform-darwin" revision="ca75344ceaacb4e90888371aa3b640d8f4fbcfa8" upstream="androidx-datastore-release" />
+  <project path="prebuilts/fullsdk-darwin/cmake" name="platform/prebuilts/cmake/darwin-x86" groups="notdefault,platform-darwin" clone-depth="1" revision="a98589689f416f649ba5a0ee642849843f4952d9" upstream="androidx-datastore-release">
+    <linkfile src="bin/cmake" dest="prebuilts/fullsdk-darwin/native-build-tools/bin/cmake" />
+  </project>
+  <project path="prebuilts/fullsdk-darwin/ninja" name="platform/prebuilts/ninja/darwin-x86" groups="notdefault,platform-darwin" clone-depth="1" revision="84ab70022543320f39acde1a5732807820407503" upstream="androidx-datastore-release">
+    <linkfile src="ninja" dest="prebuilts/fullsdk-darwin/native-build-tools/bin/ninja" />
+  </project>
+  <project path="prebuilts/fullsdk-linux/ndk-bundle" name="toolchain/prebuilts/ndk/r27" clone-depth="1" groups="notdefault,platform-linux" revision="df0cd542a4f0625a278f69547884a5e59a19a5d9" upstream="androidx-datastore-release" />
+  <project path="prebuilts/fullsdk-linux/cmake" name="platform/prebuilts/cmake/linux-x86" groups="notdefault,platform-linux" clone-depth="1" revision="69a587f282121cf46c8d8c889befcdb7e698b213" upstream="androidx-datastore-release">
+    <linkfile src="bin/cmake" dest="prebuilts/fullsdk-linux/native-build-tools/bin/cmake" />
+  </project>
+  <project path="prebuilts/fullsdk-linux/ninja" name="platform/prebuilts/ninja/linux-x86" groups="notdefault,platform-linux" clone-depth="1" revision="31f27612e85edf46bf93d38ec889075a216e8d02" upstream="androidx-datastore-release">
+    <linkfile src="ninja" dest="prebuilts/fullsdk-linux/native-build-tools/bin/ninja" />
+  </project>
+
+  
+  
+  <project path="prebuilts/jdk/jdk17" name="platform/prebuilts/jdk/jdk17" clone-depth="1" revision="36e65c4c104231190c9cfe858c51b8c261e5fa9b" upstream="androidx-datastore-release" />
+  <project path="prebuilts/jdk/jdk21" name="platform/prebuilts/jdk/jdk21" clone-depth="1" revision="ffc10a3efeb02316eef15fa9be7ef4879593301d" upstream="androidx-datastore-release" />
+
+  
+  <project path="golden" name="platform/frameworks/support-golden" clone-depth="1" revision="356bb38a2c8b00ff9b42338e0f5467a96374934b" upstream="androidx-datastore-release" />
+
+  
+
+  
+  <project path="frameworks/support" name="platform/frameworks/support" revision="f479689cc914402f1aa540ba6888a603776f6a57" upstream="androidx-datastore-release" />
+  
+
+  <repo-hooks in-project="platform/tools/repohooks" enabled-list="pre-upload" />
+
+  
+  
+  
+>>>>>>> BRANCH (13cb35a8172e772727a8f894add11dc344faef3d Pin manifest of sparse-14330462-L39900030035132784(None))
 </manifest>
