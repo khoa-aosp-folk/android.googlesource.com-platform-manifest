@@ -1,5 +1,15 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <manifest>
+<<<<<<< HEAD   (817b1c64161bb8a4c7b1c9fb0672645a50b43dca Merge empty history for sparse-14359989-L55400030034854175)
+||||||| BASE   (79d618ef6e077195dc981bf9930d730296262868 Pin manifest of androidx-activity-release(None))
+  <remote name="aosp" fetch=".." review="https://android-review.googlesource.com/" />
+  <default revision="androidx-activity-release" remote="aosp" />
+  <project path="build/make" name="platform/build" revision="455501db838d7118b1921fbfdacddb8ad8ce00d9" upstream="androidx-activity-release" />
+=======
+  <remote name="aosp" fetch=".." review="https://android-review.googlesource.com/" />
+  <default revision="sparse-14359989-L48500030035350055" remote="aosp" />
+  <project path="build/make" name="platform/build" revision="455501db838d7118b1921fbfdacddb8ad8ce00d9" upstream="androidx-activity-release" />
+>>>>>>> BRANCH (a82753f5190f2084174eabd1d578e7003287717f Pin manifest of sparse-14359989-L48500030035350055(None))
 
   <remote fetch=".." name="aosp" review="https://android-review.googlesource.com/" />
   <default remote="aosp" revision="sparse-4986261-L13200000208673522" sync-j="4" />
@@ -694,4 +704,94 @@
 
   <repo-hooks enabled-list="pre-upload" in-project="platform/tools/repohooks" />
 
+<<<<<<< HEAD   (817b1c64161bb8a4c7b1c9fb0672645a50b43dca Merge empty history for sparse-14359989-L55400030034854175)
+||||||| BASE   (79d618ef6e077195dc981bf9930d730296262868 Pin manifest of androidx-activity-release(None))
+  
+  <project path="prebuilts/fullsdk-linux/build-tools" name="platform/prebuilts/fullsdk-linux/build-tools" clone-depth="1" groups="notdefault,platform-linux" revision="6ee43c36aafb7b94158aafe60ccfe52062e2a84e" upstream="androidx-activity-release" />
+  <project path="prebuilts/fullsdk-linux/cmdline-tools" name="platform/prebuilts/fullsdk-linux/cmdline-tools" clone-depth="1" groups="notdefault,platform-linux" revision="066e40b1aba006cf95698c9d34a5c50ff992f5d8" upstream="androidx-activity-release" />
+  <project path="prebuilts/fullsdk-linux/platform-tools" name="platform/prebuilts/fullsdk-linux/platform-tools" clone-depth="1" groups="notdefault,platform-linux" revision="4ff16f5cb41125d148d4eb07e917252147dcbed5" upstream="androidx-activity-release" />
+  <project path="prebuilts/fullsdk-linux/tools" name="platform/prebuilts/fullsdk-linux/tools" clone-depth="1" groups="notdefault,platform-linux" revision="2d5e66a40bd1e6d43ee458efea6f1dd5d5166a59" upstream="androidx-activity-release" />
+
+
+  
+  
+  <project path="prebuilts/fullsdk-darwin/ndk-bundle" name="toolchain/prebuilts/ndk-darwin/r27" clone-depth="1" groups="notdefault,platform-darwin" revision="ca75344ceaacb4e90888371aa3b640d8f4fbcfa8" upstream="androidx-activity-release" />
+  <project path="prebuilts/fullsdk-darwin/cmake" name="platform/prebuilts/cmake/darwin-x86" groups="notdefault,platform-darwin" clone-depth="1" revision="dff88417570824a9e1e6aee8b8a463a2b387d61f" upstream="androidx-activity-release">
+    <linkfile src="bin/cmake" dest="prebuilts/fullsdk-darwin/native-build-tools/bin/cmake" />
+  </project>
+  <project path="prebuilts/fullsdk-darwin/ninja" name="platform/prebuilts/ninja/darwin-x86" groups="notdefault,platform-darwin" clone-depth="1" revision="2f0eb45ece259e99975fd61e600788ad9b9d8dc8" upstream="androidx-activity-release">
+    <linkfile src="ninja" dest="prebuilts/fullsdk-darwin/native-build-tools/bin/ninja" />
+  </project>
+  <project path="prebuilts/fullsdk-linux/ndk-bundle" name="toolchain/prebuilts/ndk/r27" clone-depth="1" groups="notdefault,platform-linux" revision="4ca41ab264209a14044d7abb613fa4e72ee8eb49" upstream="androidx-activity-release" />
+  <project path="prebuilts/fullsdk-linux/cmake" name="platform/prebuilts/cmake/linux-x86" groups="notdefault,platform-linux" clone-depth="1" revision="32828f25da302d5819fd520770e3ea911dcfdb42" upstream="androidx-activity-release">
+    <linkfile src="bin/cmake" dest="prebuilts/fullsdk-linux/native-build-tools/bin/cmake" />
+  </project>
+  <project path="prebuilts/fullsdk-linux/ninja" name="platform/prebuilts/ninja/linux-x86" groups="notdefault,platform-linux" clone-depth="1" revision="93777e355e2be17cc253bb74ff0427f9760675f9" upstream="androidx-activity-release">
+    <linkfile src="ninja" dest="prebuilts/fullsdk-linux/native-build-tools/bin/ninja" />
+  </project>
+
+  
+  
+  <project path="prebuilts/jdk/jdk17" name="platform/prebuilts/jdk/jdk17" clone-depth="1" revision="23a450eaa6c78deca05f7faab64663af3075245f" upstream="androidx-activity-release" />
+  <project path="prebuilts/jdk/jdk21" name="platform/prebuilts/jdk/jdk21" clone-depth="1" revision="3e279acf6c58913822dc352a1c2e4897e99e89b3" upstream="androidx-activity-release" />
+
+  
+  <project path="golden" name="platform/frameworks/support-golden" clone-depth="1" revision="d9831e680fed2a6ce0b797769cf30716e3c5aa60" upstream="androidx-activity-release" />
+
+  
+
+  
+  <project path="frameworks/support" name="platform/frameworks/support" revision="bcc8bee1eb595dcb47e9d7acf0379692cc49061f" upstream="androidx-activity-release" />
+  
+
+  <repo-hooks in-project="platform/tools/repohooks" enabled-list="pre-upload" />
+
+  
+  
+  
+=======
+  
+  <project path="prebuilts/fullsdk-linux/build-tools" name="platform/prebuilts/fullsdk-linux/build-tools" clone-depth="1" groups="notdefault,platform-linux" revision="6ee43c36aafb7b94158aafe60ccfe52062e2a84e" upstream="androidx-activity-release" />
+  <project path="prebuilts/fullsdk-linux/cmdline-tools" name="platform/prebuilts/fullsdk-linux/cmdline-tools" clone-depth="1" groups="notdefault,platform-linux" revision="066e40b1aba006cf95698c9d34a5c50ff992f5d8" upstream="androidx-activity-release" />
+  <project path="prebuilts/fullsdk-linux/platform-tools" name="platform/prebuilts/fullsdk-linux/platform-tools" clone-depth="1" groups="notdefault,platform-linux" revision="4ff16f5cb41125d148d4eb07e917252147dcbed5" upstream="androidx-activity-release" />
+  <project path="prebuilts/fullsdk-linux/tools" name="platform/prebuilts/fullsdk-linux/tools" clone-depth="1" groups="notdefault,platform-linux" revision="2d5e66a40bd1e6d43ee458efea6f1dd5d5166a59" upstream="androidx-activity-release" />
+
+
+  
+  
+  <project path="prebuilts/fullsdk-darwin/ndk-bundle" name="toolchain/prebuilts/ndk-darwin/r27" clone-depth="1" groups="notdefault,platform-darwin" revision="ca75344ceaacb4e90888371aa3b640d8f4fbcfa8" upstream="androidx-activity-release" />
+  <project path="prebuilts/fullsdk-darwin/cmake" name="platform/prebuilts/cmake/darwin-x86" groups="notdefault,platform-darwin" clone-depth="1" revision="dff88417570824a9e1e6aee8b8a463a2b387d61f" upstream="androidx-activity-release">
+    <linkfile src="bin/cmake" dest="prebuilts/fullsdk-darwin/native-build-tools/bin/cmake" />
+  </project>
+  <project path="prebuilts/fullsdk-darwin/ninja" name="platform/prebuilts/ninja/darwin-x86" groups="notdefault,platform-darwin" clone-depth="1" revision="2f0eb45ece259e99975fd61e600788ad9b9d8dc8" upstream="androidx-activity-release">
+    <linkfile src="ninja" dest="prebuilts/fullsdk-darwin/native-build-tools/bin/ninja" />
+  </project>
+  <project path="prebuilts/fullsdk-linux/ndk-bundle" name="toolchain/prebuilts/ndk/r27" clone-depth="1" groups="notdefault,platform-linux" revision="4ca41ab264209a14044d7abb613fa4e72ee8eb49" upstream="androidx-activity-release" />
+  <project path="prebuilts/fullsdk-linux/cmake" name="platform/prebuilts/cmake/linux-x86" groups="notdefault,platform-linux" clone-depth="1" revision="32828f25da302d5819fd520770e3ea911dcfdb42" upstream="androidx-activity-release">
+    <linkfile src="bin/cmake" dest="prebuilts/fullsdk-linux/native-build-tools/bin/cmake" />
+  </project>
+  <project path="prebuilts/fullsdk-linux/ninja" name="platform/prebuilts/ninja/linux-x86" groups="notdefault,platform-linux" clone-depth="1" revision="93777e355e2be17cc253bb74ff0427f9760675f9" upstream="androidx-activity-release">
+    <linkfile src="ninja" dest="prebuilts/fullsdk-linux/native-build-tools/bin/ninja" />
+  </project>
+
+  
+  
+  <project path="prebuilts/jdk/jdk17" name="platform/prebuilts/jdk/jdk17" clone-depth="1" revision="23a450eaa6c78deca05f7faab64663af3075245f" upstream="androidx-activity-release" />
+  <project path="prebuilts/jdk/jdk21" name="platform/prebuilts/jdk/jdk21" clone-depth="1" revision="3e279acf6c58913822dc352a1c2e4897e99e89b3" upstream="androidx-activity-release" />
+
+  
+  <project path="golden" name="platform/frameworks/support-golden" clone-depth="1" revision="d9831e680fed2a6ce0b797769cf30716e3c5aa60" upstream="androidx-activity-release" />
+
+  
+
+  
+  <project path="frameworks/support" name="platform/frameworks/support" revision="837c2d34b478188c04aabffcbe6879af93b60688" upstream="androidx-activity-release" />
+  
+
+  <repo-hooks in-project="platform/tools/repohooks" enabled-list="pre-upload" />
+
+  
+  
+  
+>>>>>>> BRANCH (a82753f5190f2084174eabd1d578e7003287717f Pin manifest of sparse-14359989-L48500030035350055(None))
 </manifest>
