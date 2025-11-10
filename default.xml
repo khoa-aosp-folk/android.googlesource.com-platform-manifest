@@ -1,9 +1,46 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <manifest>
+<<<<<<< HEAD   (45b00a451e24f8a01f600eef4317807b67ca882c Merge empty history for sparse-14389521-L96100030036936328)
+||||||| BASE   (ba2094c557c24f8d79513f30125ffa74d34540a6 Pin manifest of androidx-compose-beta-release(None))
+  <remote name="aosp" fetch=".." review="https://android-review.googlesource.com/" />
+  <default revision="androidx-compose-beta-release" remote="aosp" />
+  <project path="build/make" name="platform/build" revision="4f4b3c0ca0ab2c3838887cf6bc8537d0909f0473" upstream="androidx-compose-beta-release" />
+=======
+  <remote name="aosp" fetch=".." review="https://android-review.googlesource.com/" />
+  <default revision="sparse-14391111-L02400030037003180" remote="aosp" />
+  <project path="build/make" name="platform/build" revision="b4e2a89057dca5ce973f726665c8475c9ebf6418" upstream="androidx-compose-beta-release" />
+>>>>>>> BRANCH (9ce94fa0e87eccf1a2de48b0b0bebdab5119c875 Pin manifest of sparse-14391111-L02400030037003180(None))
 
+<<<<<<< HEAD   (45b00a451e24f8a01f600eef4317807b67ca882c Merge empty history for sparse-14389521-L96100030036936328)
   <remote fetch=".." name="aosp" review="https://android-review.googlesource.com/" />
   <default remote="aosp" revision="sparse-4986261-L13200000208673522" sync-j="4" />
+||||||| BASE   (ba2094c557c24f8d79513f30125ffa74d34540a6 Pin manifest of androidx-compose-beta-release(None))
+  
+  
+  <project path="external/dexter" name="platform/tools/dexter" clone-depth="1" revision="c9508a6ccebdac6310c8bf963103a7134364dd1c" upstream="androidx-compose-beta-release" />
+  <project path="external/noto-fonts" name="platform/external/noto-fonts" clone-depth="1" revision="9776f80932426bb13b8cf9d1652dac24d856a42f" upstream="androidx-compose-beta-release" />
+  <project path="external/webview_support_interfaces" name="platform/external/webview_support_interfaces" clone-depth="1" revision="11bfe9e8f791f954ceef4a9299bda746401d79a7" upstream="androidx-compose-beta-release" />
+  <project path="external/icing" name="platform/external/icing" clone-depth="1" revision="42db41b1c7e4cec7e24a5e8a4095ccb77ed4060e" upstream="androidx-compose-beta-release" />
+  <project path="external/icu" name="platform/external/icu" clone-depth="1" revision="304410e63a5426aa480a450f7386b3e1ff240096" upstream="androidx-compose-beta-release" />
+  <project path="external/sqlite" name="platform/external/sqlite" clone-depth="1" revision="3b230f826e6358b895aab074a003b05dccf7bdb0" upstream="androidx-compose-beta-release" />
+  <project path="external/abseil-cpp" name="platform/external/abseil-cpp" clone-depth="1" revision="a63eeb98bcbb90860a67c6633d6c04326ffba3f6" upstream="androidx-compose-beta-release" />
+  <project path="external/ink-stroke-modeler" name="platform/external/ink-stroke-modeler" clone-depth="1" revision="c16506827a1feff1dd11a8297a9ae184299797ff" upstream="androidx-compose-beta-release" />
+  <project path="external/libyuv" name="platform/external/libyuv" clone-depth="1" revision="aeb29e83603bf440fa03c7ff5da0622b0f7860e5" upstream="androidx-compose-beta-release" />
+=======
+  
+  
+  <project path="external/dexter" name="platform/tools/dexter" clone-depth="1" revision="c9508a6ccebdac6310c8bf963103a7134364dd1c" upstream="androidx-compose-beta-release" />
+  <project path="external/noto-fonts" name="platform/external/noto-fonts" clone-depth="1" revision="64ba03f312296f2cab2c2e2f568803ddc2266124" upstream="androidx-compose-beta-release" />
+  <project path="external/webview_support_interfaces" name="platform/external/webview_support_interfaces" clone-depth="1" revision="0d02215739dcfa86eb18596f6d1a5dbfb31f6fc0" upstream="androidx-compose-beta-release" />
+  <project path="external/icing" name="platform/external/icing" clone-depth="1" revision="9fbafac7e5ddea279d28a86fa5db6a097498c7d6" upstream="androidx-compose-beta-release" />
+  <project path="external/icu" name="platform/external/icu" clone-depth="1" revision="304410e63a5426aa480a450f7386b3e1ff240096" upstream="androidx-compose-beta-release" />
+  <project path="external/sqlite" name="platform/external/sqlite" clone-depth="1" revision="3b230f826e6358b895aab074a003b05dccf7bdb0" upstream="androidx-compose-beta-release" />
+  <project path="external/abseil-cpp" name="platform/external/abseil-cpp" clone-depth="1" revision="71c4692f812d6bd45842fbde788b4f5086f2c6a5" upstream="androidx-compose-beta-release" />
+  <project path="external/ink-stroke-modeler" name="platform/external/ink-stroke-modeler" clone-depth="1" revision="c16506827a1feff1dd11a8297a9ae184299797ff" upstream="androidx-compose-beta-release" />
+  <project path="external/libyuv" name="platform/external/libyuv" clone-depth="1" revision="bb5406e8bb92b9a7b563954511b0c340299bdb32" upstream="androidx-compose-beta-release" />
+>>>>>>> BRANCH (9ce94fa0e87eccf1a2de48b0b0bebdab5119c875 Pin manifest of sparse-14391111-L02400030037003180(None))
 
+<<<<<<< HEAD   (45b00a451e24f8a01f600eef4317807b67ca882c Merge empty history for sparse-14389521-L96100030036936328)
   <project groups="pdk" name="platform/build" path="build/make" revision="c4513fd7c04d096845355c728533de8273301e48">
     <copyfile dest="Makefile" src="core/root.mk" />
     <linkfile dest="build/CleanSpec.mk" src="CleanSpec.mk" />
@@ -12,6 +49,83 @@
     <linkfile dest="build/envsetup.sh" src="envsetup.sh" />
     <linkfile dest="build/target" src="target" />
     <linkfile dest="build/tools" src="tools" />
+||||||| BASE   (ba2094c557c24f8d79513f30125ffa74d34540a6 Pin manifest of androidx-compose-beta-release(None))
+  
+  <project path="external/compose-hero-benchmarks/poxedex-compose" name="platform/external/compose-hero-benchmarks/poxedex-compose" clone-depth="1" revision="8777f427be479ccd71e8615fe09335803eb49edb" upstream="androidx-compose-beta-release" />
+  <project path="external/compose-hero-benchmarks/pokedex-views" name="platform/external/compose-hero-benchmarks/pokedex-views" clone-depth="1" revision="5c56d4ccdd3defed538173a0decb670989263ed6" upstream="androidx-compose-beta-release" />
+
+  
+  <project path="external/protobuf" name="platform/external/protobuf" clone-depth="1" revision="7454bfc03a3c0b5d8a6c757efb384d8986fc7caa" upstream="androidx-compose-beta-release" />
+
+  <project path="prebuilts/androidx/chrome-for-testing" name="platform/prebuilts/androidx/chrome-for-testing" clone-depth="1" revision="554ec2c1ece82dcbe358592caf4c86a11ea49e62" upstream="androidx-compose-beta-release" />
+  <project path="prebuilts/androidx/external" name="platform/prebuilts/androidx/external" clone-depth="1" revision="a79f65559eb51e0bc7a66668c37bb78c489eae0b" upstream="androidx-compose-beta-release" />
+  <project path="prebuilts/androidx/internal" name="platform/prebuilts/androidx/internal" clone-depth="1" revision="cb647e184b04c9feb94ec8e89074a1d0cd523995" upstream="androidx-compose-beta-release" />
+  <project path="prebuilts/androidx/javascript-for-kotlin" name="platform/prebuilts/androidx/javascript-for-kotlin" clone-depth="1" revision="a30b87cada4500c7c94bd69f9e322645e90c20af" upstream="androidx-compose-beta-release" />
+  <project path="prebuilts/androidx/exoplayer" name="platform/prebuilts/androidx/exoplayer" clone-depth="1" revision="8759893b15627e09a76140ae550f478c782d3387" upstream="androidx-compose-beta-release" />
+  <project path="prebuilts/androidx/ink" name="platform/prebuilts/androidx/ink" clone-depth="1" revision="bcb222f7bda0b31dae7e88cad7a72dbdc92aab2f" upstream="androidx-compose-beta-release" />
+  <project path="prebuilts/androidx/traceprocessor" name="platform/prebuilts/androidx/traceprocessor" clone-depth="1" revision="333e30ba8ace6e5e197e8bdf25b48ad746fa7f53" upstream="androidx-compose-beta-release" />
+  <project path="prebuilts/androidx/konan" name="platform/prebuilts/androidx/konan" clone-depth="1" revision="eb587d1d09c254234f58d0a2b5c6305aa629def7" upstream="androidx-compose-beta-release" />
+  <project path="prebuilts/androidx/webgpu" name="platform/prebuilts/androidx/webgpu" clone-depth="1" revision="5c8db5158228c5b83bb178c79b128e7e6a4751cf" upstream="androidx-compose-beta-release" />
+  <project path="prebuilts/androidx/xr" name="platform/prebuilts/androidx/xr" clone-depth="1" revision="5fc4666167363edc6d990f9716409bc7904641da" upstream="androidx-compose-beta-release" />
+
+  
+  
+  <project path="tools/metalava" name="platform/tools/metalava" clone-depth="1" revision="ca5a958e67c7a815f7fe8da8d58478fada03abcf" upstream="androidx-compose-beta-release" />
+  
+  <project path="prebuilts/checkstyle" name="platform/prebuilts/checkstyle" clone-depth="1" revision="b2f4997498cb7da5bc6e95f3c04ca7b4baf99552" upstream="androidx-compose-beta-release" />
+  <project path="tools/repohooks" name="platform/tools/repohooks" clone-depth="1" revision="b4f8c0ebf531fb27bbf2a629583ae57c72b3713a" upstream="androidx-compose-beta-release" />
+  <project path="tools/fetch_artifact" name="tools/fetch_artifact" clone-depth="1" revision="6ea3db1c8278b86cc10aba7cea934891117e946e" upstream="androidx-compose-beta-release" />
+  
+  <project path="prebuilts/protobuf" name="platform/prebuilts/protobuf" clone-depth="1" revision="1032661b632ef1325de4c4829008dab8571c346e" upstream="androidx-compose-beta-release" />
+  <project path="prebuilts/build-tools" name="platform/prebuilts/build-tools" clone-depth="1" revision="7764315e58f77583e82168e7b79791395e800442" upstream="androidx-compose-beta-release" />
+
+
+  
+  
+  <project path="tools/external/gradle" name="platform/tools/external/gradle" clone-depth="1" revision="c9ba57cd12f4a56302711ac6236067a7a079715d" upstream="androidx-compose-beta-release" />
+
+  
+  <project path="prebuilts/fullsdk-darwin/platforms" name="platform/prebuilts/fullsdk/platforms" clone-depth="1" revision="14ecea42a08d37a346e7fd3184d0a33b2ef13b43" upstream="androidx-compose-beta-release">
+    <linkfile src="." dest="prebuilts/fullsdk-linux/platforms" />
+=======
+  
+  <project path="external/compose-hero-benchmarks/poxedex-compose" name="platform/external/compose-hero-benchmarks/poxedex-compose" clone-depth="1" revision="b3fd7dbae91d60b976c53827942d33d66bb13442" upstream="androidx-compose-beta-release" />
+  <project path="external/compose-hero-benchmarks/pokedex-views" name="platform/external/compose-hero-benchmarks/pokedex-views" clone-depth="1" revision="111ded06d744f558dc6d1690677137eda525b36b" upstream="androidx-compose-beta-release" />
+
+  
+  <project path="external/protobuf" name="platform/external/protobuf" clone-depth="1" revision="7454bfc03a3c0b5d8a6c757efb384d8986fc7caa" upstream="androidx-compose-beta-release" />
+
+  <project path="prebuilts/androidx/chrome-for-testing" name="platform/prebuilts/androidx/chrome-for-testing" clone-depth="1" revision="554ec2c1ece82dcbe358592caf4c86a11ea49e62" upstream="androidx-compose-beta-release" />
+  <project path="prebuilts/androidx/external" name="platform/prebuilts/androidx/external" clone-depth="1" revision="a4f3064405a99c94544aeaf76ce119e154ca2723" upstream="androidx-compose-beta-release" />
+  <project path="prebuilts/androidx/internal" name="platform/prebuilts/androidx/internal" clone-depth="1" revision="bec80443cd72971a2af972615702416c5bc55563" upstream="androidx-compose-beta-release" />
+  <project path="prebuilts/androidx/javascript-for-kotlin" name="platform/prebuilts/androidx/javascript-for-kotlin" clone-depth="1" revision="b70ba20a1374b89faf329f9737ad8b66ac772450" upstream="androidx-compose-beta-release" />
+  <project path="prebuilts/androidx/exoplayer" name="platform/prebuilts/androidx/exoplayer" clone-depth="1" revision="8759893b15627e09a76140ae550f478c782d3387" upstream="androidx-compose-beta-release" />
+  <project path="prebuilts/androidx/ink" name="platform/prebuilts/androidx/ink" clone-depth="1" revision="dee4e044fabf6ea0fa6b01d546b265a0765e491c" upstream="androidx-compose-beta-release" />
+  <project path="prebuilts/androidx/traceprocessor" name="platform/prebuilts/androidx/traceprocessor" clone-depth="1" revision="90cfdf68dd69ca636683f1527fa82b587c4fb071" upstream="androidx-compose-beta-release" />
+  <project path="prebuilts/androidx/konan" name="platform/prebuilts/androidx/konan" clone-depth="1" revision="ab65ec1f856676ead8fe6596a54e037453c31d1d" upstream="androidx-compose-beta-release" />
+  <project path="prebuilts/androidx/webgpu" name="platform/prebuilts/androidx/webgpu" clone-depth="1" revision="3e58dbc1e5a45e4c6e483e5fd2a675ea1ce191f1" upstream="androidx-compose-beta-release" />
+  <project path="prebuilts/androidx/xr" name="platform/prebuilts/androidx/xr" clone-depth="1" revision="2a05f84494391ebf4fa7aacd93df0f76f8ea4b09" upstream="androidx-compose-beta-release" />
+
+  
+  
+  <project path="tools/metalava" name="platform/tools/metalava" clone-depth="1" revision="bf06fb8dbcb527c6361c7e4aedecbdab0c8a9240" upstream="androidx-compose-beta-release" />
+  
+  <project path="prebuilts/checkstyle" name="platform/prebuilts/checkstyle" clone-depth="1" revision="b2f4997498cb7da5bc6e95f3c04ca7b4baf99552" upstream="androidx-compose-beta-release" />
+  <project path="tools/repohooks" name="platform/tools/repohooks" clone-depth="1" revision="d9302e8427b2ac02cfa8bcec8a60e6b6119ae235" upstream="androidx-compose-beta-release" />
+  <project path="tools/fetch_artifact" name="tools/fetch_artifact" clone-depth="1" revision="6ea3db1c8278b86cc10aba7cea934891117e946e" upstream="androidx-compose-beta-release" />
+  
+  <project path="prebuilts/protobuf" name="platform/prebuilts/protobuf" clone-depth="1" revision="1032661b632ef1325de4c4829008dab8571c346e" upstream="androidx-compose-beta-release" />
+  <project path="prebuilts/build-tools" name="platform/prebuilts/build-tools" clone-depth="1" revision="7764315e58f77583e82168e7b79791395e800442" upstream="androidx-compose-beta-release" />
+
+
+  
+  
+  <project path="tools/external/gradle" name="platform/tools/external/gradle" clone-depth="1" revision="8b83cec23e0a578236b4e0bf0b370426482b67de" upstream="androidx-compose-beta-release" />
+
+  
+  <project path="prebuilts/fullsdk-darwin/platforms" name="platform/prebuilts/fullsdk/platforms" clone-depth="1" revision="372d79ad98df1ea3b569130e83ed6a344e195f8b" upstream="androidx-compose-beta-release">
+    <linkfile src="." dest="prebuilts/fullsdk-linux/platforms" />
+>>>>>>> BRANCH (9ce94fa0e87eccf1a2de48b0b0bebdab5119c875 Pin manifest of sparse-14391111-L02400030037003180(None))
   </project>
   <project groups="pdk,tradefed" name="platform/build/blueprint" path="build/blueprint" revision="e730f4f2b9d1da39ab1ac3b6375acee2d6cf4069" />
   <project groups="pdk,tradefed" name="platform/build/kati" path="build/kati" revision="17da287661100ee95f6f7b16c86afbdd78243dc5" />
@@ -694,4 +808,93 @@
 
   <repo-hooks enabled-list="pre-upload" in-project="platform/tools/repohooks" />
 
+<<<<<<< HEAD   (45b00a451e24f8a01f600eef4317807b67ca882c Merge empty history for sparse-14389521-L96100030036936328)
+||||||| BASE   (ba2094c557c24f8d79513f30125ffa74d34540a6 Pin manifest of androidx-compose-beta-release(None))
+  
+  <project path="prebuilts/fullsdk-linux/build-tools" name="platform/prebuilts/fullsdk-linux/build-tools" clone-depth="1" groups="notdefault,platform-linux" revision="a9e37cacda0239dc214c2dfbb973aceb8809aa07" upstream="androidx-compose-beta-release" />
+  <project path="prebuilts/fullsdk-linux/cmdline-tools" name="platform/prebuilts/fullsdk-linux/cmdline-tools" clone-depth="1" groups="notdefault,platform-linux" revision="066e40b1aba006cf95698c9d34a5c50ff992f5d8" upstream="androidx-compose-beta-release" />
+  <project path="prebuilts/fullsdk-linux/platform-tools" name="platform/prebuilts/fullsdk-linux/platform-tools" clone-depth="1" groups="notdefault,platform-linux" revision="b49bd64875fc1758efd16f263bfebaa2f9e9178b" upstream="androidx-compose-beta-release" />
+  <project path="prebuilts/fullsdk-linux/tools" name="platform/prebuilts/fullsdk-linux/tools" clone-depth="1" groups="notdefault,platform-linux" revision="2d5e66a40bd1e6d43ee458efea6f1dd5d5166a59" upstream="androidx-compose-beta-release" />
+
+
+  
+  
+  <project path="prebuilts/fullsdk-darwin/ndk-bundle" name="toolchain/prebuilts/ndk-darwin/r27" clone-depth="1" groups="notdefault,platform-darwin" revision="ca75344ceaacb4e90888371aa3b640d8f4fbcfa8" upstream="androidx-compose-beta-release" />
+  <project path="prebuilts/fullsdk-darwin/cmake" name="platform/prebuilts/cmake/darwin-x86" groups="notdefault,platform-darwin" clone-depth="1" revision="7aea7e9880110799088cd1de509886871078306f" upstream="androidx-compose-beta-release">
+    <linkfile src="bin/cmake" dest="prebuilts/fullsdk-darwin/native-build-tools/bin/cmake" />
+  </project>
+  <project path="prebuilts/fullsdk-darwin/ninja" name="platform/prebuilts/ninja/darwin-x86" groups="notdefault,platform-darwin" clone-depth="1" revision="12ed7069e8a979d15a8d2b895673384e1ce1b603" upstream="androidx-compose-beta-release">
+    <linkfile src="ninja" dest="prebuilts/fullsdk-darwin/native-build-tools/bin/ninja" />
+  </project>
+  <project path="prebuilts/fullsdk-linux/ndk-bundle" name="toolchain/prebuilts/ndk/r27" clone-depth="1" groups="notdefault,platform-linux" revision="77eba0d553f8f58557f99fa98f327eb5f46e0c8c" upstream="androidx-compose-beta-release" />
+  <project path="prebuilts/fullsdk-linux/cmake" name="platform/prebuilts/cmake/linux-x86" groups="notdefault,platform-linux" clone-depth="1" revision="84dbf5335e83eeef53f66de06cdbcdf55f46e75b" upstream="androidx-compose-beta-release">
+    <linkfile src="bin/cmake" dest="prebuilts/fullsdk-linux/native-build-tools/bin/cmake" />
+  </project>
+  <project path="prebuilts/fullsdk-linux/ninja" name="platform/prebuilts/ninja/linux-x86" groups="notdefault,platform-linux" clone-depth="1" revision="d8f44c6bf71b5ec96ba82c8175474551f4f053c8" upstream="androidx-compose-beta-release">
+    <linkfile src="ninja" dest="prebuilts/fullsdk-linux/native-build-tools/bin/ninja" />
+  </project>
+
+  
+  
+  <project path="prebuilts/jdk/jdk17" name="platform/prebuilts/jdk/jdk17" clone-depth="1" revision="8ab7677e7c780e84794d34c9fdf8725c19d80dbc" upstream="androidx-compose-beta-release" />
+  <project path="prebuilts/jdk/jdk21" name="platform/prebuilts/jdk/jdk21" clone-depth="1" revision="2ca4b259db4fdf97b0b06e2c80ec16e9e6d0fac8" upstream="androidx-compose-beta-release" />
+
+  
+  <project path="golden" name="platform/frameworks/support-golden" clone-depth="1" revision="1435645bf0e14baf239ef9ac443d38c30e8a50c4" upstream="androidx-compose-beta-release" />
+
+  
+
+  
+  <project path="frameworks/support" name="platform/frameworks/support" revision="342b57f9ca7a2d4b8718bc3b5b02e4fff415899f" upstream="androidx-compose-beta-release" />
+  
+
+  <repo-hooks in-project="platform/tools/repohooks" enabled-list="pre-upload" />
+
+  
+  
+  
+=======
+  
+  <project path="prebuilts/fullsdk-linux/build-tools" name="platform/prebuilts/fullsdk-linux/build-tools" clone-depth="1" groups="notdefault,platform-linux" revision="a9e37cacda0239dc214c2dfbb973aceb8809aa07" upstream="androidx-compose-beta-release" />
+  <project path="prebuilts/fullsdk-linux/cmdline-tools" name="platform/prebuilts/fullsdk-linux/cmdline-tools" clone-depth="1" groups="notdefault,platform-linux" revision="066e40b1aba006cf95698c9d34a5c50ff992f5d8" upstream="androidx-compose-beta-release" />
+  <project path="prebuilts/fullsdk-linux/platform-tools" name="platform/prebuilts/fullsdk-linux/platform-tools" clone-depth="1" groups="notdefault,platform-linux" revision="b49bd64875fc1758efd16f263bfebaa2f9e9178b" upstream="androidx-compose-beta-release" />
+  <project path="prebuilts/fullsdk-linux/tools" name="platform/prebuilts/fullsdk-linux/tools" clone-depth="1" groups="notdefault,platform-linux" revision="2d5e66a40bd1e6d43ee458efea6f1dd5d5166a59" upstream="androidx-compose-beta-release" />
+
+
+  
+  
+  <project path="prebuilts/fullsdk-darwin/ndk-bundle" name="toolchain/prebuilts/ndk-darwin/r27" clone-depth="1" groups="notdefault,platform-darwin" revision="ca75344ceaacb4e90888371aa3b640d8f4fbcfa8" upstream="androidx-compose-beta-release" />
+  <project path="prebuilts/fullsdk-darwin/cmake" name="platform/prebuilts/cmake/darwin-x86" groups="notdefault,platform-darwin" clone-depth="1" revision="7aea7e9880110799088cd1de509886871078306f" upstream="androidx-compose-beta-release">
+    <linkfile src="bin/cmake" dest="prebuilts/fullsdk-darwin/native-build-tools/bin/cmake" />
+  </project>
+  <project path="prebuilts/fullsdk-darwin/ninja" name="platform/prebuilts/ninja/darwin-x86" groups="notdefault,platform-darwin" clone-depth="1" revision="12ed7069e8a979d15a8d2b895673384e1ce1b603" upstream="androidx-compose-beta-release">
+    <linkfile src="ninja" dest="prebuilts/fullsdk-darwin/native-build-tools/bin/ninja" />
+  </project>
+  <project path="prebuilts/fullsdk-linux/ndk-bundle" name="toolchain/prebuilts/ndk/r27" clone-depth="1" groups="notdefault,platform-linux" revision="391d4fc332bef66a10980ec926e69c4308ff07d6" upstream="androidx-compose-beta-release" />
+  <project path="prebuilts/fullsdk-linux/cmake" name="platform/prebuilts/cmake/linux-x86" groups="notdefault,platform-linux" clone-depth="1" revision="84dbf5335e83eeef53f66de06cdbcdf55f46e75b" upstream="androidx-compose-beta-release">
+    <linkfile src="bin/cmake" dest="prebuilts/fullsdk-linux/native-build-tools/bin/cmake" />
+  </project>
+  <project path="prebuilts/fullsdk-linux/ninja" name="platform/prebuilts/ninja/linux-x86" groups="notdefault,platform-linux" clone-depth="1" revision="d8f44c6bf71b5ec96ba82c8175474551f4f053c8" upstream="androidx-compose-beta-release">
+    <linkfile src="ninja" dest="prebuilts/fullsdk-linux/native-build-tools/bin/ninja" />
+  </project>
+
+  
+  
+  <project path="prebuilts/jdk/jdk21" name="platform/prebuilts/jdk/jdk21" clone-depth="1" revision="2ca4b259db4fdf97b0b06e2c80ec16e9e6d0fac8" upstream="androidx-compose-beta-release" />
+
+  
+  <project path="golden" name="platform/frameworks/support-golden" clone-depth="1" revision="44187927285fdac9c60178bd1f10c3014da386aa" upstream="androidx-compose-beta-release" />
+
+  
+
+  
+  <project path="frameworks/support" name="platform/frameworks/support" revision="f5c194518011fea653a2b569d3323be9ea80aac4" upstream="androidx-compose-beta-release" />
+  
+
+  <repo-hooks in-project="platform/tools/repohooks" enabled-list="pre-upload" />
+
+  
+  
+  
+>>>>>>> BRANCH (9ce94fa0e87eccf1a2de48b0b0bebdab5119c875 Pin manifest of sparse-14391111-L02400030037003180(None))
 </manifest>
