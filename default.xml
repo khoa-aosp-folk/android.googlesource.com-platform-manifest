@@ -54,6 +54,7 @@
   <project path="packages/apps/Car/Messenger" name="platform/packages/apps/Car/Messenger" groups="pdk-fs" revision="mirror-car-apps-aosp-release"/>
   <project path="packages/apps/Car/Radio" name="platform/packages/apps/Car/Radio" groups="pdk-fs" revision="mirror-car-apps-aosp-release" />
   <project path="packages/apps/Car/DriverUI" name="platform/packages/apps/Car/DriverUI" groups="pdk-fs" revision="mirror-car-apps-aosp-release" />
+  <project path="packages/apps/Car/SensitiveAppLock" name="platform/packages/apps/Car/SensitiveAppLock" groups="pdk-fs" revision="mirror-car-apps-aosp-release" />
   <project path="packages/apps/Car/Templates" name="platform/packages/apps/Car/Templates" groups="pdk-fs" />
   <project path="packages/apps/Car/libs" name="platform/packages/apps/Car/libs" groups="pdk-fs" revision="mirror-car-apps-aosp-release" />
   <project path="packages/apps/Car/tests" name="platform/packages/apps/Car/tests" groups="pdk-fs" revision="mirror-car-apps-aosp-release" />
