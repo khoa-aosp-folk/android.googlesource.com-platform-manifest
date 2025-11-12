@@ -87,10 +87,30 @@
     <linkfile src="ninja" dest="prebuilts/fullsdk-linux/native-build-tools/bin/ninja" />
   </project>
 
+<<<<<<< HEAD   (e29646aef1b58f06ceeb1c0e1ec52244038659ca Pin manifest of androidx-xr-projected-pre-release(None))
   
   
   <project path="prebuilts/jdk/jdk17" name="platform/prebuilts/jdk/jdk17" clone-depth="1" revision="33f6d84fe86961209f18af6d356590d281913fb8" upstream="androidx-xr-projected-pre-release" />
   <project path="prebuilts/jdk/jdk21" name="platform/prebuilts/jdk/jdk21" clone-depth="1" revision="0d5dc22d255ae6a33738281b814238045ec7a723" upstream="androidx-xr-projected-pre-release" />
+||||||| BASE   (62d757ab52bff2a52bbea13f21baa0aabbc80e58 Add webgpu prebuilt repository to androidx-main manifest)
+  <!-- JDK dependencies -->
+  <!-- Config: shallow -->
+  <project
+    path="prebuilts/jdk/jdk17"
+    name="platform/prebuilts/jdk/jdk17"
+    clone-depth="1" />
+  <project
+    path="prebuilts/jdk/jdk21"
+    name="platform/prebuilts/jdk/jdk21"
+    clone-depth="1" />
+=======
+  <!-- JDK dependencies -->
+  <!-- Config: shallow -->
+  <project
+    path="prebuilts/jdk/jdk21"
+    name="platform/prebuilts/jdk/jdk21"
+    clone-depth="1" />
+>>>>>>> BRANCH (557795e9fc329bb4b3051a1ca7f1345133830e41 Remove JDK 17 that is no longer used.)
 
   
   <project path="golden" name="platform/frameworks/support-golden" clone-depth="1" revision="9a8a2bd328d74d85f5e6b6d9f1d2ebbd22a69132" upstream="androidx-xr-projected-pre-release" />
