@@ -1,0 +1,82 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "ecd1989e_fda54548",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1967116
+      },
+      "writtenOn": "2025-11-12T18:50:14Z",
+      "side": 1,
+      "message": "Please run presubmit, it will fail until Marija pushes the car-apps-release sources to ub-automotive-master, since the Maven issues arent merged here.",
+      "revId": "94e4dd54567d25a9160dc78d40944673bec0988b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "c992fcee_e65e442d",
+        "filename": "default.xml",
+        "patchSetId": 1
+      },
+      "lineNbr": 57,
+      "author": {
+        "id": 1967116
+      },
+      "writtenOn": "2025-11-12T18:50:14Z",
+      "side": 1,
+      "message": "Nit: ideally its in alpha order, but I guess DriverUI was put in wrong spot.",
+      "range": {
+        "startLine": 57,
+        "startChar": 35,
+        "endLine": 57,
+        "endChar": 43
+      },
+      "fixSuggestions": [
+        {
+          "fixId": "6563c773_92e2c879",
+          "description": "prompt_to_edit API",
+          "replacements": [
+            {
+              "path": "default.xml",
+              "range": {
+                "startLine": 51,
+                "startChar": 0,
+                "endLine": 51,
+                "endChar": 0
+              },
+              "replacement": "  \u003cproject path\u003d\"packages/apps/Car/Dashcam\" name\u003d\"platform/packages/apps/Car/Dashcam\" groups\u003d\"pdk-fs\" revision\u003d\"mirror-car-apps-aosp-release\" /\u003e\n"
+            },
+            {
+              "path": "default.xml",
+              "range": {
+                "startLine": 52,
+                "startChar": 0,
+                "endLine": 53,
+                "endChar": 0
+              },
+              "replacement": "  \u003cproject path\u003d\"packages/apps/Car/DriverUI\" name\u003d\"platform/packages/apps/Car/DriverUI\" groups\u003d\"pdk-fs\" revision\u003d\"mirror-car-apps-aosp-release\" /\u003e\n"
+            },
+            {
+              "path": "default.xml",
+              "range": {
+                "startLine": 56,
+                "startChar": 0,
+                "endLine": 57,
+                "endChar": 0
+              },
+              "replacement": ""
+            }
+          ]
+        }
+      ],
+      "revId": "94e4dd54567d25a9160dc78d40944673bec0988b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
