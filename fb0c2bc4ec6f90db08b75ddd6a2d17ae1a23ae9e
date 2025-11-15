@@ -152,6 +152,23 @@
       "message": "271834",
       "revId": "fb0c2bc4ec6f90db08b75ddd6a2d17ae1a23ae9e",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "67683b64_ae9731e8",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 4300892
+      },
+      "writtenOn": "2025-11-15T03:01:31Z",
+      "side": 1,
+      "message": "https://android.googlesource.com/platform/manifest",
+      "revId": "fb0c2bc4ec6f90db08b75ddd6a2d17ae1a23ae9e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
