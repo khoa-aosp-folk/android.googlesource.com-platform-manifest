@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "cb55cc96_f18c9861",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 4493417
+      },
+      "writtenOn": "2025-11-22T13:59:59Z",
+      "side": 1,
+      "message": "My Samsung galaxy a16 4g software update ui8 and android 16 is not updated up to know",
+      "revId": "82d46ead2993a78d0b1c7efa3f0f092306d94be8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
