@@ -135,6 +135,23 @@
       "message": "3849456: Update default revision to android16-qpr1-release | https://android-review.googlesource.com/c/platform/manifest/+/3849456",
       "revId": "c6f9c6e33023a58c98285685803ce4e2340d3f28",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "85027136_7df7ba3b",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 3553531
+      },
+      "writtenOn": "2025-11-23T17:19:30Z",
+      "side": 1,
+      "message": "d8e8042d38e53b682f916676aaea1ae07a168070",
+      "revId": "c6f9c6e33023a58c98285685803ce4e2340d3f28",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ],
   "submitRequirementResults": [
