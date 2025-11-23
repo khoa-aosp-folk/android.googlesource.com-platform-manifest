@@ -152,6 +152,23 @@
       "message": "d8e8042d38e53b682f916676aaea1ae07a168070",
       "revId": "c6f9c6e33023a58c98285685803ce4e2340d3f28",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "fb19f3f1_74e0e7ec",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 4477236
+      },
+      "writtenOn": "2025-11-23T23:22:02Z",
+      "side": 1,
+      "message": ".",
+      "revId": "c6f9c6e33023a58c98285685803ce4e2340d3f28",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ],
   "submitRequirementResults": [
