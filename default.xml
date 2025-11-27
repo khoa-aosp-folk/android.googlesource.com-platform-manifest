@@ -1,9 +1,46 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <manifest>
+<<<<<<< HEAD   (699fd8167569a7f03bd00d5a090ad698738cd3e6 Merge empty history for sparse-14441225-L36500030043815241)
+||||||| BASE   (0ad2f473567b33fbc0d9b776a307c37b064150ef Pin manifest of androidx-webkit-release(None))
+  <remote name="aosp" fetch=".." review="https://android-review.googlesource.com/" />
+  <default revision="androidx-webkit-release" remote="aosp" />
+  <project path="build/make" name="platform/build" revision="4c53b283787c4771414acf809c5a60bdb485a901" upstream="androidx-webkit-release" />
+=======
+  <remote name="aosp" fetch=".." review="https://android-review.googlesource.com/" />
+  <default revision="sparse-14439256-L01000030044583861" remote="aosp" />
+  <project path="build/make" name="platform/build" revision="a895fe015c8583170384fd4c85eb04c88b017934" upstream="androidx-webkit-release" />
+>>>>>>> BRANCH (28c634b5d33b5bf9f6cc86e957f194ce53d316aa Pin manifest of sparse-14439256-L01000030044583861(None))
 
+<<<<<<< HEAD   (699fd8167569a7f03bd00d5a090ad698738cd3e6 Merge empty history for sparse-14441225-L36500030043815241)
   <remote fetch=".." name="aosp" review="https://android-review.googlesource.com/" />
   <default remote="aosp" revision="sparse-4986261-L13200000208673522" sync-j="4" />
+||||||| BASE   (0ad2f473567b33fbc0d9b776a307c37b064150ef Pin manifest of androidx-webkit-release(None))
+  
+  
+  <project path="external/dexter" name="platform/tools/dexter" clone-depth="1" revision="84aed547af8a3e32a363e9ffd53b7bd30d37122c" upstream="androidx-webkit-release" />
+  <project path="external/noto-fonts" name="platform/external/noto-fonts" clone-depth="1" revision="a78d7e6e6ba38b0282257d3de8129a7c69dbc8fc" upstream="androidx-webkit-release" />
+  <project path="external/webview_support_interfaces" name="platform/external/webview_support_interfaces" clone-depth="1" revision="5a5644fcfeff43c3bd7f5595374ee82ab261f921" upstream="androidx-webkit-release" />
+  <project path="external/icing" name="platform/external/icing" clone-depth="1" revision="a33e7f41b05656c9ad73b512d6986ca591d6edc5" upstream="androidx-webkit-release" />
+  <project path="external/icu" name="platform/external/icu" clone-depth="1" revision="e62bf69f8b85d606a7dcaa51c8ad1053962b1028" upstream="androidx-webkit-release" />
+  <project path="external/sqlite" name="platform/external/sqlite" clone-depth="1" revision="d29b555c3a5caa3b17d109ee33907f93e1d6a5d9" upstream="androidx-webkit-release" />
+  <project path="external/abseil-cpp" name="platform/external/abseil-cpp" clone-depth="1" revision="5f5e9d2230372312ed4e61ce7a380cfa376a5804" upstream="androidx-webkit-release" />
+  <project path="external/ink-stroke-modeler" name="platform/external/ink-stroke-modeler" clone-depth="1" revision="0a04f65cb4df5f24fa2aed1e6afea5c7abee1596" upstream="androidx-webkit-release" />
+  <project path="external/libyuv" name="platform/external/libyuv" clone-depth="1" revision="ed34f864db69328f2aa3472e2b38548515485168" upstream="androidx-webkit-release" />
+=======
+  
+  
+  <project path="external/dexter" name="platform/tools/dexter" clone-depth="1" revision="84aed547af8a3e32a363e9ffd53b7bd30d37122c" upstream="androidx-webkit-release" />
+  <project path="external/noto-fonts" name="platform/external/noto-fonts" clone-depth="1" revision="39c784a3d01772da7940ac535b237ad16a3c8516" upstream="androidx-webkit-release" />
+  <project path="external/webview_support_interfaces" name="platform/external/webview_support_interfaces" clone-depth="1" revision="d02ccc1159563eaeeb5bd9812eb7fd2d64ebe39c" upstream="androidx-webkit-release" />
+  <project path="external/icing" name="platform/external/icing" clone-depth="1" revision="86a5933f7b2b23345654928f1ed64fbee8687fc9" upstream="androidx-webkit-release" />
+  <project path="external/icu" name="platform/external/icu" clone-depth="1" revision="e62bf69f8b85d606a7dcaa51c8ad1053962b1028" upstream="androidx-webkit-release" />
+  <project path="external/sqlite" name="platform/external/sqlite" clone-depth="1" revision="618cb3c71d369dd374acbcc3f30bc8babe4949dc" upstream="androidx-webkit-release" />
+  <project path="external/abseil-cpp" name="platform/external/abseil-cpp" clone-depth="1" revision="f84ee7088c943bc981711d945a6e08c51f69da28" upstream="androidx-webkit-release" />
+  <project path="external/ink-stroke-modeler" name="platform/external/ink-stroke-modeler" clone-depth="1" revision="0a04f65cb4df5f24fa2aed1e6afea5c7abee1596" upstream="androidx-webkit-release" />
+  <project path="external/libyuv" name="platform/external/libyuv" clone-depth="1" revision="1e887983b6ce619a6a30f7f5481668d8b421d644" upstream="androidx-webkit-release" />
+>>>>>>> BRANCH (28c634b5d33b5bf9f6cc86e957f194ce53d316aa Pin manifest of sparse-14439256-L01000030044583861(None))
 
+<<<<<<< HEAD   (699fd8167569a7f03bd00d5a090ad698738cd3e6 Merge empty history for sparse-14441225-L36500030043815241)
   <project groups="pdk" name="platform/build" path="build/make" revision="c4513fd7c04d096845355c728533de8273301e48">
     <copyfile dest="Makefile" src="core/root.mk" />
     <linkfile dest="build/CleanSpec.mk" src="CleanSpec.mk" />
@@ -12,6 +49,82 @@
     <linkfile dest="build/envsetup.sh" src="envsetup.sh" />
     <linkfile dest="build/target" src="target" />
     <linkfile dest="build/tools" src="tools" />
+||||||| BASE   (0ad2f473567b33fbc0d9b776a307c37b064150ef Pin manifest of androidx-webkit-release(None))
+  
+  <project path="external/compose-hero-benchmarks/poxedex-compose" name="platform/external/compose-hero-benchmarks/poxedex-compose" clone-depth="1" revision="37ab9ffaf9ba74c89ef9b493a4a6de19c02ac1bf" upstream="androidx-webkit-release" />
+  <project path="external/compose-hero-benchmarks/pokedex-views" name="platform/external/compose-hero-benchmarks/pokedex-views" clone-depth="1" revision="dc749b98c8f0395f27e956e425249b271b8af4fd" upstream="androidx-webkit-release" />
+
+  
+  <project path="external/protobuf" name="platform/external/protobuf" clone-depth="1" revision="1ba0462ec11cf3478396524c8283930c845e5a11" upstream="androidx-webkit-release" />
+
+  <project path="prebuilts/androidx/chrome-for-testing" name="platform/prebuilts/androidx/chrome-for-testing" clone-depth="1" revision="554ec2c1ece82dcbe358592caf4c86a11ea49e62" upstream="androidx-webkit-release" />
+  <project path="prebuilts/androidx/external" name="platform/prebuilts/androidx/external" clone-depth="1" revision="e2f369ee780e14bb2afb68fbdf4a14f7d212ad92" upstream="androidx-webkit-release" />
+  <project path="prebuilts/androidx/internal" name="platform/prebuilts/androidx/internal" clone-depth="1" revision="2dd69d1cb1598ac71a552ae640de53d590f98420" upstream="androidx-webkit-release" />
+  <project path="prebuilts/androidx/javascript-for-kotlin" name="platform/prebuilts/androidx/javascript-for-kotlin" clone-depth="1" revision="abafc6e0c0551253e356e580e41f4994c62e6bbe" upstream="androidx-webkit-release" />
+  <project path="prebuilts/androidx/exoplayer" name="platform/prebuilts/androidx/exoplayer" clone-depth="1" revision="986f4dfaf967aa21309e0ec483682a95f96c60e7" upstream="androidx-webkit-release" />
+  <project path="prebuilts/androidx/ink" name="platform/prebuilts/androidx/ink" clone-depth="1" revision="d0e5559d572c8f1d5597bbb3ca0bf3780a28bdf7" upstream="androidx-webkit-release" />
+  <project path="prebuilts/androidx/traceprocessor" name="platform/prebuilts/androidx/traceprocessor" clone-depth="1" revision="905a535fac53024d72df679f49fb7623b72b9462" upstream="androidx-webkit-release" />
+  <project path="prebuilts/androidx/konan" name="platform/prebuilts/androidx/konan" clone-depth="1" revision="4785ee89d243d80c73f5dff60a552fd64fe5fb93" upstream="androidx-webkit-release" />
+  <project path="prebuilts/androidx/xr" name="platform/prebuilts/androidx/xr" clone-depth="1" revision="3fae5ed4f8d3c3e3c1329aca45aa5d7d8183e4cc" upstream="androidx-webkit-release" />
+
+  
+  
+  <project path="tools/metalava" name="platform/tools/metalava" clone-depth="1" revision="1c31a0171b10e5a416a4b327265069eee2a07721" upstream="androidx-webkit-release" />
+  
+  <project path="prebuilts/checkstyle" name="platform/prebuilts/checkstyle" clone-depth="1" revision="283b9a0e4ccf376dd662395ac3546756224ae8e2" upstream="androidx-webkit-release" />
+  <project path="tools/repohooks" name="platform/tools/repohooks" clone-depth="1" revision="b51e3050028fc096536341efcf7e8dcc2e6763d6" upstream="androidx-webkit-release" />
+  <project path="tools/fetch_artifact" name="tools/fetch_artifact" clone-depth="1" revision="bc01a434a597da27518ffecbdc01b84853244966" upstream="androidx-webkit-release" />
+  
+  <project path="prebuilts/protobuf" name="platform/prebuilts/protobuf" clone-depth="1" revision="401658ea1691b8e80604be22b85fab6cdcb4246d" upstream="androidx-webkit-release" />
+  <project path="prebuilts/build-tools" name="platform/prebuilts/build-tools" clone-depth="1" revision="1d9a368d541adf4235386c431aa7bd167321611f" upstream="androidx-webkit-release" />
+
+
+  
+  
+  <project path="tools/external/gradle" name="platform/tools/external/gradle" clone-depth="1" revision="ea339cbe42f4bfb736242754b99a5cc6c4a07ed7" upstream="androidx-webkit-release" />
+
+  
+  <project path="prebuilts/fullsdk-darwin/platforms" name="platform/prebuilts/fullsdk/platforms" clone-depth="1" revision="ecaee394d22bbaf0c25050494dc2bc3310f83507" upstream="androidx-webkit-release">
+    <linkfile src="." dest="prebuilts/fullsdk-linux/platforms" />
+=======
+  
+  <project path="external/compose-hero-benchmarks/poxedex-compose" name="platform/external/compose-hero-benchmarks/poxedex-compose" clone-depth="1" revision="e34b0f415441807981b61c474d21a53825f5d36d" upstream="androidx-webkit-release" />
+  <project path="external/compose-hero-benchmarks/pokedex-views" name="platform/external/compose-hero-benchmarks/pokedex-views" clone-depth="1" revision="6ba7947e6618747d9287b14b87308459d22ddb73" upstream="androidx-webkit-release" />
+
+  
+  <project path="external/protobuf" name="platform/external/protobuf" clone-depth="1" revision="1ba0462ec11cf3478396524c8283930c845e5a11" upstream="androidx-webkit-release" />
+
+  <project path="prebuilts/androidx/chrome-for-testing" name="platform/prebuilts/androidx/chrome-for-testing" clone-depth="1" revision="554ec2c1ece82dcbe358592caf4c86a11ea49e62" upstream="androidx-webkit-release" />
+  <project path="prebuilts/androidx/external" name="platform/prebuilts/androidx/external" clone-depth="1" revision="c873abbd915c7eed20f398260e7011cc31166208" upstream="androidx-webkit-release" />
+  <project path="prebuilts/androidx/internal" name="platform/prebuilts/androidx/internal" clone-depth="1" revision="e594d8a6743da53a2d6038d20a3226ef25db55e1" upstream="androidx-webkit-release" />
+  <project path="prebuilts/androidx/javascript-for-kotlin" name="platform/prebuilts/androidx/javascript-for-kotlin" clone-depth="1" revision="91f76c2618ee56acf59a6d7d2f42fa218295b21d" upstream="androidx-webkit-release" />
+  <project path="prebuilts/androidx/exoplayer" name="platform/prebuilts/androidx/exoplayer" clone-depth="1" revision="986f4dfaf967aa21309e0ec483682a95f96c60e7" upstream="androidx-webkit-release" />
+  <project path="prebuilts/androidx/ink" name="platform/prebuilts/androidx/ink" clone-depth="1" revision="f815abeeaae174ead2e20095198a7e3986208deb" upstream="androidx-webkit-release" />
+  <project path="prebuilts/androidx/traceprocessor" name="platform/prebuilts/androidx/traceprocessor" clone-depth="1" revision="46869ca70cd21ec4f267b59adeb81cd9b6cb0d42" upstream="androidx-webkit-release" />
+  <project path="prebuilts/androidx/konan" name="platform/prebuilts/androidx/konan" clone-depth="1" revision="a935a846df451d3ed518299b15212bf1031d4407" upstream="androidx-webkit-release" />
+  <project path="prebuilts/androidx/webgpu" name="platform/prebuilts/androidx/webgpu" clone-depth="1" revision="f88470eb4a308c9cc196818fb18bae2453e7b478" upstream="androidx-webkit-release" />
+  <project path="prebuilts/androidx/xr" name="platform/prebuilts/androidx/xr" clone-depth="1" revision="736c11bc55ddeb0847f435295035644fca40b33e" upstream="androidx-webkit-release" />
+
+  
+  
+  <project path="tools/metalava" name="platform/tools/metalava" clone-depth="1" revision="bbd410213336de838a5b68c7d27f69b809cecbbe" upstream="androidx-webkit-release" />
+  
+  <project path="prebuilts/checkstyle" name="platform/prebuilts/checkstyle" clone-depth="1" revision="283b9a0e4ccf376dd662395ac3546756224ae8e2" upstream="androidx-webkit-release" />
+  <project path="tools/repohooks" name="platform/tools/repohooks" clone-depth="1" revision="8907ee2ac8a93bf859a24f87acb0bfab6d23bddc" upstream="androidx-webkit-release" />
+  <project path="tools/fetch_artifact" name="tools/fetch_artifact" clone-depth="1" revision="bc01a434a597da27518ffecbdc01b84853244966" upstream="androidx-webkit-release" />
+  
+  <project path="prebuilts/protobuf" name="platform/prebuilts/protobuf" clone-depth="1" revision="401658ea1691b8e80604be22b85fab6cdcb4246d" upstream="androidx-webkit-release" />
+  <project path="prebuilts/build-tools" name="platform/prebuilts/build-tools" clone-depth="1" revision="1d9a368d541adf4235386c431aa7bd167321611f" upstream="androidx-webkit-release" />
+
+
+  
+  
+  <project path="tools/external/gradle" name="platform/tools/external/gradle" clone-depth="1" revision="baaf8964edf4187280acc936264f0661c84dc8e6" upstream="androidx-webkit-release" />
+
+  
+  <project path="prebuilts/fullsdk-darwin/platforms" name="platform/prebuilts/fullsdk/platforms" clone-depth="1" revision="6d6b39396375e57fbdd21035ed36fcdb7e570977" upstream="androidx-webkit-release">
+    <linkfile src="." dest="prebuilts/fullsdk-linux/platforms" />
+>>>>>>> BRANCH (28c634b5d33b5bf9f6cc86e957f194ce53d316aa Pin manifest of sparse-14439256-L01000030044583861(None))
   </project>
   <project groups="pdk,tradefed" name="platform/build/blueprint" path="build/blueprint" revision="e730f4f2b9d1da39ab1ac3b6375acee2d6cf4069" />
   <project groups="pdk,tradefed" name="platform/build/kati" path="build/kati" revision="17da287661100ee95f6f7b16c86afbdd78243dc5" />
@@ -692,6 +805,109 @@
   <project groups="pdk,tradefed" name="platform/tools/tradefederation" path="tools/tradefederation/core" revision="29b565f92e3fdafa2851d6682e0353a0cae08856" />
   <project groups="pdk,tradefed" name="platform/tools/tradefederation/contrib" path="tools/tradefederation/contrib" revision="d5cb37813e7e126241766f004d93765b6473af2a" />
 
+<<<<<<< HEAD   (699fd8167569a7f03bd00d5a090ad698738cd3e6 Merge empty history for sparse-14441225-L36500030043815241)
   <repo-hooks enabled-list="pre-upload" in-project="platform/tools/repohooks" />
+||||||| BASE   (0ad2f473567b33fbc0d9b776a307c37b064150ef Pin manifest of androidx-webkit-release(None))
+  
+  <project path="prebuilts/fullsdk-darwin/build-tools" name="platform/prebuilts/fullsdk-darwin/build-tools" clone-depth="1" groups="notdefault,platform-darwin" revision="0c0744bc6ce435e0458b1d198c3bb10307849344" upstream="androidx-webkit-release" />
+  <project path="prebuilts/fullsdk-darwin/cmdline-tools" name="platform/prebuilts/fullsdk-darwin/cmdline-tools" clone-depth="1" groups="notdefault,platform-darwin" revision="259b6a33db4ae6e34ce4121c79b48b222f9815ff" upstream="androidx-webkit-release" />
+  <project path="prebuilts/fullsdk-darwin/platform-tools" name="platform/prebuilts/fullsdk-darwin/platform-tools" clone-depth="1" groups="notdefault,platform-darwin" revision="7bd9bd5a97b63561bdc53b735758bf8b315c69c9" upstream="androidx-webkit-release" />
+  <project path="prebuilts/fullsdk-darwin/tools" name="platform/prebuilts/fullsdk-darwin/tools" clone-depth="1" groups="notdefault,platform-darwin" revision="204b8813ffedef10214a4afe04c843f1ee9e4fe7" upstream="androidx-webkit-release" />
+=======
+  
+  <project path="prebuilts/fullsdk-darwin/build-tools" name="platform/prebuilts/fullsdk-darwin/build-tools" clone-depth="1" groups="notdefault,platform-darwin" revision="99510af848118423b71bee837805b9a0fc0d3f85" upstream="androidx-webkit-release" />
+  <project path="prebuilts/fullsdk-darwin/cmdline-tools" name="platform/prebuilts/fullsdk-darwin/cmdline-tools" clone-depth="1" groups="notdefault,platform-darwin" revision="259b6a33db4ae6e34ce4121c79b48b222f9815ff" upstream="androidx-webkit-release" />
+  <project path="prebuilts/fullsdk-darwin/platform-tools" name="platform/prebuilts/fullsdk-darwin/platform-tools" clone-depth="1" groups="notdefault,platform-darwin" revision="7099b2ea3211eb4fb32d62b7ec1b9971751ca930" upstream="androidx-webkit-release" />
+  <project path="prebuilts/fullsdk-darwin/tools" name="platform/prebuilts/fullsdk-darwin/tools" clone-depth="1" groups="notdefault,platform-darwin" revision="204b8813ffedef10214a4afe04c843f1ee9e4fe7" upstream="androidx-webkit-release" />
+>>>>>>> BRANCH (28c634b5d33b5bf9f6cc86e957f194ce53d316aa Pin manifest of sparse-14439256-L01000030044583861(None))
 
+<<<<<<< HEAD   (699fd8167569a7f03bd00d5a090ad698738cd3e6 Merge empty history for sparse-14441225-L36500030043815241)
+||||||| BASE   (0ad2f473567b33fbc0d9b776a307c37b064150ef Pin manifest of androidx-webkit-release(None))
+  
+  <project path="prebuilts/fullsdk-linux/build-tools" name="platform/prebuilts/fullsdk-linux/build-tools" clone-depth="1" groups="notdefault,platform-linux" revision="50a189d8121cf02f3a89ecad26ba27f17ddf38c4" upstream="androidx-webkit-release" />
+  <project path="prebuilts/fullsdk-linux/cmdline-tools" name="platform/prebuilts/fullsdk-linux/cmdline-tools" clone-depth="1" groups="notdefault,platform-linux" revision="066e40b1aba006cf95698c9d34a5c50ff992f5d8" upstream="androidx-webkit-release" />
+  <project path="prebuilts/fullsdk-linux/platform-tools" name="platform/prebuilts/fullsdk-linux/platform-tools" clone-depth="1" groups="notdefault,platform-linux" revision="668d351834b9a26f5a1d54376c0ca828830b9890" upstream="androidx-webkit-release" />
+  <project path="prebuilts/fullsdk-linux/tools" name="platform/prebuilts/fullsdk-linux/tools" clone-depth="1" groups="notdefault,platform-linux" revision="2d5e66a40bd1e6d43ee458efea6f1dd5d5166a59" upstream="androidx-webkit-release" />
+
+
+  
+  
+  <project path="prebuilts/fullsdk-darwin/ndk-bundle" name="toolchain/prebuilts/ndk-darwin/r27" clone-depth="1" groups="notdefault,platform-darwin" revision="ca75344ceaacb4e90888371aa3b640d8f4fbcfa8" upstream="androidx-webkit-release" />
+  <project path="prebuilts/fullsdk-darwin/cmake" name="platform/prebuilts/cmake/darwin-x86" groups="notdefault,platform-darwin" clone-depth="1" revision="765c40d7ee612bed3f8658a803b0a2ef40394628" upstream="androidx-webkit-release">
+    <linkfile src="bin/cmake" dest="prebuilts/fullsdk-darwin/native-build-tools/bin/cmake" />
+  </project>
+  <project path="prebuilts/fullsdk-darwin/ninja" name="platform/prebuilts/ninja/darwin-x86" groups="notdefault,platform-darwin" clone-depth="1" revision="e7faa1f16d05519ae65d409c67d3fefa3c8f5e3f" upstream="androidx-webkit-release">
+    <linkfile src="ninja" dest="prebuilts/fullsdk-darwin/native-build-tools/bin/ninja" />
+  </project>
+  <project path="prebuilts/fullsdk-linux/ndk-bundle" name="toolchain/prebuilts/ndk/r27" clone-depth="1" groups="notdefault,platform-linux" revision="77eba0d553f8f58557f99fa98f327eb5f46e0c8c" upstream="androidx-webkit-release" />
+  <project path="prebuilts/fullsdk-linux/cmake" name="platform/prebuilts/cmake/linux-x86" groups="notdefault,platform-linux" clone-depth="1" revision="e8db442ddc2f8f73b6a8d1062db726cf1e8647ad" upstream="androidx-webkit-release">
+    <linkfile src="bin/cmake" dest="prebuilts/fullsdk-linux/native-build-tools/bin/cmake" />
+  </project>
+  <project path="prebuilts/fullsdk-linux/ninja" name="platform/prebuilts/ninja/linux-x86" groups="notdefault,platform-linux" clone-depth="1" revision="ed1ec79f0290b434142046dbef576c08c6d5010c" upstream="androidx-webkit-release">
+    <linkfile src="ninja" dest="prebuilts/fullsdk-linux/native-build-tools/bin/ninja" />
+  </project>
+  
+  
+  
+  <project path="prebuilts/jdk/jdk17" name="platform/prebuilts/jdk/jdk17" clone-depth="1" revision="aaf717c67c08245890bc4e2c98df8e9c91d7b669" upstream="androidx-webkit-release" />
+  <project path="prebuilts/jdk/jdk21" name="platform/prebuilts/jdk/jdk21" clone-depth="1" revision="175b87e06c6b7d46dcce7ae3525476af4f7cb592" upstream="androidx-webkit-release" />
+  
+  
+  <project path="golden" name="platform/frameworks/support-golden" clone-depth="1" revision="47fab942c96d7cff0d501f1791941f6f06f9a9d6" upstream="androidx-webkit-release" />
+
+  
+
+  
+  <project path="frameworks/support" name="platform/frameworks/support" revision="dca78d01925c289445e3fc462a376b774107cbbc" upstream="androidx-webkit-release" />
+  
+
+  <repo-hooks in-project="platform/tools/repohooks" enabled-list="pre-upload" />
+
+  
+  
+  
+=======
+  
+  <project path="prebuilts/fullsdk-linux/build-tools" name="platform/prebuilts/fullsdk-linux/build-tools" clone-depth="1" groups="notdefault,platform-linux" revision="8803d5afc75d3d7e3c361968c05719d7f1be2b55" upstream="androidx-webkit-release" />
+  <project path="prebuilts/fullsdk-linux/cmdline-tools" name="platform/prebuilts/fullsdk-linux/cmdline-tools" clone-depth="1" groups="notdefault,platform-linux" revision="066e40b1aba006cf95698c9d34a5c50ff992f5d8" upstream="androidx-webkit-release" />
+  <project path="prebuilts/fullsdk-linux/platform-tools" name="platform/prebuilts/fullsdk-linux/platform-tools" clone-depth="1" groups="notdefault,platform-linux" revision="152251a39831031650e5867b2838a3fa79ed8653" upstream="androidx-webkit-release" />
+  <project path="prebuilts/fullsdk-linux/tools" name="platform/prebuilts/fullsdk-linux/tools" clone-depth="1" groups="notdefault,platform-linux" revision="2d5e66a40bd1e6d43ee458efea6f1dd5d5166a59" upstream="androidx-webkit-release" />
+
+
+  
+  
+  <project path="prebuilts/fullsdk-darwin/ndk-bundle" name="toolchain/prebuilts/ndk-darwin/r27" clone-depth="1" groups="notdefault,platform-darwin" revision="ca75344ceaacb4e90888371aa3b640d8f4fbcfa8" upstream="androidx-webkit-release" />
+  <project path="prebuilts/fullsdk-darwin/cmake" name="platform/prebuilts/cmake/darwin-x86" groups="notdefault,platform-darwin" clone-depth="1" revision="765c40d7ee612bed3f8658a803b0a2ef40394628" upstream="androidx-webkit-release">
+    <linkfile src="bin/cmake" dest="prebuilts/fullsdk-darwin/native-build-tools/bin/cmake" />
+  </project>
+  <project path="prebuilts/fullsdk-darwin/ninja" name="platform/prebuilts/ninja/darwin-x86" groups="notdefault,platform-darwin" clone-depth="1" revision="e7faa1f16d05519ae65d409c67d3fefa3c8f5e3f" upstream="androidx-webkit-release">
+    <linkfile src="ninja" dest="prebuilts/fullsdk-darwin/native-build-tools/bin/ninja" />
+  </project>
+  <project path="prebuilts/fullsdk-linux/ndk-bundle" name="toolchain/prebuilts/ndk/r27" clone-depth="1" groups="notdefault,platform-linux" revision="f05b4565b447b75209688c75af7274e4719e6ff0" upstream="androidx-webkit-release" />
+  <project path="prebuilts/fullsdk-linux/cmake" name="platform/prebuilts/cmake/linux-x86" groups="notdefault,platform-linux" clone-depth="1" revision="e8db442ddc2f8f73b6a8d1062db726cf1e8647ad" upstream="androidx-webkit-release">
+    <linkfile src="bin/cmake" dest="prebuilts/fullsdk-linux/native-build-tools/bin/cmake" />
+  </project>
+  <project path="prebuilts/fullsdk-linux/ninja" name="platform/prebuilts/ninja/linux-x86" groups="notdefault,platform-linux" clone-depth="1" revision="ed1ec79f0290b434142046dbef576c08c6d5010c" upstream="androidx-webkit-release">
+    <linkfile src="ninja" dest="prebuilts/fullsdk-linux/native-build-tools/bin/ninja" />
+  </project>
+
+  
+  
+  <project path="prebuilts/jdk/jdk21" name="platform/prebuilts/jdk/jdk21" clone-depth="1" revision="175b87e06c6b7d46dcce7ae3525476af4f7cb592" upstream="androidx-webkit-release" />
+
+  
+  <project path="golden" name="platform/frameworks/support-golden" clone-depth="1" revision="911742c2dc545593c1da39b579f61fa203e684d1" upstream="androidx-webkit-release" />
+
+  
+
+  
+  <project path="frameworks/support" name="platform/frameworks/support" revision="59a4e4179cf2ce86c7341addb8e75d92e655d155" upstream="androidx-webkit-release" />
+  
+
+  <repo-hooks in-project="platform/tools/repohooks" enabled-list="pre-upload" />
+
+  
+  
+  
+>>>>>>> BRANCH (28c634b5d33b5bf9f6cc86e957f194ce53d316aa Pin manifest of sparse-14439256-L01000030044583861(None))
 </manifest>
