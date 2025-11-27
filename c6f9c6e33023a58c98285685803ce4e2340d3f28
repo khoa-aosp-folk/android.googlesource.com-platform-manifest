@@ -186,6 +186,23 @@
       "message": "Baji",
       "revId": "c6f9c6e33023a58c98285685803ce4e2340d3f28",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "86b11eda_9743abc3",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 4158268
+      },
+      "writtenOn": "2025-11-27T13:35:12Z",
+      "side": 1,
+      "message": "Get out",
+      "revId": "c6f9c6e33023a58c98285685803ce4e2340d3f28",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ],
   "submitRequirementResults": [
