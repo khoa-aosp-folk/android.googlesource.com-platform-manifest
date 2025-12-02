@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "5b2fda36_2d90ae15",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 4358736
+      },
+      "writtenOn": "2025-12-02T18:34:31Z",
+      "side": 1,
+      "message": "3872140: Edit default.xml | https://android-review.googlesource.com/c/platform/manifest/+/3872140",
+      "revId": "b440a0e30da7930e3ed0e250b050ea3e1ec50ae3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
