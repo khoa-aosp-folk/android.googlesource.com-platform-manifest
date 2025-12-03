@@ -118,6 +118,23 @@
       "message": "Yok",
       "revId": "12d9d791122e66c5ef968e7356ccf0cfd0120824",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "21751e62_9708f491",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1952307
+      },
+      "writtenOn": "2025-12-03T20:19:38Z",
+      "side": 1,
+      "message": " pkg install openjdk-21",
+      "revId": "12d9d791122e66c5ef968e7356ccf0cfd0120824",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
