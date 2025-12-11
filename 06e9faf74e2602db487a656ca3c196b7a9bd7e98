@@ -1,5 +1,23 @@
 {
-  "comments": [],
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c1dc2651_5391455a",
+        "filename": "default.xml",
+        "patchSetId": 1
+      },
+      "lineNbr": 27,
+      "author": {
+        "id": 1086749
+      },
+      "writtenOn": "2025-12-11T19:55:35Z",
+      "side": 1,
+      "message": "Please don\u0027t do this. Create a separate branch for metalava-main so we can upgrade gradle independently between projects.",
+      "revId": "06e9faf74e2602db487a656ca3c196b7a9bd7e98",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ],
   "submitRequirementResults": [
     {
       "submitRequirement": {
