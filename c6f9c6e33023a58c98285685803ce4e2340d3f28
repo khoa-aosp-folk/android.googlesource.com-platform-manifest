@@ -322,6 +322,23 @@
       "message": "https://android-review.googlesource.com/c/platform/manifest/+/3849456?forceReload\u003dtrue",
       "revId": "c6f9c6e33023a58c98285685803ce4e2340d3f28",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "d8b48dbf_f98ed18e",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 4534217
+      },
+      "writtenOn": "2025-12-13T00:48:55Z",
+      "side": 1,
+      "message": "Say",
+      "revId": "c6f9c6e33023a58c98285685803ce4e2340d3f28",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ],
   "submitRequirementResults": [
