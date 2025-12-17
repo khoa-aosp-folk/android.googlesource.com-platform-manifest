@@ -87,9 +87,33 @@
     <linkfile src="ninja" dest="prebuilts/fullsdk-linux/native-build-tools/bin/ninja" />
   </project>
 
+<<<<<<< HEAD   (2354d8dee9a3040a137b8b9b40613338131b4305 Pin manifest of androidx-xr-projected-pre-release(None))
   
   
   <project path="prebuilts/jdk/jdk21" name="platform/prebuilts/jdk/jdk21" clone-depth="1" revision="0d5dc22d255ae6a33738281b814238045ec7a723" upstream="androidx-xr-projected-pre-release" />
+||||||| BASE   (62d757ab52bff2a52bbea13f21baa0aabbc80e58 Add webgpu prebuilt repository to androidx-main manifest)
+  <!-- JDK dependencies -->
+  <!-- Config: shallow -->
+  <project
+    path="prebuilts/jdk/jdk17"
+    name="platform/prebuilts/jdk/jdk17"
+    clone-depth="1" />
+  <project
+    path="prebuilts/jdk/jdk21"
+    name="platform/prebuilts/jdk/jdk21"
+    clone-depth="1" />
+=======
+  <!-- JDK dependencies -->
+  <!-- Config: shallow -->
+  <project
+    path="prebuilts/jdk/jdk21"
+    name="platform/prebuilts/jdk/jdk21"
+    clone-depth="1" />
+  <project
+    path="prebuilts/jdk/jdk25"
+    name="platform/prebuilts/jdk/jdk25"
+    clone-depth="1" />
+>>>>>>> BRANCH (1e869ba46162d9efacbf44ff6f4d38896fb21cbc Add JDK 25 for androidx-main)
 
   
   <project path="golden" name="platform/frameworks/support-golden" clone-depth="1" revision="2a1c3acd46ae41ee5a900b2f2bbb574dce6a03d8" upstream="androidx-xr-projected-pre-release" />
