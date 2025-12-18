@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <manifest>
-
+https://source.android.com/docs/whatsnew/site-updates?year=2025#aosp-changes
   <remote  name="aosp"
            fetch=".."
            review="https://android-review.googlesource.com/" />
