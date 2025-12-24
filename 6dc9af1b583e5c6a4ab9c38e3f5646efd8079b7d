@@ -84,6 +84,23 @@
       "message": "Please allow my phone update system",
       "revId": "6dc9af1b583e5c6a4ab9c38e3f5646efd8079b7d",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "7dd70b20_6b346493",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 4549300
+      },
+      "writtenOn": "2025-12-24T12:09:47Z",
+      "side": 1,
+      "message": "3873762",
+      "revId": "6dc9af1b583e5c6a4ab9c38e3f5646efd8079b7d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ],
   "submitRequirementResults": [
