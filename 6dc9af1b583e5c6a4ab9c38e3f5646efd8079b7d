@@ -169,6 +169,23 @@
       "message": "git fetch https://android.googlesource.com/platform/manifest refs/changes/62/3873762/1 \u0026\u0026 git checkout -b change-3873762 FETCH_HEAD",
       "revId": "6dc9af1b583e5c6a4ab9c38e3f5646efd8079b7d",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "a64cb062_20dfa38d",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 4550467
+      },
+      "writtenOn": "2026-01-05T02:16:02Z",
+      "side": 1,
+      "message": "J",
+      "revId": "6dc9af1b583e5c6a4ab9c38e3f5646efd8079b7d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ],
   "submitRequirementResults": [
